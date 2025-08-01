@@ -3,7 +3,8 @@ import cors from "cors";
 import dotenv from "dotenv";
 
 import prisma from "./prismaClient.js"; 
-
+import authRoutes from "./routes/auth.routes.js"; 
+import authenticateToken from "./middlewares/auth.middleware.js";
 
 dotenv.config();
 
@@ -20,7 +21,7 @@ app.get("/", (req, res) => {
 });
 
 
-// Route test pour récupérer les artworks (remplace 'artwork' par le nom exact de ton modèle Prisma)
+// Route test pour récupérer les artworks (fonctionne)
 app.get("/test-artworks", async (req, res) => {
   try {
     const artworks = await prisma.artworks.findMany();
@@ -30,6 +31,20 @@ app.get("/test-artworks", async (req, res) => {
     res.status(500).json({ error: "Erreur serveur" });
   }
 });
+
+
+
+// Routes d'authentification
+app.use("/auth", authRoutes);
+
+
+
+app.get("/protected", authenticateToken, (req, res) => {
+  res.json({ message: `Bonjour ${req.user.email}, tu es authentifié.` });
+});
+
+
+
 
 
 
