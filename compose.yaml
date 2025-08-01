@@ -27,7 +27,7 @@ services:
       - DATABASE_URL=postgres://postgres:postgres@db:5432/art_facts
     depends_on:
       - db
-    command: ["npm", "run", "dev"]
+    command: ["npm", "run", "start:dev"]
 
   db:
     image: postgres:15

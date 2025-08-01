@@ -13,6 +13,9 @@ RUN npm install
 # Copie le reste du code
 COPY . ./
 
+# Génère le client Prisma
+RUN npx prisma generate
+
 # Expose le port utilisé par Express
 EXPOSE 5000
 

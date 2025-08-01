@@ -1,0 +1,79 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model artists {
+  id               String             @id @default(dbgenerated("uuid_generate_v4()")) @db.Uuid
+  full_name        String             @db.VarChar
+  birth_year       Int?
+  death_year       Int?
+  artworks_artists artworks_artists[]
+}
+
+model artworks {
+  id                  String                @id @default(dbgenerated("uuid_generate_v4()")) @db.Uuid
+  title               String
+  creation_date       DateTime?             @db.Date
+  museum_id           String?               @db.Uuid
+  description         String?
+  created_at          DateTime?             @default(now()) @db.Timestamp(6)
+  updated_at          DateTime?             @default(now()) @db.Timestamp(6)
+  museums             museums?              @relation(fields: [museum_id], references: [id], onUpdate: NoAction)
+  artworks_artists    artworks_artists[]
+  artworks_techniques artworks_techniques[]
+}
+
+model artworks_artists {
+  artwork_id String   @db.Uuid
+  artist_id  String   @db.Uuid
+  artists    artists  @relation(fields: [artist_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  artworks   artworks @relation(fields: [artwork_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@id([artwork_id, artist_id])
+}
+
+model artworks_techniques {
+  artwork_id   String     @db.Uuid
+  technique_id Int
+  artworks     artworks   @relation(fields: [artwork_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  techniques   techniques @relation(fields: [technique_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@id([artwork_id, technique_id])
+}
+
+model museums {
+  id            String     @id @default(dbgenerated("uuid_generate_v4()")) @db.Uuid
+  code          String     @db.VarChar
+  name          String     @db.VarChar
+  short_name    String?    @db.VarChar
+  logo_url      String?
+  address_line1 String?
+  address_line2 String?
+  postal_code   String?    @db.VarChar
+  locality      String?    @db.VarChar
+  country_code  String?    @db.VarChar(2)
+  artworks      artworks[]
+}
+
+model techniques {
+  id                  Int                   @id @default(autoincrement())
+  name                String                @db.VarChar
+  artworks_techniques artworks_techniques[]
+}
+
+model users {
+  id              String    @id @default(dbgenerated("uuid_generate_v4()")) @db.Uuid
+  email           String    @unique @db.VarChar(255)
+  hashed_password String
+  created_at      DateTime  @default(now()) @db.Timestamp(6)
+  updated_at      DateTime? @default(now()) @db.Timestamp(6)
+  roles           Json?     @default("[\"user\"]") @db.Json
+  failed_attempts Int?      @default(0)
+  locked_until    DateTime? @db.Timestamp(6)
+}
