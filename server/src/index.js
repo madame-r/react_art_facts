@@ -44,7 +44,7 @@ app.get("/protected", authenticateToken, (req, res) => {
 
 
 
-// Route API Paris Musées
+// Routes API Paris Musées 
 app.use("/api/paris-musees", parisMuseesRoutes);
 
 

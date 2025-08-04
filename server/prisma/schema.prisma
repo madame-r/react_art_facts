@@ -49,7 +49,7 @@ model artworks_techniques {
 
 model museums {
   id            String     @id @default(dbgenerated("uuid_generate_v4()")) @db.Uuid
-  code          String     @db.VarChar
+  code          String     @unique @db.VarChar
   name          String     @db.VarChar
   short_name    String?    @db.VarChar
   logo_url      String?
