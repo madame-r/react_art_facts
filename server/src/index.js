@@ -5,6 +5,7 @@ import dotenv from "dotenv";
 import prisma from "./prismaClient.js"; 
 import authRoutes from "./routes/auth.routes.js"; 
 import authenticateToken from "./middlewares/auth.middleware.js";
+import parisMuseesRoutes from "./routes/parisMusees.routes.js";
 
 dotenv.config();
 
@@ -37,13 +38,14 @@ app.get("/test-artworks", async (req, res) => {
 // Routes d'authentification
 app.use("/auth", authRoutes);
 
-
-
 app.get("/protected", authenticateToken, (req, res) => {
   res.json({ message: `Bonjour ${req.user.email}, tu es authentifié.` });
 });
 
 
+
+// Route API Paris Musées
+app.use("/api/paris-musees", parisMuseesRoutes);
 
 
 
