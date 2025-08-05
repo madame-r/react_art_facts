@@ -375,6 +375,34 @@ export async function findOrCreateArtistByName(fullName, birthYear = null, death
 }
 
 
+/**
+ * Recherche d’une technique en base via son nom
+ */
+
+export async function findOrCreateTechniqueByName(name) {
+
+  if (!name) return null;
+
+  let technique = await prisma.techniques.findFirst({
+    where: {
+      name: {
+        equals: name,
+        mode: 'insensitive',
+      },
+    },
+  });
+
+  if (!technique) {
+    technique = await prisma.techniques.create({
+      data: { name },
+    });
+  }
+
+  return technique;
+
+}
+
+
 
 /* SYNCHRONISATION */
 
@@ -429,7 +457,7 @@ export async function syncOneArtwork(uuid) {
   const apiArtists = apiArtwork.fieldOeuvreAuteurs?.map(auteur => auteur.entity?.fieldAuteurAuteur?.entity) || [];
 
   for (const apiArtist of apiArtists) {
-    
+
     try {
 
       const fullName = apiArtist?.name?.trim();
@@ -454,6 +482,34 @@ export async function syncOneArtwork(uuid) {
 
   }
 
+
+  // Extraire la liste techniques depuis l'API
+
+  const apiTechniques = apiArtwork.fieldMateriauxTechnique?.map(t => t.entity) || [];
+
+for (const apiTech of apiTechniques) {
+
+  try {
+
+    const name = apiTech?.name?.trim();
+    if (!name) continue;
+
+    const technique = await findOrCreateTechniqueByName(name);
+
+    await prisma.artworks_techniques.upsert({
+      where: { artwork_id_technique_id: { artwork_id: artwork.id, technique_id: technique.id}},
+      update: {},
+      create: { artwork_id: artwork.id, technique_id: technique.id},
+    });
+    
+  } catch (error) {
+
+    console.warn(`Erreur lors du lien technique "${apiTech?.name}":`, error.message);
+    
+  }
+  
+  
+}
 
 
   return artwork;
