@@ -1,11 +1,15 @@
 import prisma from "../prismaClient.js";
+import { buildArtworkData } from "../utils/buildArtworkData.js";
 
 
 const PARIS_MUSEES_API_URL = 'https://apicollections.parismusees.paris.fr/graphql';
 const PARIS_MUSEES_API_TOKEN = process.env.PARIS_MUSEES_API_TOKEN;
 
 
-// Connexions à l'API Paris Musées
+
+/* CONNEXION *************************************** */
+
+// Liste musées
 
 export async function fetchMusees() {
   const query = `
@@ -62,9 +66,340 @@ export async function fetchMusees() {
 }
 
 
+// Détails d'une oeuvre
+
+export async function fetchOneArtwork(uuid) {
+
+  const query = `
+{
+  nodeQuery(
+    filter: {conditions: [{field: "uuid", value: "${uuid}"}]}
+  ) {
+    entities {
+      entityUuid
+      ... on NodeOeuvre {
+        title
+        absolutePath
+        fieldLrefAdlib
+        fieldUrlAlias
+        fieldTitreDeMediation
+        fieldSousTitreDeMediation
+        fieldOeuvreAuteurs {
+          entity {
+            fieldAuteurAuteur {
+              entity {
+                name
+                fieldPipDateNaissance {
+                 startPrecision
+                  startYear
+                  startMonth
+                  startDay
+                  sort
+                  endPrecision
+                  endYear
+                  endMonth
+                  endDay
+                  processed
+                }
+                fieldPipLieuNaissance
+                fieldPipDateDeces {
+                 startPrecision
+                  startYear
+                  startMonth
+                  startDay
+                  sort
+                  endPrecision
+                  endYear
+                  endMonth
+                  endDay
+                  processed
+                }
+                 fieldLieuDeces
+              }
+            }
+            fieldAuteurFonction {
+              entity {
+                name
+              }
+            }
+
+          }
+        }
+        fieldVisuels {
+          entity {
+            name
+            vignette
+            publicUrl
+          }
+        }
+        fieldDateProduction {
+          startPrecision
+          startYear
+          startMonth
+          startDay
+          sort
+          endPrecision
+          endYear
+          endMonth
+          endDay
+          century
+          processed
+        }
+        fieldOeuvreSiecle {
+           entity {
+            name
+          }
+        }
+        fieldOeuvreTypesObjet {
+          entity {
+            name
+            fieldLrefAdlib
+            entityUuid
+          }
+        }
+        fieldDenominations {
+          entity {
+            name
+          }
+        }
+        fieldMateriauxTechnique{
+          entity {
+            name
+          }
+        }
+        fieldOeuvreDimensions {
+          entity {
+            fieldDimensionPartie {
+              entity {
+                name
+              }
+            }
+            fieldDimensionType {
+              entity {
+                name
+              }
+            }
+            fieldDimensionValeur
+            fieldDimensionUnite {
+             entity {
+                name
+              }
+            }
+          }
+        }
+        fieldOeuvreInscriptions{
+          entity {
+            fieldInscriptionType {
+              entity {
+                name
+              }
+            }
+            fieldInscriptionMarque {
+              value
+            }
+            fieldInscriptionEcriture {
+              entity {
+                name
+              }
+            }
+          }
+        }
+        fieldOeuvreDescriptionIcono {
+          value
+        }
+        fieldCommentaireHistorique {
+          value
+
+        }
+        fieldOeuvreThemeRepresente	 {
+          entity {
+            name
+          }
+        }
+        fieldLieuxConcernes {
+          entity {
+            name
+          }
+        }
+        fieldModaliteAcquisition {
+          entity {
+            name
+          }
+        }
+        fieldDonateurs {
+          entity {
+            name
+          }
+        }
+        fieldDateAcquisition {
+          startPrecision
+          startYear
+          startMonth
+          startDay
+          sort
+          endPrecision
+          endYear
+          endMonth
+          endDay
+          century
+          processed
+        }
+        fieldOeuvreNumInventaire
+        fieldOeuvreStyleMouvement {
+          entity {
+            name
+          }
+        }
+        fieldMusee {
+          entity {
+            name
+          }
+        }
+        fieldOeuvreExpose {
+          entity {
+            name
+          }
+        }
+        fieldOeuvreAudios {
+          entity {
+            fieldMediaFile {
+              entity {
+                url
+                uri {
+                  value
+                  url
+                }
+              }
+            }
+          }
+        }
+        fieldOeuvreVideos {
+          entity {
+            fieldMediaVideoEmbedField
+          }
+        }
+        fieldHdVisuel {
+          entity {
+            fieldMediaImage {
+              entity {
+                url
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+`;
+
+  try {
+
+    const response = await fetch(PARIS_MUSEES_API_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'auth-token': PARIS_MUSEES_API_TOKEN,
+      },
+      body: JSON.stringify({ query }),
+    });
+
+    if (!response.ok) {
+      throw new Error(`Erreur HTTP ${response.status}`);
+    }
+
+    const json = await response.json();
+    return json.data.nodeQuery;
+
+  } catch (error) {
+
+    console.error(`Erreur lors de l’appel à l’API Paris Musées:`, error.message);
+
+    throw new Error('Erreur récupération données Paris Musées');
+
+  }
+
+}
 
 
-// Stockage des données "musées"
+/* RECHERCHE *************************************** */
+
+
+/**
+ * Recherche d’un musée en base via son nom
+ */
+export async function findMuseumByName(name) {
+  if (!name) return null;
+
+  const museum = await prisma.museums.findFirst({
+    where: {
+      name: {
+        equals: name,
+        mode: 'insensitive', // ignore la casse
+      },
+    },
+  });
+
+  return museum;
+}
+
+
+/* SYNCHRONISATION */
+
+// Pour une oeuvre
+
+export async function syncOneArtwork(uuid) {
+
+  if (!uuid) {
+    throw new Error("UUID d’œuvre manquant.");
+  }
+
+  // 1. Récupérer les données de l'œuvre depuis l'API
+  const result = await fetchOneArtwork(uuid);
+  const apiArtwork = result?.entities?.[0];
+
+  if (!apiArtwork) {
+    throw new Error("Œuvre introuvable dans l’API.");
+  }
+
+  // 2. Construire l’objet local (data à insérer en BDD)
+  const artworkData = buildArtworkData(apiArtwork);
+
+  // 3. Chercher le musée lié via son nom (relation)
+  const museum = await findMuseumByName(apiArtwork.fieldMusee?.entity?.name);
+
+  if (!museum) {
+    throw new Error(`Musée non trouvé pour l’œuvre : ${apiArtwork.title}`);
+  }
+
+  artworkData.museum_id = museum.id;
+
+  // 4. Préparer données aplaties pour Prisma
+  const artworkDbData = {
+    external_id: artworkData.external_id,
+    title: artworkData.artwork.title,
+    description: artworkData.artwork.description,
+    creation_date: artworkData.artwork.creation_date,
+    type: artworkData.artwork.type,
+    museum_id: artworkData.museum_id,
+  };
+
+  // 5. Upsert en base
+  const artwork = await prisma.artworks.upsert({
+    where: { external_id: artworkDbData.external_id },
+    update: artworkDbData,
+    create: artworkDbData,
+  });
+
+  // 6. Gérer relations artistes / techniques ici (plus tard)
+
+  return artwork;
+}
+
+
+/* STOCKAGE *************************************** */
+
+// Données "musées"
 
 export async function syncMusees() {
   try {
