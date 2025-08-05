@@ -344,6 +344,38 @@ export async function findMuseumByName(name) {
 }
 
 
+/**
+ * Recherche d’un artiste en base via son nom
+ */
+
+export async function findOrCreateArtistByName(fullName, birthYear = null, deathYear = null) {
+
+  if (!fullName) return null;
+
+  let artist = await prisma.artists.findFirst({
+    where: {
+      full_name: {
+        equals: fullName,
+        mode: 'insensitive',
+      },
+    },
+  });
+
+  if (!artist) {
+    artist = await prisma.artists.create({
+      data: {
+        full_name: fullName,
+        birth_year: birthYear,
+        death_year: deathYear,
+      },
+    });
+  }
+
+  return artist;
+}
+
+
+
 /* SYNCHRONISATION */
 
 // Pour une oeuvre
@@ -392,6 +424,37 @@ export async function syncOneArtwork(uuid) {
   });
 
   // 6. Gérer relations artistes / techniques ici (plus tard)
+
+  // Extraire la liste des artistes depuis l'API
+  const apiArtists = apiArtwork.fieldOeuvreAuteurs?.map(auteur => auteur.entity?.fieldAuteurAuteur?.entity) || [];
+
+  for (const apiArtist of apiArtists) {
+    
+    try {
+
+      const fullName = apiArtist?.name?.trim();
+      if (!fullName) continue;
+
+      const birthYear = apiArtist?.fieldPipDateNaissance?.startYear || null;
+      const deathYear = apiArtist?.fieldPipDateDeces?.startYear || null;
+
+      const artist = await findOrCreateArtistByName(fullName, birthYear, deathYear);
+
+      await prisma.artworks_artists.upsert({
+
+        where: { artwork_id_artist_id: { artwork_id: artwork.id, artist_id: artist.id } },
+        update: {},
+        create: { artwork_id: artwork.id, artist_id: artist.id },
+
+      });
+
+    } catch (err) {
+      console.warn(`Erreur lors du lien artiste "${apiArtist?.name}":`, err.message);
+    }
+
+  }
+
+
 
   return artwork;
 }
