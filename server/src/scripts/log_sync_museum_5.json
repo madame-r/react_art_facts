@@ -1,0 +1,4405 @@
+{
+  "museumCode": "5",
+  "museumName": "Musée Cognacq-Jay",
+  "date": "2025-08-06T15:52:32.259Z",
+  "total": 0,
+  "successes": [
+    {
+      "uuid": "3333d8a1-8433-44fd-afe1-360c7dd3e2a5",
+      "title": "L'Abreuvoir"
+    },
+    {
+      "uuid": "1e238fab-306f-418e-bf62-fbd589656c85",
+      "title": "L'Indiscret"
+    },
+    {
+      "uuid": "00880503-349e-4e05-80b1-4511ec2155b7",
+      "title": "La Belle Cuisinière"
+    },
+    {
+      "uuid": "8fef1ba8-c066-44bd-84cb-3218de2e6527",
+      "title": "La Consolation de l'absence"
+    },
+    {
+      "uuid": "47c7e144-f05e-4e2a-b77f-c818d092866e",
+      "title": "La Lettre"
+    },
+    {
+      "uuid": "254f4084-1202-4b9d-99b0-a1a6bd8f5612",
+      "title": "Le Banquet de Cléopâtre"
+    },
+    {
+      "uuid": "83e1d9c5-dccc-41a3-8b65-3aedadecda02",
+      "title": "Le Grand Canal, vu du pont du Rialto"
+    },
+    {
+      "uuid": "3e2bf978-c15c-4f59-ae5c-8e211a802bd2",
+      "title": "Le Repos des nymphes au retour de la chasse, dit Le Retour de chasse de Diane"
+    },
+    {
+      "uuid": "d373336d-6930-48a2-b7d8-3a7931fc3ab5",
+      "title": "Le Vieux Chêne"
+    },
+    {
+      "uuid": "aa52f204-e6ca-4ec1-9fd0-27c6ad1fd74a",
+      "title": "L'Accident"
+    },
+    {
+      "uuid": "55cc97ca-ad5f-49dd-99c6-55bbcf0a927f",
+      "title": "Perrette et le pot au lait"
+    },
+    {
+      "uuid": "04e0551e-8209-41c1-a9d0-a68879430cab",
+      "title": "Portrait de l'architecte Claude-Nicolas Ledoux"
+    },
+    {
+      "uuid": "e6464e7e-8794-4cf8-b218-66bb19354f10",
+      "title": "Portrait présumé de Marie-Emilie Baudouin, fille du peintre"
+    },
+    {
+      "uuid": "9744656f-74f8-4d4b-97c0-09fdd3f59ab9",
+      "title": "Vue du canal de Santa Chiara, à Venise"
+    },
+    {
+      "uuid": "904978f2-31e7-464b-bb70-50520eaed9e9",
+      "title": "Une jeune nymphe chassant des Amours importuns"
+    },
+    {
+      "uuid": "8065a079-618a-47f1-872d-28c857207206",
+      "title": "Portrait de Miss Frances Maria Kelly, actrice et chanteuse"
+    },
+    {
+      "uuid": "ffa1df52-739d-42e2-a2c8-e2222cf9896e",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "e48def36-fff4-4972-af77-b5a765dafe26",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3f4987da-fb88-40d3-9f77-8412ce783d61",
+      "title": "Portrait de jeune garçon avec un chapeau à plumes"
+    },
+    {
+      "uuid": "502a2f98-559b-4791-a075-4203f0873c4a",
+      "title": "Portrait présumé de la princesse Clémentine de Metternich"
+    },
+    {
+      "uuid": "847e3d98-42ac-4d23-9351-ce63954c9629",
+      "title": "Assemblée dans un parc"
+    },
+    {
+      "uuid": "15d70722-cf4e-4f5c-a2ee-bf20e4e6c14c",
+      "title": "Nature morte au chaudron de cuivre"
+    },
+    {
+      "uuid": "b86c56a0-0845-471b-947a-897e686f13eb",
+      "title": "Le Marchand d'orviétan ou l'opérateur Barri"
+    },
+    {
+      "uuid": "fe09c85f-d8e2-4de1-b743-774bfa482008",
+      "title": "L'Ânesse du prophète Balaam"
+    },
+    {
+      "uuid": "0f2e9b5d-cbd8-44ea-9989-28b72ef885b4",
+      "title": "Buste de Marie-Antoinette sur un piédestal dynastique"
+    },
+    {
+      "uuid": "f4bb7fe3-d3fd-4a15-8814-2f8f99fe800f",
+      "title": "La Baigneuse"
+    },
+    {
+      "uuid": "5ece928f-57df-47eb-974b-f645956fa72a",
+      "title": "Portrait de Robert Henley, deuxième comte de Northington"
+    },
+    {
+      "uuid": "b6a35222-b5b1-4cd7-9299-1f8bfb649e72",
+      "title": "Une Paysanne de Frascati"
+    },
+    {
+      "uuid": "d9cf0809-25d2-4983-b71c-3f92e6941c1a",
+      "title": "L'Amour frivole"
+    },
+    {
+      "uuid": "7ccca62a-d258-4db8-87c0-3ac7ef714b58",
+      "title": "Chinoise versant du chocolat, avec deux enfants"
+    },
+    {
+      "uuid": "9517842f-9278-448a-abb8-9e5265ac2352",
+      "title": "Tasse calabre et soucoupe"
+    },
+    {
+      "uuid": "aaeffea6-a2f4-4b4f-8d82-db0193ce1d3c",
+      "title": "Lit à la polonaise"
+    },
+    {
+      "uuid": "d1055eb2-cb81-4664-9008-2fe18e135af9",
+      "title": "Guéridon en athénienne"
+    },
+    {
+      "uuid": "0af12111-15e3-42b2-9d19-f60e75778b59",
+      "title": "Portrait présumé du baron Charles-François, comte de Sassenage, dit marquis de Sassenage"
+    },
+    {
+      "uuid": "d613de72-c75b-4e80-a883-4bac1ca824f3",
+      "title": "La Bascule"
+    },
+    {
+      "uuid": "f96e3ec3-fbff-4449-9aaf-3affe1ebb726",
+      "title": "Ha ! le joli petit chien"
+    },
+    {
+      "uuid": "f78c8e50-900f-414c-898c-adf897adc45a",
+      "title": "Vénus"
+    },
+    {
+      "uuid": "6de43fa8-1011-4ac3-bd32-53f6ae8a40a3",
+      "title": "Coffret-nécessaire"
+    },
+    {
+      "uuid": "754cf22d-f1f4-436b-a1ee-e8e224d630f0",
+      "title": "Le Petit Conseil"
+    },
+    {
+      "uuid": "859c101c-cc20-44f4-9dd7-7832d313ecef",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "3ebf238d-c0a1-4fcf-93d9-c64b27a9c21b",
+      "title": "Canapé"
+    },
+    {
+      "uuid": "70c184fb-6d0b-4805-ac81-b91389d7d093",
+      "title": "Bonheur-du-jour"
+    },
+    {
+      "uuid": "bbbaf4cd-0eb3-43fc-92dd-e38eef8bc0be",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "7a25b085-1eca-4be8-9d99-69e46b2d6c95",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "97997169-e488-4e92-b0aa-05be2b7e04ad",
+      "title": "La Descente de l'escalier"
+    },
+    {
+      "uuid": "8227abd8-e5ad-4b34-b1cf-5a01315f7e7f",
+      "title": "Châtelaine"
+    },
+    {
+      "uuid": "2422a3a1-eac7-41b8-b2ee-8eca50486b52",
+      "title": "Petit Garçon au gilet rouge"
+    },
+    {
+      "uuid": "628a631e-b433-45cc-af79-76af8e6288e7",
+      "title": "Le Faune au chevreau"
+    },
+    {
+      "uuid": "b6cdca9f-f549-4561-a456-2fce0d850ab9",
+      "title": "Portrait de Marie-Louise-Adélaïde-Jacquette de Robien, vicomtesse de Mirabeau"
+    },
+    {
+      "uuid": "12d8399d-f7f1-4727-a85d-86918d4b7839",
+      "title": "Tasse Bouillard"
+    },
+    {
+      "uuid": "0f405e06-2fdf-45f2-84f7-e9bc038382c6",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "24a1dc45-f8e1-421d-adf8-ddabb9feb4a0",
+      "title": "Enée, portant son père Anchise, s'enfuit de Troie avec son fils Iule"
+    },
+    {
+      "uuid": "e6dad0e1-a495-4806-ba8d-ed2ff4a05021",
+      "title": "La Laitière"
+    },
+    {
+      "uuid": "5deb881a-42b6-474e-be03-88dd85ccc496",
+      "title": "Cybèle"
+    },
+    {
+      "uuid": "a2baaaa7-1995-4b74-b36a-0a66a64dec0e",
+      "title": "Jeune femme assise lisant une lettre"
+    },
+    {
+      "uuid": "cea33bd8-e027-4402-b2a2-3859094a14d9",
+      "title": "Buste de faune"
+    },
+    {
+      "uuid": "e8cc0fae-71a7-47e2-8794-8d440c3cd731",
+      "title": "Pendule lyre bleu de roi"
+    },
+    {
+      "uuid": "2172283b-8d33-49eb-a145-9e4ea25d349a",
+      "title": "Pendule en forme de jardinière"
+    },
+    {
+      "uuid": "addd657b-cc83-4847-801a-3addde6af6a5",
+      "title": "Vase en fluorite"
+    },
+    {
+      "uuid": "73ae19b2-822a-4f18-ae89-14e25d86ec29",
+      "title": "Jeune Femme et Mezzetin"
+    },
+    {
+      "uuid": "287f9147-26fb-4f85-9b48-8932ecb6d938",
+      "title": "Candélabre à deux branches garni d'un oiseau et de fleurs"
+    },
+    {
+      "uuid": "f5be4410-3c68-4ff0-a146-4d6f72f5b804",
+      "title": "Etude pour \"L'Enseigne de Gersaint\""
+    },
+    {
+      "uuid": "98cd0666-2ae0-4e0f-9365-8ad0cee39f01",
+      "title": "Portrait de Wilhelmine de Prusse, princesse d'Orange-Nassau, en miniaturiste entourée de sa famille"
+    },
+    {
+      "uuid": "ba308381-9230-450f-9442-cdb2aaca122d",
+      "title": "Portrait présumé de Rosalie Fragonard"
+    },
+    {
+      "uuid": "f4b18309-c285-4efa-a0ad-1d07c8a79eab",
+      "title": "Bonheur-du-jour"
+    },
+    {
+      "uuid": "77eec6ba-8aca-4d1f-9898-a9bad69c0b79",
+      "title": "Etui"
+    },
+    {
+      "uuid": "1fb2365a-d68c-4876-aeb7-edbbf53df4de",
+      "title": "Etui à tablettes en forme de violon"
+    },
+    {
+      "uuid": "c3ac0cf2-b469-42fe-9105-d99c4e7c8187",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "809d6395-7a85-426b-8d2a-ec8b25cb62f4",
+      "title": "Pistolet à parfum"
+    },
+    {
+      "uuid": "30ba5dda-2252-4620-8504-4057e73a4e8e",
+      "title": "La Leçon de musique"
+    },
+    {
+      "uuid": "38f46b44-aad4-4434-b5a9-fed3ac2be982",
+      "title": "Phénix ou Fong Hoang posé sur un rocher"
+    },
+    {
+      "uuid": "ca2f159f-c778-4f39-a857-6747a395902e",
+      "title": "Chat assis, formant veilleuse"
+    },
+    {
+      "uuid": "51d14c87-a474-46ef-9ea5-98b0219c1464",
+      "title": "Bacchante courant"
+    },
+    {
+      "uuid": "892afeee-523f-410c-8847-0b68c381d8bc",
+      "title": "Faune Borghèse"
+    },
+    {
+      "uuid": "b1cb7a94-9028-4def-a23a-fbe672c36696",
+      "title": "Buste présumé de Juliette Récamier"
+    },
+    {
+      "uuid": "6a426a0f-f6cd-4bdd-9b59-ac326f2a9fc5",
+      "title": "Eléphant portant un pot-pourri"
+    },
+    {
+      "uuid": "b3c6dce9-f1b5-4aa2-902f-4783ea0e3449",
+      "title": "Portrait de Madame la présidente de Rieux, en habit de bal, tenant un masque"
+    },
+    {
+      "uuid": "43fccba9-d227-450a-b094-27478d93e9d8",
+      "title": "Portrait de Charles Lenormant du Coudray"
+    },
+    {
+      "uuid": "6c08cf42-a938-4765-922f-45885aac66ff",
+      "title": "Table mécanique"
+    },
+    {
+      "uuid": "24b63eff-e02a-4c6a-a676-93c6f10a0fb6",
+      "title": "Portrait présumé de Philiberte-Orléans Perrin de Cypierre, comtesse de Maussion"
+    },
+    {
+      "uuid": "5680a070-5d6a-4840-8205-a4c7de1a3507",
+      "title": "Portrait de Marie-Louise Cognacq, née Jay"
+    },
+    {
+      "uuid": "d7fad11f-017a-45be-a096-9b370b275901",
+      "title": "Portrait d'Ernest Cognacq"
+    },
+    {
+      "uuid": "6b00270f-f500-460b-a56f-5c9c82b43af0",
+      "title": "Commode"
+    },
+    {
+      "uuid": "438cb4aa-3349-428d-9a0c-1ca8aea11076",
+      "title": "La Coiffe blanche"
+    },
+    {
+      "uuid": "bc182c3e-cc5d-4309-847b-abb81046f36c",
+      "title": "Vue de la place Saint-Marc, à Venise"
+    },
+    {
+      "uuid": "07367bb1-9497-44be-8f4b-d988f0a57c08",
+      "title": "Portrait de Charles-Marin de La Haye des Fossés, fermier général du roi (1736-1790)"
+    },
+    {
+      "uuid": "2d317a82-99f1-4091-961a-e7591e99c983",
+      "title": "Portrait de Pierre-François-Jean Du Cluzel, marquis de Montpipeau"
+    },
+    {
+      "uuid": "2c01009a-13bc-48ee-8a95-28c52fcca1c8",
+      "title": "Portrait présumé de Madame la duchesse de Beaufort"
+    },
+    {
+      "uuid": "7c664b53-5afa-45e8-a131-550d6a97d16e",
+      "title": "Monument pour un chien"
+    },
+    {
+      "uuid": "af5304eb-b072-4643-a97f-50fea9dd5058",
+      "title": "L'Amour médecin"
+    },
+    {
+      "uuid": "ad2c932c-99b2-4e67-8fcb-9015cad53f72",
+      "title": "Le pasteur galant : La guirlande"
+    },
+    {
+      "uuid": "10e4c954-edae-411f-9fd4-0f4ff3c7a9dc",
+      "title": "L'Amour et la Fidélité"
+    },
+    {
+      "uuid": "7dd54c8e-c827-4999-a5fe-13033b5b7107",
+      "title": "Jeune Léopard s'étirant"
+    },
+    {
+      "uuid": "b14b10b9-e6f5-435b-8aee-67f8e82d3fb8",
+      "title": "L'Heureuse Famille"
+    },
+    {
+      "uuid": "7e864429-e116-4922-aed7-3041992573f6",
+      "title": "Les Marchandes de modes"
+    },
+    {
+      "uuid": "8b841cb2-5b76-479b-9ec6-2c1f2b1dc61d",
+      "title": "Commode"
+    },
+    {
+      "uuid": "db404955-ec37-4931-8391-d8ef3fdc45ad",
+      "title": "Buste du maréchal de France Hermann-Maurice, comte de Saxe et duc de Courlande, dit le Maréchal de Saxe"
+    },
+    {
+      "uuid": "e781af2c-beef-4576-aca0-428464b92ea6",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "9bdf87ce-7328-410a-8b0e-db2e4d2f8a51",
+      "title": "Autoportrait au jabot de dentelle"
+    },
+    {
+      "uuid": "373bf783-94b6-45f5-bd0e-7f3d453abf27",
+      "title": "Bonheur-du-jour"
+    },
+    {
+      "uuid": "0aaa83fd-5df1-4699-8a01-1679aa4a4414",
+      "title": "Portrait de Charles Colmore, Esq."
+    },
+    {
+      "uuid": "4ee7e388-de1f-439e-b837-f41e80a79e7d",
+      "title": "Canapé"
+    },
+    {
+      "uuid": "8e6b0c53-54ed-4045-8c37-b76421babea7",
+      "title": "Meuble d'appui"
+    },
+    {
+      "uuid": "601785bc-5a3f-4e85-8d8c-5038b2379f72",
+      "title": "Le Doux Réveil"
+    },
+    {
+      "uuid": "64bc5556-1b72-4603-92a4-00e18189e1bf",
+      "title": "La Sultane"
+    },
+    {
+      "uuid": "940939d0-7fc8-452c-87e6-9527914b6edd",
+      "title": "La Joueuse d'osselets"
+    },
+    {
+      "uuid": "5d70c67d-7db7-4ac1-97de-2311a782af96",
+      "title": "Baigneuse assise tenant son pied gauche sur son genou droit pour l’essuyer"
+    },
+    {
+      "uuid": "db7fe74e-4083-47bf-bc74-2b664431fdd9",
+      "title": "L'Amour menaçant"
+    },
+    {
+      "uuid": "ff6ec24c-c49b-47d8-a4ed-bae80638b59c",
+      "title": "Grand tapis de la Savonnerie décoré d'instruments de musique"
+    },
+    {
+      "uuid": "4b2883e5-c0de-4242-9191-c63b30aee84f",
+      "title": "Lambrequin à décor de guirlandes de fleurs"
+    },
+    {
+      "uuid": "90db466a-2240-474d-a810-07ca84d56873",
+      "title": "Lambrequin à décor de guirlandes de fleurs"
+    },
+    {
+      "uuid": "a2661773-bb3b-43f1-80c9-118b7a21bcec",
+      "title": "Ecran à châssis"
+    },
+    {
+      "uuid": "9f57a04d-b845-4ed0-9228-67477ab7d3c5",
+      "title": "Buste de Marie-Louise Cognacq, née Jay"
+    },
+    {
+      "uuid": "53c088c3-fde8-454a-8f68-f05350c1780e",
+      "title": "Ecran à châssis"
+    },
+    {
+      "uuid": "b887506a-7c0d-4acd-a231-79d49f3d13c9",
+      "title": "Ecran à châssis"
+    },
+    {
+      "uuid": "4c6820ca-ccf8-470e-b80d-5c684fd92150",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "2b41fe37-bc0c-4523-9e44-0b82ad6531a1",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "9b1296d1-3df1-4ee2-80b9-5dbc59c162a4",
+      "title": "Meuble d'entre-deux"
+    },
+    {
+      "uuid": "7cd3a6ab-d944-4ba8-9268-599ce39e32c0",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "c225c454-626e-4e31-9529-a0ff0bf1c0af",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "bb414c8a-b052-47a9-908e-4fa560ded71e",
+      "title": "Table à ouvrage"
+    },
+    {
+      "uuid": "c70892f3-7f35-4051-bb07-7559222949c1",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "8eea03eb-e019-462e-81b1-2ccdc0a07b2e",
+      "title": "Lambrequin à décor de roses"
+    },
+    {
+      "uuid": "fbb511ee-1154-47c5-82bd-ae37fc7548ef",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "f6f9ae7d-2c6f-4936-93c4-d06cb3c013a0",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "ffa60574-0e4b-4cc7-ba15-972cdf366267",
+      "title": "Burau plat"
+    },
+    {
+      "uuid": "820ff5ce-f518-4e17-bd4e-1bdc445999f0",
+      "title": "Table de nuit transformée en table à ouvrage"
+    },
+    {
+      "uuid": "db34e049-4160-4052-b627-42df86cd84ae",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "12323b53-cd51-4f99-89e2-40489fbf3dab",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "d95ed38e-2f3b-49b6-9023-597a8beb1bcd",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "81a26741-177b-4433-8f64-c790bae17acd",
+      "title": "Fauteuil à la Reine"
+    },
+    {
+      "uuid": "ac57e02d-5401-4475-be2a-a3e382a3d7d2",
+      "title": "Table"
+    },
+    {
+      "uuid": "e3b0be8c-f542-405a-b12d-5123839bf08b",
+      "title": "Table à ouvrage transformée en table à écrire"
+    },
+    {
+      "uuid": "0c6c2ef7-4b45-40d5-92d3-eb4f6fa14b0b",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "d0ce8657-2f27-4d18-8cb6-3a1a38282eaf",
+      "title": "Portrait de Marie-Josèphe de Saxe, Dauphine de France"
+    },
+    {
+      "uuid": "4b25b116-d047-43d2-8a30-a7de54ea1d4f",
+      "title": "Petit secrétaire de dame à abattant"
+    },
+    {
+      "uuid": "00f12430-c93d-4f64-a054-110aa12e4944",
+      "title": "Petite table à écrire"
+    },
+    {
+      "uuid": "9b35812b-3eac-435e-bfee-74596dd176cd",
+      "title": "Chenet en forme de lion surmontant un écusson"
+    },
+    {
+      "uuid": "9ff6d71b-05dc-4cb0-a853-d9a8a23be375",
+      "title": "Gaine sculptée à quatre pans"
+    },
+    {
+      "uuid": "f0942bb9-af93-4843-819f-b4c3dabae490",
+      "title": "Portrait de fillette"
+    },
+    {
+      "uuid": "37d06de5-cf68-483f-9c13-08f985c06341",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "c4594c02-3427-4933-9fff-3576f82150bc",
+      "title": "Gaine sculptée à quatre pans"
+    },
+    {
+      "uuid": "5d038c6b-653c-492b-a317-16b753e9d6f3",
+      "title": "Lévrier assis"
+    },
+    {
+      "uuid": "90f65525-4600-432d-802a-3ad2caaa9d46",
+      "title": "Canapé"
+    },
+    {
+      "uuid": "839591c2-2801-4501-8923-49ad3c540613",
+      "title": "Chenet en forme de lion surmontant un écusson"
+    },
+    {
+      "uuid": "716b7008-a1b5-4cc5-9398-571c9816057e",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "5cfe1be4-eabd-4ffb-9455-7295065dfbe8",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "b38623f1-19bc-4b18-a882-1907a379b3ba",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "df225a52-383c-4a5b-a8e8-7ce375a9896f",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "aa249c43-b4bb-4962-9b3e-c191f4b1e894",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "c97cd01b-14ba-42c0-b786-9a1a18df0b3a",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "b0c902f5-4d02-4046-a02a-f549ec4ae081",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "0e9aac8d-6495-44a8-af49-b98c4c999255",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "71d42789-afbb-4239-93fb-2bccf0fb4d50",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "763c9b16-e497-48ab-96c7-7aa5591ac847",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "cf5503bb-6be3-4507-bbc9-137059ae6541",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "1298bc39-4ff6-4b47-94e8-077dedcf4947",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "496c9373-7c04-4645-8eb1-43f72fdef2b7",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "252ae33d-a5a4-4e3c-a08f-b2ed34ab8207",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3c7ce774-3d4a-4f84-89ca-3fd9bec1b06c",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "1c6a4ee7-bcad-4b5d-ba25-43dcda9ea6fa",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "1d0c4cb2-a4a5-4227-ac69-8fba7fb0d3f9",
+      "title": "Boîte en forme de tête de femme masquée"
+    },
+    {
+      "uuid": "3209f31e-837a-48e9-832c-8012b65d3ed2",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "b62e8082-b58a-4060-bf2c-733e586eae54",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "bf2e8287-1660-4658-a34a-42073ede11e9",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "382c50b8-d276-412c-b2c1-99415be2665d",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "541a2850-98d3-44f5-9cfb-08f91d45f2d9",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "b352d608-2830-4e7e-9d7f-b2c80a30b88b",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "0cf156ae-2b39-4283-82c9-8e61df83ed18",
+      "title": "Boîte, peut-être à cure-dents"
+    },
+    {
+      "uuid": "9f6f1d12-d66e-47a4-8c7a-aacc46d196d7",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "d9bd2f81-bfee-4f3c-a3f3-ef5e1b0faa5c",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "06668409-10f2-47a9-998f-c35ac2c9dce5",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "16ccecec-82b9-468b-b87b-1568213db582",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "6160c7d8-1e05-4165-af4e-49958f3095f0",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "e53283fa-551d-4088-9e55-8c9f9ac94272",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "102caf35-c708-4426-96fb-47e4dbec1137",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "0ff6f4ad-e9c6-4636-b1ba-7f9930b7c87a",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "663b2622-b150-450a-be92-c0979a0b1abb",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "209f9afd-c0ca-47db-b389-d7d4d37c10bf",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "a561e612-1338-479c-8dd9-53e5be41ff79",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "ced8f695-b3be-454e-a1ce-3c110d35aef1",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "16c4470a-bc6a-44a8-bac0-4c162c4f2e05",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "e264807c-5c3e-4ac5-b4c0-c4690e3a5827",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "b00895ff-fe89-4007-9049-0571be062f47",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "f277a8d3-b44c-4f4b-9cf5-8b553300ffb5",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "6a65b202-a89f-4807-ac71-34057879281a",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "79eedea6-690c-495b-8d92-f818cdc279d5",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "904608f0-8ae1-4659-8a6a-f9de489b2f64",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "f0a186f5-b52f-4738-8ce2-385e743c0309",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "84cb1b78-57d7-4b32-b86e-c74c48f05ea6",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "4a77aa47-c644-4493-aa83-216c4741f61b",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "af33e0a7-a2e7-42ac-8808-c6f70936fa96",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "064adc8c-2d12-45c1-8305-d5607a139719",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "c8a0cbc7-a230-4c99-b1c7-43062025a29c",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "684e0ee1-92d2-4510-b279-26d39152d515",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "a6f618c2-d688-4b84-8f60-3135f276debe",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "904bd2f0-41aa-4f87-abeb-e05dd753efa2",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "3b94e1c5-f900-4c63-b93f-e70723561666",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "5d9afa35-33bb-4b90-9f5b-515e42d80ed5",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "bb801f94-de53-46cf-a18f-3a259960f290",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "cac9bedd-8476-461a-80c2-6e56d13a521f",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "0715af9a-bed7-44a0-902e-9fb5541fb5f2",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "c97cd01b-14ba-42c0-b786-9a1a18df0b3a",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "b0c902f5-4d02-4046-a02a-f549ec4ae081",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "0e9aac8d-6495-44a8-af49-b98c4c999255",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "71d42789-afbb-4239-93fb-2bccf0fb4d50",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "763c9b16-e497-48ab-96c7-7aa5591ac847",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "cf5503bb-6be3-4507-bbc9-137059ae6541",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "1298bc39-4ff6-4b47-94e8-077dedcf4947",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "496c9373-7c04-4645-8eb1-43f72fdef2b7",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "252ae33d-a5a4-4e3c-a08f-b2ed34ab8207",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3c7ce774-3d4a-4f84-89ca-3fd9bec1b06c",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "1c6a4ee7-bcad-4b5d-ba25-43dcda9ea6fa",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "1d0c4cb2-a4a5-4227-ac69-8fba7fb0d3f9",
+      "title": "Boîte en forme de tête de femme masquée"
+    },
+    {
+      "uuid": "3209f31e-837a-48e9-832c-8012b65d3ed2",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "b62e8082-b58a-4060-bf2c-733e586eae54",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "bf2e8287-1660-4658-a34a-42073ede11e9",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "382c50b8-d276-412c-b2c1-99415be2665d",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "541a2850-98d3-44f5-9cfb-08f91d45f2d9",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "b352d608-2830-4e7e-9d7f-b2c80a30b88b",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "0cf156ae-2b39-4283-82c9-8e61df83ed18",
+      "title": "Boîte, peut-être à cure-dents"
+    },
+    {
+      "uuid": "9f6f1d12-d66e-47a4-8c7a-aacc46d196d7",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "d9bd2f81-bfee-4f3c-a3f3-ef5e1b0faa5c",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "06668409-10f2-47a9-998f-c35ac2c9dce5",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "47b95224-2448-44aa-baec-48c01fbde0b8",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "957b10cc-ba66-45b0-b659-091f856f4052",
+      "title": "Portrait d'une jeune femme brune en Flore"
+    },
+    {
+      "uuid": "3cd1953d-aa97-482a-ba7d-a81fd20c4ee4",
+      "title": "Boîte, peut-être à cure-dents"
+    },
+    {
+      "uuid": "b5b01ad2-412b-4d12-b00e-72a0d7befa32",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "f25be29b-f314-45a5-8878-f9ac136c016a",
+      "title": "Etui"
+    },
+    {
+      "uuid": "25a66ca5-a69c-477d-aad9-5b9d0292a46d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "3a56ca2d-9a65-4822-808c-a038dd1b4cd9",
+      "title": "Jeune fille au panier de cerises"
+    },
+    {
+      "uuid": "57093d5b-d9ae-43a3-8758-18fca8d160eb",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5ee77e6c-7820-4fa6-b9b0-8546fae18141",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "75725779-16dc-4253-9b33-f49f6cbe8994",
+      "title": "Portrait d'une petite fille"
+    },
+    {
+      "uuid": "e137a161-f8c4-47e6-8f25-ea6480053fc1",
+      "title": "Portrait d'homme"
+    },
+    {
+      "uuid": "b3f43f7c-0498-47ff-a496-33a76e78ee50",
+      "title": "Portrait de femme en manière de camée"
+    },
+    {
+      "uuid": "1a1ae7d3-6066-4cb3-afe3-3faa725bf9fd",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "e7f834f1-e48f-40a3-8aa3-e11834f05dec",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "786178fc-1bec-433c-8467-8cfba1037163",
+      "title": "Etui"
+    },
+    {
+      "uuid": "8419c255-6ccc-413f-8917-81c17248941f",
+      "title": "Etui en forme de bébé emmailloté"
+    },
+    {
+      "uuid": "c7450157-1298-40c8-ab56-de4188df3520",
+      "title": "Jeune garçon tenant un panier enfermant deux pigeons"
+    },
+    {
+      "uuid": "6b790371-ea44-4462-a2d8-f0b3ce7db72c",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "2b18dec1-89e7-4a77-96a8-a3845fe94885",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "f9537fae-9ccd-400f-a4f8-221e36715f18",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "ed2ac2c2-e4bc-4958-92d4-ea65aff0d0a0",
+      "title": "Un campement oriental"
+    },
+    {
+      "uuid": "ec89b6bf-a639-4493-86f2-23c0a29c65b5",
+      "title": "L'Aimable Paysanne"
+    },
+    {
+      "uuid": "e1738e66-281c-467a-bb26-299a6c5a78e2",
+      "title": "Portrait d'un jeune homme"
+    },
+    {
+      "uuid": "8e8db28a-8b50-408f-a198-1871433ce791",
+      "title": "Boîte à musique"
+    },
+    {
+      "uuid": "919afd2f-7e38-4bd4-aa8e-b8f3543db015",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "3295d67e-f4ac-4e47-9d19-7535f7f30205",
+      "title": "Etui"
+    },
+    {
+      "uuid": "19a43b60-3ae3-404d-a223-9662c2cf0782",
+      "title": "L'Enlèvement d'Hélène, d'après Guido Reni"
+    },
+    {
+      "uuid": "27c80afe-6d19-4b0c-bcb9-b6a756cc0eea",
+      "title": "Jeune femme assise sur un banc"
+    },
+    {
+      "uuid": "0f65a4a7-5ece-46a4-a4b8-cf735a417d53",
+      "title": "Portrait de Mme de Kercado"
+    },
+    {
+      "uuid": "1d73b7ec-ac20-41de-8f32-769841b36f96",
+      "title": "Portrait d'une jeune femme les yeux au ciel"
+    },
+    {
+      "uuid": "9655c947-4412-4fe4-9598-3f12e2c0ec7c",
+      "title": "Portrait de deux fillettes"
+    },
+    {
+      "uuid": "d4e30205-bedc-4cb0-bd6c-51b6fe605a26",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ef4673bb-e2e2-4b6d-bce6-89786ed4c787",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "aac851c0-a34c-4244-a87b-a079f35faa8a",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "aa9866a8-bdb6-4448-8152-8f90b0254f73",
+      "title": "Etui"
+    },
+    {
+      "uuid": "a1202117-729d-444c-af30-716998ca7084",
+      "title": "Portrait de jeune femme au fichu bleu"
+    },
+    {
+      "uuid": "ec57ea95-fb00-4039-98bf-4e175085d88b",
+      "title": "Portrait de jeune femme au fichu blanc"
+    },
+    {
+      "uuid": "a42446f5-72ca-4410-b865-249c424eb615",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "79a58690-9f09-4e1d-973d-1c17bbae8bd4",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "2a3cd611-4053-48b3-bec8-89c3fc7be47e",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "559913eb-fecd-484c-b476-9885d1a21a1f",
+      "title": "Diane au bain entourée de cinq nymphes"
+    },
+    {
+      "uuid": "8621cfe3-287e-4e48-a3f4-3a8152c7cab0",
+      "title": "Portrait de la duchesse d'Orléans"
+    },
+    {
+      "uuid": "73a9e79c-617a-4b8b-9133-987249eba92c",
+      "title": "Portrait présumé d'Amalia-Wilhelmine de Habsbourg, tenant la miniature de son époux, le futur empereur d'Allemagne Joseph 1er"
+    },
+    {
+      "uuid": "c616975f-1e20-4dd7-a6ad-a6b031c62000",
+      "title": "La Toilette matinale"
+    },
+    {
+      "uuid": "be62f585-142d-4bd5-8ffc-77e9a72b19b4",
+      "title": "Etui"
+    },
+    {
+      "uuid": "5d24f19f-033d-4e7b-88bd-e5ea071e7585",
+      "title": "Etui-porte-plume"
+    },
+    {
+      "uuid": "b44d9bd4-89ed-4ebd-8ecc-947965f6d162",
+      "title": "Soucoupe"
+    },
+    {
+      "uuid": "f744b70e-3b23-4898-86b2-be3334dc054f",
+      "title": "Portrait de la Duchesse de Bassano"
+    },
+    {
+      "uuid": "425fd705-e2e4-4448-a9f6-8bd6d7046742",
+      "title": "Portrait d'une femme assise dans un fauteuil rouge"
+    },
+    {
+      "uuid": "d3fa9128-e375-4bb2-901c-c350fdbcff6e",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "94f6ce64-f320-4b7e-9710-8b07a20c474d",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "1e5a943e-4631-4044-9bdd-65c936fb4bff",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "f1d183f7-e1fb-46be-ac9b-221f126dccce",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3de896e7-3d6c-4b17-8ea0-4876bae11dca",
+      "title": "Portrait d'une jeune femme en Flore"
+    },
+    {
+      "uuid": "0b6a6742-eaa4-41fe-aba3-434659da2537",
+      "title": "Couple se promenant dans un parc"
+    },
+    {
+      "uuid": "c1d44a58-b33f-46e8-833b-f7ef993330eb",
+      "title": "Etui"
+    },
+    {
+      "uuid": "c272c58a-e0b0-4e68-a041-004646924284",
+      "title": "Boîte en forme de dromadaire"
+    },
+    {
+      "uuid": "9aff6a22-9d0c-4ff6-aa5b-ceefe2dbbc27",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "f6f09598-0510-4e62-952a-1921ee0cfe72",
+      "title": "Soucoupe"
+    },
+    {
+      "uuid": "d75ef847-8199-4034-91de-a65253bf161d",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "6613a39a-dc67-4a4f-84b4-11b48fbe436c",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "40e5813f-abc5-42d6-af32-2d5da8d9d83c",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "b1b34be2-ebee-4174-8858-2e3c575700a3",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5586450c-aff4-4f8f-8f00-639ea080544e",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "47b95224-2448-44aa-baec-48c01fbde0b8",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "957b10cc-ba66-45b0-b659-091f856f4052",
+      "title": "Portrait d'une jeune femme brune en Flore"
+    },
+    {
+      "uuid": "3cd1953d-aa97-482a-ba7d-a81fd20c4ee4",
+      "title": "Boîte, peut-être à cure-dents"
+    },
+    {
+      "uuid": "b5b01ad2-412b-4d12-b00e-72a0d7befa32",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "f25be29b-f314-45a5-8878-f9ac136c016a",
+      "title": "Etui"
+    },
+    {
+      "uuid": "25a66ca5-a69c-477d-aad9-5b9d0292a46d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "3a56ca2d-9a65-4822-808c-a038dd1b4cd9",
+      "title": "Jeune fille au panier de cerises"
+    },
+    {
+      "uuid": "57093d5b-d9ae-43a3-8758-18fca8d160eb",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5ee77e6c-7820-4fa6-b9b0-8546fae18141",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "75725779-16dc-4253-9b33-f49f6cbe8994",
+      "title": "Portrait d'une petite fille"
+    },
+    {
+      "uuid": "e137a161-f8c4-47e6-8f25-ea6480053fc1",
+      "title": "Portrait d'homme"
+    },
+    {
+      "uuid": "b3f43f7c-0498-47ff-a496-33a76e78ee50",
+      "title": "Portrait de femme en manière de camée"
+    },
+    {
+      "uuid": "41b5d962-d857-4ad3-a92c-76c6eb38827f",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "9b664b4e-9279-499e-a96c-e870ef0cb41e",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "8494ccc5-33bb-45d4-bd4d-daa1db789fd8",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "92d4c23c-3dfa-4818-aa17-87e939b9d089",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "2f94e64f-0f81-473f-a856-f958296c5c06",
+      "title": "Vénus accoudée à une colonne"
+    },
+    {
+      "uuid": "4b655fa5-661d-47ff-8a71-9859028b9742",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "037f4c44-3d5a-4b5e-88b4-ef38114c96ae",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "90a037b6-2a29-430b-b16b-6481da03e9dc",
+      "title": "Etui à messages"
+    },
+    {
+      "uuid": "205e5d36-6810-4a9f-933c-14aa86252da1",
+      "title": "Etui à messages"
+    },
+    {
+      "uuid": "24483375-01e1-47a7-9d65-2393bc61a285",
+      "title": "Drageoir en forme d'œuf"
+    },
+    {
+      "uuid": "c3996dac-9d6a-4d0d-a5af-b605a49b456b",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ada9b024-48b9-4569-80e1-7556e6d4baa4",
+      "title": "Portrait de fillette avec un chien"
+    },
+    {
+      "uuid": "4c114604-3e24-4fa0-83d4-f05782f82820",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "78f27799-7275-4f6c-ad33-d5f4e27c8799",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "dbdeb7f0-45dc-4959-9ac4-c1837355d3a3",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "402f36e3-66a9-4758-9490-147f38aeb9fa",
+      "title": "Portrait de Mademoiselle Raucourt"
+    },
+    {
+      "uuid": "5a1fb498-dbf8-4461-aed1-5ed587302da8",
+      "title": "Portrait d'une jeune femme blonde"
+    },
+    {
+      "uuid": "8f7cfdd4-0fbe-4b0d-a7ef-594e4714b40e",
+      "title": "Jeune femme au fichu blanc"
+    },
+    {
+      "uuid": "588065cd-e0fc-4ae0-9ed4-4366c4722488",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "270f208a-6e97-4722-95b0-eee1b77d3a07",
+      "title": "Vue de l'île de Santa Maria delle Grazie"
+    },
+    {
+      "uuid": "990e1c04-9871-44ac-b200-39ad86a23fab",
+      "title": "Etui en forme d'enfant"
+    },
+    {
+      "uuid": "1e0068cd-2648-42de-928d-3afa7c7d8886",
+      "title": "Etui"
+    },
+    {
+      "uuid": "862ee769-0512-40e7-843a-8888050b1e83",
+      "title": "Etui à messages"
+    },
+    {
+      "uuid": "a27d217e-5bea-4e48-8e95-d477ac92b235",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "b2c1d82e-6370-4587-ad7f-81a029b2eee7",
+      "title": "Etui formant lunette"
+    },
+    {
+      "uuid": "ecf9c311-5bba-4675-a335-a5d2f01756db",
+      "title": "Portrait du Président de Lamoignon"
+    },
+    {
+      "uuid": "507bf4e1-eeaa-4d00-8275-412dbb1b975b",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "92c018f3-8280-44a4-a6a4-c5c9518790e7",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "3812b786-9884-4d08-a39c-cbe332e4fce0",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "f91ca379-fd99-4c5d-baf4-c1cda8741c47",
+      "title": "Madone à l'enfant"
+    },
+    {
+      "uuid": "b25718c0-ef99-4360-a11b-b3898c46e746",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "40d7f113-3fb1-4221-9f1f-f83b3e2ada03",
+      "title": "Portrait d'un fermier général"
+    },
+    {
+      "uuid": "1cfb566c-f23d-48ea-9f6e-dcab4b055237",
+      "title": "Vue de l'île de San Cristoforo di Murano"
+    },
+    {
+      "uuid": "80820b2f-c8ef-4e07-a415-09b13c1de189",
+      "title": "Bacchus et Erigone"
+    },
+    {
+      "uuid": "811309f3-f43b-44b6-a9b4-c7b1d069a882",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "a11bf630-2598-4f42-a4ca-e5a8189341cd",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "374a1eb5-abbd-490f-bfce-25cd467e817e",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "9ade800e-1dbd-40b8-94f5-aeabee499816",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "e527c2dc-2417-4810-bef2-551a1e668730",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ca653dc2-6122-46ed-8d88-3e58254ab838",
+      "title": "Etui"
+    },
+    {
+      "uuid": "4d9130ed-72de-4a4e-8c4e-204fb35353a2",
+      "title": "Etui"
+    },
+    {
+      "uuid": "f0e99e99-acf0-4c17-b4d6-26936716a3a9",
+      "title": "Portrait de Lady Hamilton d'après Georges Romney"
+    },
+    {
+      "uuid": "85a26c5c-7b5e-4306-9044-bd1e3e5220ec",
+      "title": "Portrait de Margaret \"Peg\" Woffington"
+    },
+    {
+      "uuid": "dcff95d8-22af-495d-9220-dacdaefbb352",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "d0b88b00-628c-4c47-b2e5-a44b6b03bac8",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "80cd6d38-c8aa-4d70-b645-6e87130b8675",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "c64b4af2-d874-4df0-b53f-f1ca55562d03",
+      "title": "Portrait de jeune femme"
+    },
+    {
+      "uuid": "affb8022-4db0-4a1a-a206-fc8901fd13f4",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "6712749f-f985-4ebe-9160-677b2fb31573",
+      "title": "Portrait présumé de la comtesse d'Angiviller en robe bleue à dentelle"
+    },
+    {
+      "uuid": "a97f93e8-b3fa-4f89-8696-ad67d3150e33",
+      "title": "Portrait d'Alexis Piron"
+    },
+    {
+      "uuid": "be62f585-142d-4bd5-8ffc-77e9a72b19b4",
+      "title": "Etui"
+    },
+    {
+      "uuid": "5d24f19f-033d-4e7b-88bd-e5ea071e7585",
+      "title": "Etui-porte-plume"
+    },
+    {
+      "uuid": "b44d9bd4-89ed-4ebd-8ecc-947965f6d162",
+      "title": "Soucoupe"
+    },
+    {
+      "uuid": "f744b70e-3b23-4898-86b2-be3334dc054f",
+      "title": "Portrait de la Duchesse de Bassano"
+    },
+    {
+      "uuid": "425fd705-e2e4-4448-a9f6-8bd6d7046742",
+      "title": "Portrait d'une femme assise dans un fauteuil rouge"
+    },
+    {
+      "uuid": "d3fa9128-e375-4bb2-901c-c350fdbcff6e",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "94f6ce64-f320-4b7e-9710-8b07a20c474d",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "1e5a943e-4631-4044-9bdd-65c936fb4bff",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "8621cfe3-287e-4e48-a3f4-3a8152c7cab0",
+      "title": "Portrait de la duchesse d'Orléans"
+    },
+    {
+      "uuid": "73a9e79c-617a-4b8b-9133-987249eba92c",
+      "title": "Portrait présumé d'Amalia-Wilhelmine de Habsbourg, tenant la miniature de son époux, le futur empereur d'Allemagne Joseph 1er"
+    },
+    {
+      "uuid": "c616975f-1e20-4dd7-a6ad-a6b031c62000",
+      "title": "La Toilette matinale"
+    },
+    {
+      "uuid": "c1d44a58-b33f-46e8-833b-f7ef993330eb",
+      "title": "Etui"
+    },
+    {
+      "uuid": "c272c58a-e0b0-4e68-a041-004646924284",
+      "title": "Boîte en forme de dromadaire"
+    },
+    {
+      "uuid": "9aff6a22-9d0c-4ff6-aa5b-ceefe2dbbc27",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "f6f09598-0510-4e62-952a-1921ee0cfe72",
+      "title": "Soucoupe"
+    },
+    {
+      "uuid": "d75ef847-8199-4034-91de-a65253bf161d",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "6613a39a-dc67-4a4f-84b4-11b48fbe436c",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "40e5813f-abc5-42d6-af32-2d5da8d9d83c",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "b1b34be2-ebee-4174-8858-2e3c575700a3",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5586450c-aff4-4f8f-8f00-639ea080544e",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "f1d183f7-e1fb-46be-ac9b-221f126dccce",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3de896e7-3d6c-4b17-8ea0-4876bae11dca",
+      "title": "Portrait d'une jeune femme en Flore"
+    },
+    {
+      "uuid": "0b6a6742-eaa4-41fe-aba3-434659da2537",
+      "title": "Couple se promenant dans un parc"
+    },
+    {
+      "uuid": "3cd1953d-aa97-482a-ba7d-a81fd20c4ee4",
+      "title": "Boîte, peut-être à cure-dents"
+    },
+    {
+      "uuid": "b5b01ad2-412b-4d12-b00e-72a0d7befa32",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "f25be29b-f314-45a5-8878-f9ac136c016a",
+      "title": "Etui"
+    },
+    {
+      "uuid": "25a66ca5-a69c-477d-aad9-5b9d0292a46d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "3a56ca2d-9a65-4822-808c-a038dd1b4cd9",
+      "title": "Jeune fille au panier de cerises"
+    },
+    {
+      "uuid": "57093d5b-d9ae-43a3-8758-18fca8d160eb",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5ee77e6c-7820-4fa6-b9b0-8546fae18141",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "75725779-16dc-4253-9b33-f49f6cbe8994",
+      "title": "Portrait d'une petite fille"
+    },
+    {
+      "uuid": "47b95224-2448-44aa-baec-48c01fbde0b8",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "957b10cc-ba66-45b0-b659-091f856f4052",
+      "title": "Portrait d'une jeune femme brune en Flore"
+    },
+    {
+      "uuid": "1a1ae7d3-6066-4cb3-afe3-3faa725bf9fd",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "e7f834f1-e48f-40a3-8aa3-e11834f05dec",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "786178fc-1bec-433c-8467-8cfba1037163",
+      "title": "Etui"
+    },
+    {
+      "uuid": "8419c255-6ccc-413f-8917-81c17248941f",
+      "title": "Etui en forme de bébé emmailloté"
+    },
+    {
+      "uuid": "c7450157-1298-40c8-ab56-de4188df3520",
+      "title": "Jeune garçon tenant un panier enfermant deux pigeons"
+    },
+    {
+      "uuid": "6b790371-ea44-4462-a2d8-f0b3ce7db72c",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "2b18dec1-89e7-4a77-96a8-a3845fe94885",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "e137a161-f8c4-47e6-8f25-ea6480053fc1",
+      "title": "Portrait d'homme"
+    },
+    {
+      "uuid": "b3f43f7c-0498-47ff-a496-33a76e78ee50",
+      "title": "Portrait de femme en manière de camée"
+    },
+    {
+      "uuid": "8e8db28a-8b50-408f-a198-1871433ce791",
+      "title": "Boîte à musique"
+    },
+    {
+      "uuid": "919afd2f-7e38-4bd4-aa8e-b8f3543db015",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "3295d67e-f4ac-4e47-9d19-7535f7f30205",
+      "title": "Etui"
+    },
+    {
+      "uuid": "40f1a2bc-8b34-4621-8e92-390ab5a96dd2",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "9fea1201-c37a-408b-84f0-64bf4e1317bc",
+      "title": "Jeune fille à la colombe"
+    },
+    {
+      "uuid": "93cae572-8445-46fd-bea1-76a7fe514c1a",
+      "title": "Portrait d'un homme en habit de magistrat"
+    },
+    {
+      "uuid": "6401e43c-8499-4b34-94ee-85fb9c5b5b98",
+      "title": "Portrait présumé de Lady Margaret Chudleigh"
+    },
+    {
+      "uuid": "a3c921cc-7bad-45fe-9d9c-f9e8e2c75395",
+      "title": "L'Étude résistant au passage du temps"
+    },
+    {
+      "uuid": "270f208a-6e97-4722-95b0-eee1b77d3a07",
+      "title": "Vue de l'île de Santa Maria delle Grazie"
+    },
+    {
+      "uuid": "990e1c04-9871-44ac-b200-39ad86a23fab",
+      "title": "Etui en forme d'enfant"
+    },
+    {
+      "uuid": "1e0068cd-2648-42de-928d-3afa7c7d8886",
+      "title": "Etui"
+    },
+    {
+      "uuid": "862ee769-0512-40e7-843a-8888050b1e83",
+      "title": "Etui à messages"
+    },
+    {
+      "uuid": "a27d217e-5bea-4e48-8e95-d477ac92b235",
+      "title": "Drageoir"
+    },
+    {
+      "uuid": "b2c1d82e-6370-4587-ad7f-81a029b2eee7",
+      "title": "Etui formant lunette"
+    },
+    {
+      "uuid": "ecf9c311-5bba-4675-a335-a5d2f01756db",
+      "title": "Portrait du Président de Lamoignon"
+    },
+    {
+      "uuid": "507bf4e1-eeaa-4d00-8275-412dbb1b975b",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "92c018f3-8280-44a4-a6a4-c5c9518790e7",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "3812b786-9884-4d08-a39c-cbe332e4fce0",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "f91ca379-fd99-4c5d-baf4-c1cda8741c47",
+      "title": "Madone à l'enfant"
+    },
+    {
+      "uuid": "b25718c0-ef99-4360-a11b-b3898c46e746",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "40d7f113-3fb1-4221-9f1f-f83b3e2ada03",
+      "title": "Portrait d'un fermier général"
+    },
+    {
+      "uuid": "1cfb566c-f23d-48ea-9f6e-dcab4b055237",
+      "title": "Vue de l'île de San Cristoforo di Murano"
+    },
+    {
+      "uuid": "80820b2f-c8ef-4e07-a415-09b13c1de189",
+      "title": "Bacchus et Erigone"
+    },
+    {
+      "uuid": "811309f3-f43b-44b6-a9b4-c7b1d069a882",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "a11bf630-2598-4f42-a4ca-e5a8189341cd",
+      "title": "Etui à cire"
+    },
+    {
+      "uuid": "374a1eb5-abbd-490f-bfce-25cd467e817e",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "9ade800e-1dbd-40b8-94f5-aeabee499816",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "e527c2dc-2417-4810-bef2-551a1e668730",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ca653dc2-6122-46ed-8d88-3e58254ab838",
+      "title": "Etui"
+    },
+    {
+      "uuid": "4d9130ed-72de-4a4e-8c4e-204fb35353a2",
+      "title": "Etui"
+    },
+    {
+      "uuid": "f0e99e99-acf0-4c17-b4d6-26936716a3a9",
+      "title": "Portrait de Lady Hamilton d'après Georges Romney"
+    },
+    {
+      "uuid": "85a26c5c-7b5e-4306-9044-bd1e3e5220ec",
+      "title": "Portrait de Margaret \"Peg\" Woffington"
+    },
+    {
+      "uuid": "dcff95d8-22af-495d-9220-dacdaefbb352",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "d0b88b00-628c-4c47-b2e5-a44b6b03bac8",
+      "title": "Portrait d'un homme"
+    },
+    {
+      "uuid": "80cd6d38-c8aa-4d70-b645-6e87130b8675",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "86f99e7a-7030-4d3c-b1f5-2435f46266f0",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "ccf4de90-746c-4eae-8c3d-2179224b92be",
+      "title": "Pendule en forme de vase"
+    },
+    {
+      "uuid": "7d1772a0-0727-4157-a06b-8d8f09a8f5f8",
+      "title": "Portrait de femme tenant un livre"
+    },
+    {
+      "uuid": "8579dc0a-dc97-4d96-8e06-b78e4cc6bc91",
+      "title": "Portrait de jeune femme"
+    },
+    {
+      "uuid": "311a4d8a-6359-40bf-bab9-63c3427378bf",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "9154bd1d-6b0f-4c14-b0b8-4cfd2b545bb4",
+      "title": "Buste présumé de Françoise-Thérèse de Choiseul-Stainville"
+    },
+    {
+      "uuid": "46e9efd1-bf33-4991-a70d-a35bf94c6200",
+      "title": "Applique à deux lumières en forme de caducée"
+    },
+    {
+      "uuid": "d441499f-836e-48ab-97f1-a5f937a8ff41",
+      "title": "Applique à deux lumières en forme de caducée"
+    },
+    {
+      "uuid": "399d2d57-11a8-41d4-92c0-98bfe9b0a5cb",
+      "title": "Psyché et l'Amour"
+    },
+    {
+      "uuid": "f8df8b60-d251-4932-a7b6-c923f487c1a9",
+      "title": "Danaé recevant la pluie d'or"
+    },
+    {
+      "uuid": "39ddb4e9-3cea-4108-af65-25a5475a7331",
+      "title": "Vase à décor de roses"
+    },
+    {
+      "uuid": "6981d2e5-7a27-4365-b4f4-8dabb474baeb",
+      "title": "Vase à décor de roses"
+    },
+    {
+      "uuid": "c9c7e39c-3e45-44a6-a02e-978f6c14c5cb",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "e55dfd8f-cf86-436f-b8e4-41cf7d421056",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "e21d8a47-6a3b-4d2d-a1c8-0f767e6c9a12",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "75786834-3821-4908-aece-aa8de56ee1ae",
+      "title": "Portrait d'homme"
+    },
+    {
+      "uuid": "b9099c91-54db-46fd-8ed8-3d64c577e064",
+      "title": "Chemin dans les terres et les châtaigniers"
+    },
+    {
+      "uuid": "a833d080-39bf-46c0-a337-6571d7eff12d",
+      "title": "Buste d’Ernest Cognacq"
+    },
+    {
+      "uuid": "ff572daf-100c-4242-a11d-280a557d0cda",
+      "title": "Portrait d'homme"
+    },
+    {
+      "uuid": "67c2cd07-a5c6-4fc4-ab2a-2c8248dd05a2",
+      "title": "Groupe de six Amours jouant avec un chien"
+    },
+    {
+      "uuid": "b4a0eb47-39f8-4dec-8161-903570a5cbad",
+      "title": "Groupe de cinq Amours jouant avec des colombes"
+    },
+    {
+      "uuid": "af5f50fa-dc50-43fa-a240-ceb0922a1238",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "6ddb6247-5a1f-4f34-b3dc-9f031e024599",
+      "title": "Buste de Marie-Louise Cognacq, née Jay"
+    },
+    {
+      "uuid": "af5f50fa-dc50-43fa-a240-ceb0922a1238",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "6ddb6247-5a1f-4f34-b3dc-9f031e024599",
+      "title": "Buste de Marie-Louise Cognacq, née Jay"
+    },
+    {
+      "uuid": "b85ee600-81ac-43a7-98cb-ef3aba1c48e1",
+      "title": "Vase ovoïde en céladon bleu"
+    },
+    {
+      "uuid": "f3f428b1-b9ab-4b3a-9feb-f84191f6ec3a",
+      "title": "Applique à deux lumières en forme de terme surmonté d'un torse d'enfant"
+    },
+    {
+      "uuid": "c061db35-d685-414e-b92f-fddf9c4efeae",
+      "title": "Caprice, avec arc triomphal en ruine et paysage du bord de la lagune"
+    },
+    {
+      "uuid": "7b45f9ca-0cd5-413e-9c49-114690653e14",
+      "title": "Vase ovoïde en céladon bleu"
+    },
+    {
+      "uuid": "a3fc399e-95aa-4bb3-86a2-ee3b9cef09a8",
+      "title": "Applique à deux lumières en forme de terme surmonté d'un torse d'enfant"
+    },
+    {
+      "uuid": "2a7fc258-3fd8-4194-844e-469e302c3cf4",
+      "title": "Coffret-nécessaire à parfum"
+    },
+    {
+      "uuid": "8274ad0e-f603-44e0-8a2e-26b33b566281",
+      "title": "Le Repos sur la colline"
+    },
+    {
+      "uuid": "8ae625c8-ce9a-4d22-9e92-d916fb370e70",
+      "title": "Chenet en forme de personnage en costume chinois"
+    },
+    {
+      "uuid": "181b2483-a4f1-4b36-ab48-3895557e03d4",
+      "title": "Le marchand d'échaudés"
+    },
+    {
+      "uuid": "8a26c7b5-f7d2-4745-a7c9-2fa9eb3d943c",
+      "title": "Chenet en forme de personnage en costume chinois"
+    },
+    {
+      "uuid": "6f5ec884-0c30-49dd-85a3-c247dd330174",
+      "title": "Pierrot debout, dans un paysage"
+    },
+    {
+      "uuid": "7e4b9f73-413e-449b-b82f-c39500eb2208",
+      "title": "La loterie"
+    },
+    {
+      "uuid": "1e6f5ba6-e712-41f1-854f-0a67c5672348",
+      "title": "Promenade dans un parc"
+    },
+    {
+      "uuid": "537124fb-a793-4c99-8984-2269ad00c795",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "d74dc2f8-a25d-4edc-878d-4394ba57df8a",
+      "title": "Coffret-nécessaire à écrire"
+    },
+    {
+      "uuid": "c33a3a56-9185-4d96-85fe-688dd7f283c4",
+      "title": "Armoire basse ou d'appui"
+    },
+    {
+      "uuid": "0606609c-ce95-4f12-b3f9-ae3d98b9c065",
+      "title": "Coffret-nécessaire à écrire"
+    },
+    {
+      "uuid": "4e000bd1-730c-4011-bf1b-5656d90fce55",
+      "title": "La Toilette"
+    },
+    {
+      "uuid": "ec6bd539-f6d0-49ed-9c17-5a1c06072677",
+      "title": "La Partie de dames"
+    },
+    {
+      "uuid": "afb36e5c-1b99-445a-92e9-35a356440f47",
+      "title": "Le Bain"
+    },
+    {
+      "uuid": "f2e27a6b-44f8-43c1-b02f-e1b99e83fa69",
+      "title": "Le Dénicheur de moineaux"
+    },
+    {
+      "uuid": "cacaf26b-df2b-45b1-9fbf-b48e80424e50",
+      "title": "Applique à deux lumières ornée d'une tête de bacchante"
+    },
+    {
+      "uuid": "677e252c-861c-48c2-ad5d-0411d05b7b2a",
+      "title": "Les Plaisirs du bain"
+    },
+    {
+      "uuid": "b8853609-f468-4ebb-bdc4-4edbcbdfd528",
+      "title": "Applique à deux lumières ornée d'une tête de bacchante"
+    },
+    {
+      "uuid": "ae16665f-f439-4cf7-942b-541afab10c2b",
+      "title": "Vase en fluorite"
+    },
+    {
+      "uuid": "8c1751e7-41b6-4033-b46f-c5f2b349de09",
+      "title": "Cheval harnaché se cabrant"
+    },
+    {
+      "uuid": "cbc65051-648c-4dcc-99d3-7602db5e7cd8",
+      "title": "Montre"
+    },
+    {
+      "uuid": "4fcca1bf-6f06-439d-aa39-3cb763b9077c",
+      "title": "Eléphant"
+    },
+    {
+      "uuid": "777eccc3-3ad1-483e-ab42-e6371115e8b6",
+      "title": "Léopard couché"
+    },
+    {
+      "uuid": "6c0d65bb-656f-4ee3-b3b6-39455566ba7b",
+      "title": "Cheval harnaché se cabrant"
+    },
+    {
+      "uuid": "720dbb19-a083-47b9-97fb-e1b3acbe01cc",
+      "title": "L'Amour au manchon ou L'Hiver"
+    },
+    {
+      "uuid": "c99d4b17-31c5-4f33-aaee-764bd6d651e2",
+      "title": "Loupe"
+    },
+    {
+      "uuid": "77143e6d-4a19-4356-8239-aeaf5c2db6b8",
+      "title": "Chien assis sur un coussin"
+    },
+    {
+      "uuid": "759dd9c2-4114-4e80-a906-cdef9fbdc5e7",
+      "title": "Jeune femme dansant"
+    },
+    {
+      "uuid": "18f33100-5859-4da3-872e-d16ee4cde3be",
+      "title": "Trois études d'un chien"
+    },
+    {
+      "uuid": "5a27a18f-466c-44a7-9ce2-f017bfcac334",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "33ebb441-0993-4514-8ebb-c2fd77243404",
+      "title": "Femme portant un faucon"
+    },
+    {
+      "uuid": "cc82e941-3998-49d6-a8b8-f50064cb0f27",
+      "title": "Chien debout sur un coussin"
+    },
+    {
+      "uuid": "2308e88b-2d90-401f-9cbb-59c52b04d84a",
+      "title": "Candélabre à deux branches garni d'un oiseau et de fleurs"
+    },
+    {
+      "uuid": "a6891b29-df27-4406-86f3-d4d098d10bba",
+      "title": "Chien de chasse se grattant"
+    },
+    {
+      "uuid": "1348632e-d3c6-479a-a25a-ba1677ed60a6",
+      "title": "Enfant jouant de la cornemuse, entre un chien et un mouton"
+    },
+    {
+      "uuid": "5e3baaaa-c48e-4d78-8634-1d0d15520975",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "95533502-96af-4cd6-9187-5c3b3112e730",
+      "title": "Berger tenant une corbeille de fruits"
+    },
+    {
+      "uuid": "39afb83d-a250-4e7c-bcd3-15847d44b5fb",
+      "title": "Petit perroquet posé sur un tronc d'arbre"
+    },
+    {
+      "uuid": "c4e0084a-b204-42b6-b251-b6133e881d5d",
+      "title": "Flore ou Le Printemps"
+    },
+    {
+      "uuid": "5e62dea6-1291-4122-b74d-71a742cde172",
+      "title": "Le Déjeuner champêtre"
+    },
+    {
+      "uuid": "508afb4e-1996-4c05-baee-b46b7859cfda",
+      "title": "Tabatière pour deux tabacs formant lorgnette"
+    },
+    {
+      "uuid": "34726ac3-1883-4843-ae88-cefa9b3e7c22",
+      "title": "Carlin assis sur un coussin"
+    },
+    {
+      "uuid": "5e3baaaa-c48e-4d78-8634-1d0d15520975",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "95533502-96af-4cd6-9187-5c3b3112e730",
+      "title": "Berger tenant une corbeille de fruits"
+    },
+    {
+      "uuid": "39afb83d-a250-4e7c-bcd3-15847d44b5fb",
+      "title": "Petit perroquet posé sur un tronc d'arbre"
+    },
+    {
+      "uuid": "c4e0084a-b204-42b6-b251-b6133e881d5d",
+      "title": "Flore ou Le Printemps"
+    },
+    {
+      "uuid": "7d8a54d9-09ff-453d-bfb3-907149bfcffa",
+      "title": "La Bouquetière"
+    },
+    {
+      "uuid": "5e62dea6-1291-4122-b74d-71a742cde172",
+      "title": "Le Déjeuner champêtre"
+    },
+    {
+      "uuid": "508afb4e-1996-4c05-baee-b46b7859cfda",
+      "title": "Tabatière pour deux tabacs formant lorgnette"
+    },
+    {
+      "uuid": "34726ac3-1883-4843-ae88-cefa9b3e7c22",
+      "title": "Carlin assis sur un coussin"
+    },
+    {
+      "uuid": "81188ba4-82e9-4f3c-b744-58443a7cb69d",
+      "title": "Groupe de cinq Amours jouant avec deux moutons"
+    },
+    {
+      "uuid": "6be1df99-d1a9-47f8-8833-5addf045881b",
+      "title": "Jeune chasseur avec ses trois chiens"
+    },
+    {
+      "uuid": "67540ce1-9729-4840-bce5-bb3daa8d7dc6",
+      "title": "Jeune femme debout tenant à la main un livre de musique"
+    },
+    {
+      "uuid": "11e8ad05-62a2-45cb-b1e1-27ae15c86bd3",
+      "title": "Carlin assis sur un coussin"
+    },
+    {
+      "uuid": "5a998e91-3c3b-4175-9721-157e714b35d0",
+      "title": "L'Amour peintre"
+    },
+    {
+      "uuid": "7ea89d02-d5ed-48c7-a04b-3770b25e57c4",
+      "title": "Canapé"
+    },
+    {
+      "uuid": "16a0a7ab-c3fb-4c72-83f2-25e308d43237",
+      "title": "Boîte / bonbonnière"
+    },
+    {
+      "uuid": "119b0245-0281-44b0-a640-301762ff4c6e",
+      "title": "Le pasteur galant : La guirlande"
+    },
+    {
+      "uuid": "b9eb724b-80f6-4d06-b31a-a66dee788661",
+      "title": "Bergère tenant une cage"
+    },
+    {
+      "uuid": "8eee68c5-3d75-45d1-9b91-56be452c0bac",
+      "title": "Hercule supportant le globe céleste"
+    },
+    {
+      "uuid": "bcd4f411-1201-45ca-8b80-d54e22312bfc",
+      "title": "La ménagère écrivant dans son livre de comptes ou L'Econome"
+    },
+    {
+      "uuid": "8fe88d33-7dfd-4a3d-944f-9f396a156ff3",
+      "title": "L'Amour flûtiste"
+    },
+    {
+      "uuid": "a6831115-715d-4228-8123-0c4aa410f0de",
+      "title": "Annette et Lubin"
+    },
+    {
+      "uuid": "0c2d673d-ee69-4d57-a5b5-0125fc952cbb",
+      "title": "La cueillette des cerises"
+    },
+    {
+      "uuid": "ffeb199f-f313-4ab6-82c6-a67eee01b5bd",
+      "title": "Bergère filant et jeune enfant"
+    },
+    {
+      "uuid": "51322924-7084-4db9-914f-da8b39fe9a17",
+      "title": "Meuble d'appui"
+    },
+    {
+      "uuid": "b9c4bed0-bfba-49d3-a7ce-2032c5937691",
+      "title": "Bureau plat, dit \"de milieu\", à marqueterie de Boulle"
+    },
+    {
+      "uuid": "ebd892e2-1fb2-4c6a-a578-af09f4eded1c",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "45ea6ecd-eec5-40d8-9676-ecf60ca4a6b8",
+      "title": "Drageoir en forme de tatou"
+    },
+    {
+      "uuid": "a81a0384-997b-4a42-a90d-0ae90f766b66",
+      "title": "L'Amour au pot au lait"
+    },
+    {
+      "uuid": "1db84fa0-0686-4347-9114-1a095a968883",
+      "title": "Bergère et enfant s'amusant avec un chien"
+    },
+    {
+      "uuid": "359f614a-de2e-44f4-9e82-d0fa49e68ce3",
+      "title": "Commode en table d'applique, dite encore commode en console ou commode à perruques"
+    },
+    {
+      "uuid": "219309fd-84e7-4e88-8931-28b8ca21901a",
+      "title": "Etui"
+    },
+    {
+      "uuid": "430c3b8b-220c-4704-885e-30c566bfa614",
+      "title": "Etui à tablettes"
+    },
+    {
+      "uuid": "d318f037-c2d0-4a8d-87c1-e1ef8e4065f1",
+      "title": "Montre à double boîtier"
+    },
+    {
+      "uuid": "78937f2c-2da0-45da-94c6-a3de9b3633d5",
+      "title": "Pommeau de canne"
+    },
+    {
+      "uuid": "844ce65d-cb1b-40a8-b526-7e1481256a7a",
+      "title": "Portrait présumé de Marie-Thérèse de Savoie, comtesse d'Artois"
+    },
+    {
+      "uuid": "b07ed3f7-9cef-456c-85c3-b66fe275ebcf",
+      "title": "Etui"
+    },
+    {
+      "uuid": "04eb0551-964d-45c8-81b2-a04d5ba25201",
+      "title": "Etui à tablettes"
+    },
+    {
+      "uuid": "3c94d956-7b0a-4fa9-af89-f30c3f5b0806",
+      "title": "Montre à double boîtier"
+    },
+    {
+      "uuid": "9cd4f784-9854-4b62-86d4-74d0b953c99d",
+      "title": "Etui en forme de jambe"
+    },
+    {
+      "uuid": "7da14f49-8830-454d-8b5d-aed91b968323",
+      "title": "Châtelaine"
+    },
+    {
+      "uuid": "43dcf8e5-2d77-43ba-a143-e717b44a8537",
+      "title": "Montre"
+    },
+    {
+      "uuid": "c2b879a9-8feb-4ac1-8082-50e724bd1dbc",
+      "title": "Pommeau de canne"
+    },
+    {
+      "uuid": "dc33810d-98a2-434d-ba59-7436c7667f7d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ee067458-6b0d-43e4-af90-f692cf9055c7",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "0ee03448-4ba7-4b34-ae19-d124eddae411",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "c79ec4ce-7ce4-4fac-9a99-8f404e4cb6db",
+      "title": "Pommeau de canne"
+    },
+    {
+      "uuid": "da4aac30-d820-48a4-af6f-c1d4c4d167b6",
+      "title": "Flacon en forme de gourde plate"
+    },
+    {
+      "uuid": "d87f6ff7-1774-46b7-9621-71c462f14dce",
+      "title": "Etui"
+    },
+    {
+      "uuid": "029d79e8-f7d8-46c7-9e20-3341fe87470f",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "f9c333d4-338f-4f4d-868c-b92f4164e2f4",
+      "title": "Etude de deux figures de femmes, vues de dos"
+    },
+    {
+      "uuid": "dc33810d-98a2-434d-ba59-7436c7667f7d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ee067458-6b0d-43e4-af90-f692cf9055c7",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "0ee03448-4ba7-4b34-ae19-d124eddae411",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "c79ec4ce-7ce4-4fac-9a99-8f404e4cb6db",
+      "title": "Pommeau de canne"
+    },
+    {
+      "uuid": "da4aac30-d820-48a4-af6f-c1d4c4d167b6",
+      "title": "Flacon en forme de gourde plate"
+    },
+    {
+      "uuid": "d87f6ff7-1774-46b7-9621-71c462f14dce",
+      "title": "Etui"
+    },
+    {
+      "uuid": "029d79e8-f7d8-46c7-9e20-3341fe87470f",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "f9c333d4-338f-4f4d-868c-b92f4164e2f4",
+      "title": "Etude de deux figures de femmes, vues de dos"
+    },
+    {
+      "uuid": "9248aa7c-6223-4db2-99f2-94f73a7f84f3",
+      "title": "Montre"
+    },
+    {
+      "uuid": "06f5683f-7ae2-4339-979a-698280f5f029",
+      "title": "Montre"
+    },
+    {
+      "uuid": "1a59aa7a-9a21-4b0f-a47c-a3d3f5aa0175",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "8b89ec32-6ee9-4663-a3e9-9da559b2b8f1",
+      "title": "Etui à tablettes en forme de viole ou de violoncelle"
+    },
+    {
+      "uuid": "f4fb815d-b532-4a6a-8a7c-011946e51c8c",
+      "title": "Etui à crochets"
+    },
+    {
+      "uuid": "986dd04c-1248-4d48-82a4-6c72ba1409a2",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "9838dbc9-e703-45c4-9f5f-dd130075adc4",
+      "title": "Etude d'homme assis"
+    },
+    {
+      "uuid": "348439be-f0ab-4968-9df7-2e43e1c4f5e6",
+      "title": "Tête d'enfant"
+    },
+    {
+      "uuid": "c83b8e88-1594-4810-8402-7616b599fedf",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "bf1fccb6-8830-4690-876b-51fb8c08e479",
+      "title": "Montre en forme de flacon"
+    },
+    {
+      "uuid": "b73bab0a-2fcb-4d99-8fff-c98f31a0153d",
+      "title": "Etui"
+    },
+    {
+      "uuid": "ae82ff5f-3149-4791-b373-1e51e0b67a52",
+      "title": "Etui-nécessaire en forme d'urne"
+    },
+    {
+      "uuid": "3a6af8c3-a357-46f6-9569-8af0429c12e8",
+      "title": "Montre"
+    },
+    {
+      "uuid": "9bcf1e6c-84a6-43e5-82d4-bdd2d92ef631",
+      "title": "Montre en forme de mandoline"
+    },
+    {
+      "uuid": "03181df5-f174-441b-ba96-f1bcb102d604",
+      "title": "Châtelaine"
+    },
+    {
+      "uuid": "1cb2af74-c7a3-46f4-be18-f726490f393d",
+      "title": "Etui-nécessaire"
+    },
+    {
+      "uuid": "4fba7edf-ade0-433c-b9b7-5165df05c252",
+      "title": "La Demande en mariage"
+    },
+    {
+      "uuid": "649a5886-4480-4844-b676-f3ea53da8f5e",
+      "title": "Double flacon"
+    },
+    {
+      "uuid": "eb3a5341-09e7-422e-9a23-ecfa6e98b61e",
+      "title": "Lorgnette"
+    },
+    {
+      "uuid": "3e832ad8-a056-4a1d-b9f8-b660ad6b7b59",
+      "title": "Montre à double boîtier"
+    },
+    {
+      "uuid": "33ec18a2-756b-4406-b021-f1abf27e77c7",
+      "title": "Montre"
+    },
+    {
+      "uuid": "c61ec5fe-ec5c-44f5-9d14-7879d27e8f99",
+      "title": "Etui à messages"
+    },
+    {
+      "uuid": "25abf230-8970-4d53-b072-a8ca6e5ff1a4",
+      "title": "Etui à tablettes"
+    },
+    {
+      "uuid": "31eeef68-0db1-4c65-9ae7-60ecfe44b875",
+      "title": "Etui à tablettes"
+    },
+    {
+      "uuid": "d164d177-908b-4f11-a944-ae8bb68ba45f",
+      "title": "Montre"
+    },
+    {
+      "uuid": "75997732-4186-48a5-96b1-32e14fda4460",
+      "title": "Etui en forme de poisson articulé"
+    },
+    {
+      "uuid": "512ac5bc-f8a1-450c-b271-252832d0c832",
+      "title": "Etui-flacon en forme de tronc d'arbre avec un enfant"
+    },
+    {
+      "uuid": "f8c65e65-66cd-4a82-9f67-371a252b4fd3",
+      "title": "L'Automne"
+    },
+    {
+      "uuid": "43239e16-9fad-40f1-9291-0c8885887ef8",
+      "title": "Jeune paysan dansant"
+    },
+    {
+      "uuid": "07fca185-bf1e-4990-9842-e1a6ce0081ff",
+      "title": "Vase à quatre pans en céladon"
+    },
+    {
+      "uuid": "3b5549b1-3bbd-4dc3-8500-8e1028f088d7",
+      "title": "Tire-bouchon et son étui"
+    },
+    {
+      "uuid": "f2f480da-45c4-410b-b425-10a1a15e9437",
+      "title": "Le pasteur galant : Le jaloux"
+    },
+    {
+      "uuid": "cb4fabe2-0c61-4c6d-8134-652336295add",
+      "title": "L'Amour en costume polonais"
+    },
+    {
+      "uuid": "954ec393-f15c-4bbe-bcd5-0e2f13ad5b3e",
+      "title": "Pendentif ovale orné d'une miniature : Le couronnement de l'Amour"
+    },
+    {
+      "uuid": "5261ec16-66cb-49ef-8485-24bdf06a9824",
+      "title": "Jeune paysanne dansant"
+    },
+    {
+      "uuid": "31c0a7eb-1154-4cc1-95f6-641f961dde2a",
+      "title": "Boucle d'oreille ornée d'une miniature : \"L'Amour libéré\""
+    },
+    {
+      "uuid": "7d3c1d64-92e3-48bd-ac02-28eb5dff98ad",
+      "title": "Tire-bouchon et son étui"
+    },
+    {
+      "uuid": "a4d85848-6f03-4c1a-97c9-f7c3ed56f50b",
+      "title": "Epagneul bolonais assis sur un coussin"
+    },
+    {
+      "uuid": "d14fc1d1-a816-4863-88b5-c7313263bf20",
+      "title": "Les gourmands ou Les enfants buveurs de lait"
+    },
+    {
+      "uuid": "3953ce69-4895-436e-ace3-a550a67b74e5",
+      "title": "Pendentif ovale orné d'une miniature : Jeune femme écrivant"
+    },
+    {
+      "uuid": "9b615a82-7562-411a-90b3-5a2eda01db2c",
+      "title": "Pendeloque"
+    },
+    {
+      "uuid": "1e20eb58-c398-49a6-994a-33d7d9bee13c",
+      "title": "L'Amour châtié"
+    },
+    {
+      "uuid": "708d5534-b0a6-45b4-8940-622e4cc85077",
+      "title": "Décoration de l'ordre du Christ de Portugal"
+    },
+    {
+      "uuid": "d94293f5-764d-49c9-a669-110a91459ce7",
+      "title": "Grue posée sur un rocher"
+    },
+    {
+      "uuid": "a56b8b7d-9547-49b1-ad80-26982bbd82b5",
+      "title": "Couteau"
+    },
+    {
+      "uuid": "78fb2b2f-3f15-4100-911c-b5747dd498c7",
+      "title": "Capitano"
+    },
+    {
+      "uuid": "990e2429-3aac-4c8d-93ee-e7267c0c0353",
+      "title": "Grue posée sur un rocher"
+    },
+    {
+      "uuid": "a53f25fa-bef3-432d-bee8-87f861e01413",
+      "title": "Couteau à lame détachable"
+    },
+    {
+      "uuid": "c287e53c-2ad4-4eb8-8714-c2441e2cbaba",
+      "title": "Boîte à musique en forme de harpe"
+    },
+    {
+      "uuid": "8c3a734c-8245-44a6-9610-bb6b2fcbc13a",
+      "title": "Coupe ovoïde montée"
+    },
+    {
+      "uuid": "bf1f9fb4-a3f4-4fac-a414-0f067ee17e28",
+      "title": "Jeune chasseur portant un fusil"
+    },
+    {
+      "uuid": "947fa252-692a-4347-abfd-38b306f80b9a",
+      "title": "Le concert de flûtes"
+    },
+    {
+      "uuid": "3c02951b-aa37-4cdf-9522-8b61404b3e1f",
+      "title": "Couteau à lame rentrante"
+    },
+    {
+      "uuid": "0f5c1ab0-b1f6-418d-abd7-8c08a51aaeae",
+      "title": "Vénus assise tenant un carquois qu'elle remplit de roses"
+    },
+    {
+      "uuid": "654b3e1b-0031-4054-bfac-1268051e54cd",
+      "title": "La Source"
+    },
+    {
+      "uuid": "bb8cc545-2939-4640-a725-514d2c7a01dd",
+      "title": "Coupe en céladon"
+    },
+    {
+      "uuid": "02af3ca4-a117-49f5-9cb9-a6f2902e7b27",
+      "title": "Coupe ovoïde montée"
+    },
+    {
+      "uuid": "761bb6ff-dd0b-4360-bea9-45253cd59ea5",
+      "title": "Jeune homme saluant"
+    },
+    {
+      "uuid": "6a098ea0-14f1-4953-ade1-c517b981c89d",
+      "title": "Le Triomphe de Bacchus (titre attribué)"
+    },
+    {
+      "uuid": "e758da5d-f943-43da-85ef-e4df9372856d",
+      "title": "La Fontaine"
+    },
+    {
+      "uuid": "61492cc9-e418-43a4-a35c-3008df72c4fa",
+      "title": "Portrait d'une jeune femme tenant un agneau"
+    },
+    {
+      "uuid": "1dee0736-7dfc-4a89-bb9f-f7a42fb85bf5",
+      "title": "Couteau à lame rentrante"
+    },
+    {
+      "uuid": "4f4cfa98-037b-4c7f-8160-59689852e89a",
+      "title": "Coupe en céladon"
+    },
+    {
+      "uuid": "d8f5a981-2122-4d19-980e-dc22d0b858bf",
+      "title": "Jeune homme saluant"
+    },
+    {
+      "uuid": "ce35ca37-687d-4f91-b890-c38b16b33f3b",
+      "title": "Coffret de style chinois"
+    },
+    {
+      "uuid": "89008778-93f8-4277-92d1-45032a76795e",
+      "title": "Groupe de cinq Amours avec des colombes"
+    },
+    {
+      "uuid": "6393f022-ec46-431f-b401-9d76f45f818f",
+      "title": "Reliure"
+    },
+    {
+      "uuid": "8eb265cf-089f-43e3-8154-b72ca2c12856",
+      "title": "Deux enfants se disputant une grappe de raisin"
+    },
+    {
+      "uuid": "204a0d67-9951-4cdf-b08e-697fc121da95",
+      "title": "Vase en porcelaine de Chine"
+    },
+    {
+      "uuid": "6f8c8a5d-d596-4be5-91a7-900216c93190",
+      "title": "Faisan posé sur un rocher"
+    },
+    {
+      "uuid": "a65274ea-fd1c-4239-8813-d46c346ffaf8",
+      "title": "Etui à ciseaux"
+    },
+    {
+      "uuid": "6ee1f1d1-7853-479b-81f3-50988b6e6c92",
+      "title": "Vase en porcelaine de Chine"
+    },
+    {
+      "uuid": "e5d1982b-e48b-4254-9d26-5c92a098d762",
+      "title": "Aumônière"
+    },
+    {
+      "uuid": "1fa62218-a061-4f7b-afba-a39aa00f35f6",
+      "title": "Buste de Marie Louise Perrette Aglaé Bontemps, comtesse de la Châtre, plus tard marquise de Jaucourt"
+    },
+    {
+      "uuid": "8c869842-f251-479f-81fa-d35542166495",
+      "title": "L'Été"
+    },
+    {
+      "uuid": "eb5b7af1-a691-4bd1-9a49-87ff0116f5fe",
+      "title": "Vase à quatre pans en céladon"
+    },
+    {
+      "uuid": "9b8e93e7-2cf9-47e6-ab3a-8598399b841c",
+      "title": "Pendentif ovale orné d'une miniature : Portrait présumé de Madame de Montespan"
+    },
+    {
+      "uuid": "f8c65e65-66cd-4a82-9f67-371a252b4fd3",
+      "title": "L'Automne"
+    },
+    {
+      "uuid": "43239e16-9fad-40f1-9291-0c8885887ef8",
+      "title": "Jeune paysan dansant"
+    },
+    {
+      "uuid": "07fca185-bf1e-4990-9842-e1a6ce0081ff",
+      "title": "Vase à quatre pans en céladon"
+    },
+    {
+      "uuid": "3b5549b1-3bbd-4dc3-8500-8e1028f088d7",
+      "title": "Tire-bouchon et son étui"
+    },
+    {
+      "uuid": "f2f480da-45c4-410b-b425-10a1a15e9437",
+      "title": "Le pasteur galant : Le jaloux"
+    },
+    {
+      "uuid": "cb4fabe2-0c61-4c6d-8134-652336295add",
+      "title": "L'Amour en costume polonais"
+    },
+    {
+      "uuid": "954ec393-f15c-4bbe-bcd5-0e2f13ad5b3e",
+      "title": "Pendentif ovale orné d'une miniature : Le couronnement de l'Amour"
+    },
+    {
+      "uuid": "5261ec16-66cb-49ef-8485-24bdf06a9824",
+      "title": "Jeune paysanne dansant"
+    },
+    {
+      "uuid": "31c0a7eb-1154-4cc1-95f6-641f961dde2a",
+      "title": "Boucle d'oreille ornée d'une miniature : \"L'Amour libéré\""
+    },
+    {
+      "uuid": "7d3c1d64-92e3-48bd-ac02-28eb5dff98ad",
+      "title": "Tire-bouchon et son étui"
+    },
+    {
+      "uuid": "a4d85848-6f03-4c1a-97c9-f7c3ed56f50b",
+      "title": "Epagneul bolonais assis sur un coussin"
+    },
+    {
+      "uuid": "d14fc1d1-a816-4863-88b5-c7313263bf20",
+      "title": "Les gourmands ou Les enfants buveurs de lait"
+    },
+    {
+      "uuid": "3953ce69-4895-436e-ace3-a550a67b74e5",
+      "title": "Pendentif ovale orné d'une miniature : Jeune femme écrivant"
+    },
+    {
+      "uuid": "9b615a82-7562-411a-90b3-5a2eda01db2c",
+      "title": "Pendeloque"
+    },
+    {
+      "uuid": "1e20eb58-c398-49a6-994a-33d7d9bee13c",
+      "title": "L'Amour châtié"
+    },
+    {
+      "uuid": "ce35ca37-687d-4f91-b890-c38b16b33f3b",
+      "title": "Coffret de style chinois"
+    },
+    {
+      "uuid": "e758da5d-f943-43da-85ef-e4df9372856d",
+      "title": "La Fontaine"
+    },
+    {
+      "uuid": "61492cc9-e418-43a4-a35c-3008df72c4fa",
+      "title": "Portrait d'une jeune femme tenant un agneau"
+    },
+    {
+      "uuid": "1dee0736-7dfc-4a89-bb9f-f7a42fb85bf5",
+      "title": "Couteau à lame rentrante"
+    },
+    {
+      "uuid": "8eb265cf-089f-43e3-8154-b72ca2c12856",
+      "title": "Deux enfants se disputant une grappe de raisin"
+    },
+    {
+      "uuid": "204a0d67-9951-4cdf-b08e-697fc121da95",
+      "title": "Vase en porcelaine de Chine"
+    },
+    {
+      "uuid": "6f8c8a5d-d596-4be5-91a7-900216c93190",
+      "title": "Faisan posé sur un rocher"
+    },
+    {
+      "uuid": "89008778-93f8-4277-92d1-45032a76795e",
+      "title": "Groupe de cinq Amours avec des colombes"
+    },
+    {
+      "uuid": "6393f022-ec46-431f-b401-9d76f45f818f",
+      "title": "Reliure"
+    },
+    {
+      "uuid": "6ee1f1d1-7853-479b-81f3-50988b6e6c92",
+      "title": "Vase en porcelaine de Chine"
+    },
+    {
+      "uuid": "a65274ea-fd1c-4239-8813-d46c346ffaf8",
+      "title": "Etui à ciseaux"
+    },
+    {
+      "uuid": "9a7e3296-7448-4840-bf77-5f6e256831fb",
+      "title": "Deux jeunes faunes aux raisins"
+    },
+    {
+      "uuid": "e6d7c0db-59f3-475a-a689-b7e2d3aaffa1",
+      "title": "Vénus à la colombe"
+    },
+    {
+      "uuid": "70a31745-e851-4ce6-8951-89a943fe515d",
+      "title": "Petit plateau carré"
+    },
+    {
+      "uuid": "97be2e38-51c3-4f6a-91fc-47fb0d818dca",
+      "title": "Coquetier"
+    },
+    {
+      "uuid": "902fb880-bb6b-4bf9-8d44-fb956dee4258",
+      "title": "Portrait de fillette dans un parc"
+    },
+    {
+      "uuid": "8e942c80-052c-4d2d-af59-f69b5fde95c7",
+      "title": "Deux femmes dans un parc regardant un médaillon"
+    },
+    {
+      "uuid": "3e83c57d-5c7e-4c2b-bc27-515fadd72c77",
+      "title": "Portrait d'Henri-Gérard Fontallard jouant de la flûte traversière"
+    },
+    {
+      "uuid": "6284213b-b3c4-4280-9bdb-43309912b247",
+      "title": "Portrait de fillette au petit chien"
+    },
+    {
+      "uuid": "05c79e16-4569-4aaa-b1be-aac7ddc2635c",
+      "title": "Portrait de Joséphine Nicaise-Lacroix"
+    },
+    {
+      "uuid": "9da9714b-ceec-458b-956f-f4eddfe4a31a",
+      "title": "L'Amour courant"
+    },
+    {
+      "uuid": "b6684d29-60b2-4acc-b817-97b9c52a1c17",
+      "title": "Modèle de pendule"
+    },
+    {
+      "uuid": "2df40762-53e5-4ed7-b451-86e5a6ae079d",
+      "title": "Dieu antique"
+    },
+    {
+      "uuid": "e2a3dca8-562d-4d49-a3cb-8bbb07d87f9a",
+      "title": "Coquetier"
+    },
+    {
+      "uuid": "7f2cdda2-1d50-4ddb-8e18-01cb0064c449",
+      "title": "Portrait de la Comtesse de Bedford, d'après Anton Van Dyck"
+    },
+    {
+      "uuid": "267b7bd1-567d-429f-b415-16d06220cb77",
+      "title": "Portrait d'une femme d'âge mûr"
+    },
+    {
+      "uuid": "46e54557-c34e-4a03-8246-bd9fe80a047b",
+      "title": "Portrait en buste d'une jeune femme"
+    },
+    {
+      "uuid": "5d89977a-cd8d-4278-b426-9220075146da",
+      "title": "L'Eté ou Cérès"
+    },
+    {
+      "uuid": "bd76de54-2310-4c16-b43f-054aa4085d09",
+      "title": "Pot à sucre Bouret"
+    },
+    {
+      "uuid": "4cf0c69b-a013-43d4-a0e1-b53df3384ef5",
+      "title": "Portrait présumé de Lucile Desmoulins"
+    },
+    {
+      "uuid": "8b41c04d-a60b-4028-a13e-858e6ed610d2",
+      "title": "L'Enfant moissonneur"
+    },
+    {
+      "uuid": "4d4823e3-5f1e-4d14-8646-1fba3537777b",
+      "title": "Pendule avec un Amour debout"
+    },
+    {
+      "uuid": "e1463e7f-5616-4aa7-bf8b-c4799318933a",
+      "title": "L'Automne ou Bacchus"
+    },
+    {
+      "uuid": "3d7457c1-d1cd-41f3-a50c-bc1cbafa6b56",
+      "title": "Pot à sucre Hébert"
+    },
+    {
+      "uuid": "7f42900b-cf64-4f90-b84a-57f210dc7a8f",
+      "title": "Scène rustique"
+    },
+    {
+      "uuid": "c9b6fdba-2b15-41bf-ae3c-12a7f51cd099",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5639a1e2-0cb2-44ca-97df-c35d514ded63",
+      "title": "Enfant portant du raisin dans sa chemise"
+    },
+    {
+      "uuid": "a6265be0-8f1f-4bd2-ba78-4a3ddafa8ed7",
+      "title": "Le chat et la souris"
+    },
+    {
+      "uuid": "032bbddc-6045-4798-9a43-39aa37a5214b",
+      "title": "L'Hiver"
+    },
+    {
+      "uuid": "e46a1902-6eae-4391-87ba-d37d2d433ae7",
+      "title": "Pot à sucre Bouret"
+    },
+    {
+      "uuid": "b12b50c9-74be-4c07-ad7a-0d644963b468",
+      "title": "Jeune homme portant un panier"
+    },
+    {
+      "uuid": "1183f08a-db7f-4be4-bd4f-70b67f79b269",
+      "title": "L'Amour ramoneur"
+    },
+    {
+      "uuid": "70e3f936-0848-497a-9371-ff610b8acf18",
+      "title": "Una et le lion, d'après Anglica Kauffman"
+    },
+    {
+      "uuid": "dbf93645-1ce7-4e19-838d-f02208066c18",
+      "title": "Portrait d'une jeune femme au chapeau jaune"
+    },
+    {
+      "uuid": "b03a8394-a6ac-49bd-9dae-7382c9fba43b",
+      "title": "Napoléon 1er en uniforme de la Garde nationale"
+    },
+    {
+      "uuid": "67f82277-2ac7-4c8b-88d9-5591d2e54298",
+      "title": "Fillette aux colombes"
+    },
+    {
+      "uuid": "900d725e-ad67-402d-baf8-f938ab795f02",
+      "title": "Buste de jeune fille"
+    },
+    {
+      "uuid": "a41b505b-00eb-447a-a41a-60892b1d2474",
+      "title": "Pendule en forme de vase dite \"à la Reine\""
+    },
+    {
+      "uuid": "31f82044-3ae8-477e-9595-8f0578790e4c",
+      "title": "Chat"
+    },
+    {
+      "uuid": "b6439178-1cc0-4c05-86da-55da890fb6a9",
+      "title": "Le Printemps ou Flore"
+    },
+    {
+      "uuid": "fd219fad-92a1-4e6a-902f-d5dc0cbf8db4",
+      "title": "Portrait présumé de Louise-Adélaïde Berthon de Maisonneuve, dite Mademoiselle d’Oligny, actrice à la Comédie Française"
+    },
+    {
+      "uuid": "d6f8fa37-9fc2-4b48-9680-27880e90b801",
+      "title": "Buste présumé de Jean-Jacques Rousseau"
+    },
+    {
+      "uuid": "b702fe67-7112-4ea0-82c6-3c31dfa59fa7",
+      "title": "Vénus et l'Amour"
+    },
+    {
+      "uuid": "ab776b15-a4a3-43d3-8749-af55794b1c87",
+      "title": "Jupiter brandissant le foudre ou Le Feu"
+    },
+    {
+      "uuid": "42d315ce-56da-4574-b5fe-98c982435bf2",
+      "title": "Coquetier"
+    },
+    {
+      "uuid": "7d90e7f0-3808-43fb-bf85-97269d4496ab",
+      "title": "Portrait d'une jeune femme en perruque bouclée"
+    },
+    {
+      "uuid": "e6d7c0db-59f3-475a-a689-b7e2d3aaffa1",
+      "title": "Vénus à la colombe"
+    },
+    {
+      "uuid": "70a31745-e851-4ce6-8951-89a943fe515d",
+      "title": "Petit plateau carré"
+    },
+    {
+      "uuid": "97be2e38-51c3-4f6a-91fc-47fb0d818dca",
+      "title": "Coquetier"
+    },
+    {
+      "uuid": "902fb880-bb6b-4bf9-8d44-fb956dee4258",
+      "title": "Portrait de fillette dans un parc"
+    },
+    {
+      "uuid": "8e942c80-052c-4d2d-af59-f69b5fde95c7",
+      "title": "Deux femmes dans un parc regardant un médaillon"
+    },
+    {
+      "uuid": "3e83c57d-5c7e-4c2b-bc27-515fadd72c77",
+      "title": "Portrait d'Henri-Gérard Fontallard jouant de la flûte traversière"
+    },
+    {
+      "uuid": "6284213b-b3c4-4280-9bdb-43309912b247",
+      "title": "Portrait de fillette au petit chien"
+    },
+    {
+      "uuid": "05c79e16-4569-4aaa-b1be-aac7ddc2635c",
+      "title": "Portrait de Joséphine Nicaise-Lacroix"
+    },
+    {
+      "uuid": "9da9714b-ceec-458b-956f-f4eddfe4a31a",
+      "title": "L'Amour courant"
+    },
+    {
+      "uuid": "b6684d29-60b2-4acc-b817-97b9c52a1c17",
+      "title": "Modèle de pendule"
+    },
+    {
+      "uuid": "2df40762-53e5-4ed7-b451-86e5a6ae079d",
+      "title": "Dieu antique"
+    },
+    {
+      "uuid": "e2a3dca8-562d-4d49-a3cb-8bbb07d87f9a",
+      "title": "Coquetier"
+    },
+    {
+      "uuid": "7f2cdda2-1d50-4ddb-8e18-01cb0064c449",
+      "title": "Portrait de la Comtesse de Bedford, d'après Anton Van Dyck"
+    },
+    {
+      "uuid": "267b7bd1-567d-429f-b415-16d06220cb77",
+      "title": "Portrait d'une femme d'âge mûr"
+    },
+    {
+      "uuid": "46e54557-c34e-4a03-8246-bd9fe80a047b",
+      "title": "Portrait en buste d'une jeune femme"
+    },
+    {
+      "uuid": "5d89977a-cd8d-4278-b426-9220075146da",
+      "title": "L'Eté ou Cérès"
+    },
+    {
+      "uuid": "bd76de54-2310-4c16-b43f-054aa4085d09",
+      "title": "Pot à sucre Bouret"
+    },
+    {
+      "uuid": "4cf0c69b-a013-43d4-a0e1-b53df3384ef5",
+      "title": "Portrait présumé de Lucile Desmoulins"
+    },
+    {
+      "uuid": "8b41c04d-a60b-4028-a13e-858e6ed610d2",
+      "title": "L'Enfant moissonneur"
+    },
+    {
+      "uuid": "4d4823e3-5f1e-4d14-8646-1fba3537777b",
+      "title": "Pendule avec un Amour debout"
+    },
+    {
+      "uuid": "e1463e7f-5616-4aa7-bf8b-c4799318933a",
+      "title": "L'Automne ou Bacchus"
+    },
+    {
+      "uuid": "3d7457c1-d1cd-41f3-a50c-bc1cbafa6b56",
+      "title": "Pot à sucre Hébert"
+    },
+    {
+      "uuid": "7f42900b-cf64-4f90-b84a-57f210dc7a8f",
+      "title": "Scène rustique"
+    },
+    {
+      "uuid": "c9b6fdba-2b15-41bf-ae3c-12a7f51cd099",
+      "title": "Portrait d'une jeune femme"
+    },
+    {
+      "uuid": "5639a1e2-0cb2-44ca-97df-c35d514ded63",
+      "title": "Enfant portant du raisin dans sa chemise"
+    },
+    {
+      "uuid": "a6265be0-8f1f-4bd2-ba78-4a3ddafa8ed7",
+      "title": "Le chat et la souris"
+    },
+    {
+      "uuid": "032bbddc-6045-4798-9a43-39aa37a5214b",
+      "title": "L'Hiver"
+    },
+    {
+      "uuid": "e46a1902-6eae-4391-87ba-d37d2d433ae7",
+      "title": "Pot à sucre Bouret"
+    },
+    {
+      "uuid": "b12b50c9-74be-4c07-ad7a-0d644963b468",
+      "title": "Jeune homme portant un panier"
+    },
+    {
+      "uuid": "1183f08a-db7f-4be4-bd4f-70b67f79b269",
+      "title": "L'Amour ramoneur"
+    },
+    {
+      "uuid": "70e3f936-0848-497a-9371-ff610b8acf18",
+      "title": "Una et le lion, d'après Anglica Kauffman"
+    },
+    {
+      "uuid": "dbf93645-1ce7-4e19-838d-f02208066c18",
+      "title": "Portrait d'une jeune femme au chapeau jaune"
+    },
+    {
+      "uuid": "b03a8394-a6ac-49bd-9dae-7382c9fba43b",
+      "title": "Napoléon 1er en uniforme de la Garde nationale"
+    },
+    {
+      "uuid": "67f82277-2ac7-4c8b-88d9-5591d2e54298",
+      "title": "Fillette aux colombes"
+    },
+    {
+      "uuid": "900d725e-ad67-402d-baf8-f938ab795f02",
+      "title": "Buste de jeune fille"
+    },
+    {
+      "uuid": "a41b505b-00eb-447a-a41a-60892b1d2474",
+      "title": "Pendule en forme de vase dite \"à la Reine\""
+    },
+    {
+      "uuid": "31f82044-3ae8-477e-9595-8f0578790e4c",
+      "title": "Chat"
+    },
+    {
+      "uuid": "b6439178-1cc0-4c05-86da-55da890fb6a9",
+      "title": "Le Printemps ou Flore"
+    },
+    {
+      "uuid": "66dbf3c0-9078-42be-b5b8-a811c590fae8",
+      "title": "Jeune femme portant une corbeille"
+    },
+    {
+      "uuid": "cf1878da-68ea-4f1b-99ab-c078b6c0a89b",
+      "title": "Candélabre à trois lumières représentant deux nymphes supportant trois rameaux de lys"
+    },
+    {
+      "uuid": "86be1bc9-cf61-4da6-ae90-49fb9f516fa0",
+      "title": "Portrait d'homme jeune"
+    },
+    {
+      "uuid": "0a76fd81-906a-4f38-9696-9078ca99dd3e",
+      "title": "Portrait de jeune femme"
+    },
+    {
+      "uuid": "983b3bdd-99be-41ea-ad50-29bb2bcfe52e",
+      "title": "Portrait d'homme à col ouvert"
+    },
+    {
+      "uuid": "c600e7b3-40d7-44d8-aa1f-30980d4aa498",
+      "title": "Buste présumé de Louis XV"
+    },
+    {
+      "uuid": "5639a1e2-0cb2-44ca-97df-c35d514ded63",
+      "title": "Enfant portant du raisin dans sa chemise"
+    },
+    {
+      "uuid": "a6265be0-8f1f-4bd2-ba78-4a3ddafa8ed7",
+      "title": "Le chat et la souris"
+    },
+    {
+      "uuid": "032bbddc-6045-4798-9a43-39aa37a5214b",
+      "title": "L'Hiver"
+    },
+    {
+      "uuid": "e46a1902-6eae-4391-87ba-d37d2d433ae7",
+      "title": "Pot à sucre Bouret"
+    },
+    {
+      "uuid": "b12b50c9-74be-4c07-ad7a-0d644963b468",
+      "title": "Jeune homme portant un panier"
+    },
+    {
+      "uuid": "1183f08a-db7f-4be4-bd4f-70b67f79b269",
+      "title": "L'Amour ramoneur"
+    },
+    {
+      "uuid": "70e3f936-0848-497a-9371-ff610b8acf18",
+      "title": "Una et le lion, d'après Anglica Kauffman"
+    },
+    {
+      "uuid": "86be1bc9-cf61-4da6-ae90-49fb9f516fa0",
+      "title": "Portrait d'homme jeune"
+    },
+    {
+      "uuid": "0a76fd81-906a-4f38-9696-9078ca99dd3e",
+      "title": "Portrait de jeune femme"
+    },
+    {
+      "uuid": "983b3bdd-99be-41ea-ad50-29bb2bcfe52e",
+      "title": "Portrait d'homme à col ouvert"
+    },
+    {
+      "uuid": "67f82277-2ac7-4c8b-88d9-5591d2e54298",
+      "title": "Fillette aux colombes"
+    },
+    {
+      "uuid": "900d725e-ad67-402d-baf8-f938ab795f02",
+      "title": "Buste de jeune fille"
+    },
+    {
+      "uuid": "a41b505b-00eb-447a-a41a-60892b1d2474",
+      "title": "Pendule en forme de vase dite \"à la Reine\""
+    },
+    {
+      "uuid": "31f82044-3ae8-477e-9595-8f0578790e4c",
+      "title": "Chat"
+    },
+    {
+      "uuid": "b6439178-1cc0-4c05-86da-55da890fb6a9",
+      "title": "Le Printemps ou Flore"
+    },
+    {
+      "uuid": "66dbf3c0-9078-42be-b5b8-a811c590fae8",
+      "title": "Jeune femme portant une corbeille"
+    },
+    {
+      "uuid": "cf1878da-68ea-4f1b-99ab-c078b6c0a89b",
+      "title": "Candélabre à trois lumières représentant deux nymphes supportant trois rameaux de lys"
+    },
+    {
+      "uuid": "77cf091f-63bc-48bb-aad7-6f6fcb0d24aa",
+      "title": "La Bacchante au petit faune"
+    },
+    {
+      "uuid": "5e9b0fb0-06cb-4bbc-b4f5-2c454591ce8e",
+      "title": "Commode"
+    },
+    {
+      "uuid": "9a0322b2-973b-4752-8168-0090ee7badc0",
+      "title": "Portrait présumé de Charlotte-Françoise Bergeret de Norinval"
+    },
+    {
+      "uuid": "9ec780fe-047a-4c50-8b82-873d2112c2e7",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "5856acff-437d-44ec-92d7-32b462a6fd9c",
+      "title": "Secrétaire en armoire"
+    },
+    {
+      "uuid": "21470180-ab40-42a5-a406-9ebab1b29466",
+      "title": "Portrait de Madame Jean-Jacques Duval d'Espreménil"
+    },
+    {
+      "uuid": "4f17164a-4e3e-4265-aa73-8ce512bde8b4",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "d3e5f55a-efdf-4340-ae1b-fd5c8906ef01",
+      "title": "Le Joueur de balalaïka"
+    },
+    {
+      "uuid": "9accdd51-327c-45d0-805e-722d11acf8f1",
+      "title": "Petit secrétaire de dame à abattant"
+    },
+    {
+      "uuid": "ca24bca7-b9d1-4011-b2fc-1246c28c8de4",
+      "title": "Buste du maréchal de France Ulrich Frédéric Valdemar, comte de Lowendal"
+    },
+    {
+      "uuid": "0b44e601-04b6-42a9-ae11-cb3117221ab2",
+      "title": "Brûle-parfum en céladon"
+    },
+    {
+      "uuid": "f40e3b17-cf4e-46a0-bba4-3432b640da91",
+      "title": "Portrait de la marquise de Flavacourt, en Silence"
+    },
+    {
+      "uuid": "79b155df-314e-4e31-bb18-1856276c2ea5",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "36314f11-eb32-4944-81bc-c2f017dd2b57",
+      "title": "Buste présumé de Mademoiselle Carroilhan de Vandeul"
+    },
+    {
+      "uuid": "42f0ff80-50a6-4c8e-a6a1-0cc65219c2fd",
+      "title": "Brûle-parfum en céladon"
+    },
+    {
+      "uuid": "b3431454-4abc-49a6-8a32-dcc81fff5782",
+      "title": "Secrétaire à abattant - Coffret à Bijoux"
+    },
+    {
+      "uuid": "70483a23-5483-4722-a4c6-166635b57a83",
+      "title": "Portrait de Marie-Adélaïde de France, fille de Louis XV, dite Madame Adélaïde"
+    },
+    {
+      "uuid": "a537e423-1cbb-4194-ba95-f2059e4585f1",
+      "title": "Buste de jeune fille à la rose"
+    },
+    {
+      "uuid": "533ea37f-71a9-4e91-a665-50f7ae6f9757",
+      "title": "Portrait de Marie Leszczynska, reine de France"
+    },
+    {
+      "uuid": "6906e754-9c4e-4793-bdec-96ad3ab85493",
+      "title": "Buste de jeune fille"
+    },
+    {
+      "uuid": "6b409eb7-675c-448c-8482-1ff7e8d78fbf",
+      "title": "Portrait de Marie-Geneviève Boudrey"
+    },
+    {
+      "uuid": "6ee77821-371d-4516-b8a5-4bd584d71879",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "76666199-a3f9-4fc3-8060-ad0f778388a9",
+      "title": "Portrait d'homme au gilet bleu"
+    },
+    {
+      "uuid": "d880db5f-7f62-4ca5-ac57-395b8fef9b2f",
+      "title": "Portrait d'Anne-Marie de Mailly-Nesle, marquise de La Tournelle, plus tard duchesse de Châteauroux, en Point du jour"
+    },
+    {
+      "uuid": "577266cd-c957-4cc0-80b0-c8649cffaa3f",
+      "title": "Applique à trois lumières"
+    },
+    {
+      "uuid": "d3e8fc75-34fd-4123-8ee0-ddc821653133",
+      "title": "Portrait présumé de Jeanne-Elisabeth-Victoire Deshays, épouse de l'artiste"
+    },
+    {
+      "uuid": "77d377d6-2c97-4cec-86b4-42a4cb12c4de",
+      "title": "Applique à trois lumières"
+    },
+    {
+      "uuid": "8bad0e6c-4a16-4567-9e6b-799c358cf943",
+      "title": "Portrait présumé d'Elisabeth Delpech, marquise de Cailly"
+    },
+    {
+      "uuid": "ab30f962-0851-4061-826b-6ccef92f6435",
+      "title": "Table mécanique"
+    },
+    {
+      "uuid": "0b40a1a1-c44c-4ffe-bfac-43a8557e435d",
+      "title": "Fillette assise chantant"
+    },
+    {
+      "uuid": "c293cedf-d9c1-43c7-a937-4eed87afbcae",
+      "title": "Fillette assise jouant de la flûte"
+    },
+    {
+      "uuid": "c0d069cb-10aa-4983-b863-4f7d1115921c",
+      "title": "Fillette assise jouant de la musette"
+    },
+    {
+      "uuid": "c39d729a-64e5-4f70-a40f-4ce1f677afc4",
+      "title": "Fillette assise jouant du violoncelle"
+    },
+    {
+      "uuid": "f2aa0dcc-634e-41ab-88b8-83c47b64109b",
+      "title": "Les Trois Grâces"
+    },
+    {
+      "uuid": "54da6479-f1fa-4284-bf7e-49135f4e6a8b",
+      "title": "Portrait de Marie-Françoise-Camille, dite (par erreur) Casimire, comtesse de Sassenage, dite marquise de Sassenage"
+    },
+    {
+      "uuid": "556643a1-3c38-4e47-91a6-dadf011ea02d",
+      "title": "Gaine sculptée à quatre pans"
+    },
+    {
+      "uuid": "3b5201d4-b05d-4581-b16b-40f2e19750dd",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "4be1aedd-a713-484b-b929-574309400ca5",
+      "title": "Le Jardinier galant"
+    },
+    {
+      "uuid": "09866bef-c963-4780-a234-9db35a223919",
+      "title": "Portrait de Madame de Pompadour"
+    },
+    {
+      "uuid": "835e37e2-ae65-44e7-99d8-91314abc0e45",
+      "title": "Portrait de Madame Bauquin Du Boulay et de sa nièce Mademoiselle Bauquin de La Souche"
+    },
+    {
+      "uuid": "016a3906-e883-4017-b0de-8c4c4d7748c9",
+      "title": "Petit secrétaire de dame à abattant"
+    },
+    {
+      "uuid": "362eb662-1f99-47b5-aa2f-72824e269ed5",
+      "title": "Nymphe portant des roses dans les pans de sa draperie"
+    },
+    {
+      "uuid": "ee0dd089-fe35-4f4f-ad5c-e18f35ff19e0",
+      "title": "L'Amour silencieux"
+    },
+    {
+      "uuid": "99b7ae3b-c920-4870-a684-b863b0c61ca5",
+      "title": "Portrait de Louis-Antoine de Bourbon, duc d'Angoulême"
+    },
+    {
+      "uuid": "cb5c77d4-1667-4c71-a8f5-1e3bda8fad91",
+      "title": "La Liseuse endormie"
+    },
+    {
+      "uuid": "138ebf91-8276-4098-a01d-6dbdaf8f0d43",
+      "title": "La Visite à la convalescente"
+    },
+    {
+      "uuid": "ba66c273-f4cd-4ebb-8955-0e1dbe0d115e",
+      "title": "L'Estrade"
+    },
+    {
+      "uuid": "a756e473-4eaf-45cc-8809-f9bd10beccee",
+      "title": "Lit de repos, dit aussi lit de repos en canapé"
+    },
+    {
+      "uuid": "3399e30c-4ac9-42db-a981-aa14b07e9a5c",
+      "title": "Grand flambeau à trois lumières composé d'un vase et d'un bouquet d'œillets"
+    },
+    {
+      "uuid": "419713e6-efc0-4595-b0e7-1f0375d9ac9f",
+      "title": "Les Dénicheurs"
+    },
+    {
+      "uuid": "213ec9f0-86c4-4c31-9acf-8102d1f60495",
+      "title": "Grand flambeau à trois lumières composé d'un vase et d'un bouquet d'œillets"
+    },
+    {
+      "uuid": "60b18d83-a0bf-4271-9f6a-7e1b278d1bfe",
+      "title": "Le Départ précipité"
+    },
+    {
+      "uuid": "5131711f-47a5-4ad6-9e0a-9e8dca3aad7a",
+      "title": "Dossier de fauteuil à décor de bouquet de fleurs"
+    },
+    {
+      "uuid": "410dda39-8d25-409a-8a43-8454b24fb90d",
+      "title": "Le Château de cartes"
+    },
+    {
+      "uuid": "d3252e93-87f3-4276-aeab-1759cc2e92b3",
+      "title": "Portrait de jeune fille"
+    },
+    {
+      "uuid": "e75780df-acea-4327-99e6-22017ba7523b",
+      "title": "Siège de fauteuil à décor de bouquet de fleurs"
+    },
+    {
+      "uuid": "44216ddd-1cce-4923-bef3-c1c2e88dbf59",
+      "title": "Portrait de Gaspard Gevartius"
+    },
+    {
+      "uuid": "a8f2bef0-0864-4eb2-b2f8-67c86c9f0715",
+      "title": "Portrait d'Eleanor Eden, plus tard Lady Auckland, et de sa fille Eleanor Agnes, plus tard comtesse de Buckinghamshire"
+    },
+    {
+      "uuid": "73101da7-a7ab-4778-8647-cb6cb513f138",
+      "title": "Enfant portant du raisin dans sa chemise"
+    },
+    {
+      "uuid": "addbf6dc-4945-4dc2-9994-0556a5716c5a",
+      "title": "La Prière du matin"
+    },
+    {
+      "uuid": "48e2e2e5-a03a-4815-85ac-6570f2560fae",
+      "title": "Portrait d'Albinia Louisa Hobart, comtesse de Buckinghamshire"
+    },
+    {
+      "uuid": "5bfba64f-bbe8-410b-9b02-287883e735ed",
+      "title": "Les Déménagements"
+    },
+    {
+      "uuid": "6a164389-b622-4035-94d7-70888f1813bd",
+      "title": "Portrait de petite fille au bonnet blanc"
+    },
+    {
+      "uuid": "b1de9fc2-a80a-40f1-950c-68e67793c78b",
+      "title": "Portrait présumé de Lady Carhampton, née La Touche, en \"Emma\", \"La Belle Brune\" de Matthew Prior"
+    },
+    {
+      "uuid": "6905f392-6817-45e6-8087-7b41fbe4aa21",
+      "title": "Portrait de petite fille en robe blanche, dite Alexandrine Lenormant d'Etiolles"
+    },
+    {
+      "uuid": "70c5d370-13b5-4d23-ae89-f43457d41f44",
+      "title": "La Liseuse"
+    },
+    {
+      "uuid": "2d241eea-d67f-47f5-b607-e4978f1e2d54",
+      "title": "Portrait présumé de Madame Dugazon, actrice de la Comédie-Italienne"
+    },
+    {
+      "uuid": "17bf092c-c08a-4dfa-b5c5-820350cd6de0",
+      "title": "Portrait de jeune fille"
+    },
+    {
+      "uuid": "a4052a8c-8f54-4e94-99b9-557b8bd969bd",
+      "title": "La Vierge à l'Œillet, d'après Raphaël (titre factice)"
+    },
+    {
+      "uuid": "a7ff3711-1645-4386-bd5f-727ef86abd1b",
+      "title": "Portrait d'une petite fille tenant une poupée"
+    },
+    {
+      "uuid": "b62f3e7b-145c-4b99-b9f4-0fe1fdf03ac0",
+      "title": "Portrait de jeune fille"
+    },
+    {
+      "uuid": "cc5a449d-3d51-4893-b55f-141b4b290c2b",
+      "title": "Portrait de Miss Power, plus tard Mrs O'Shea"
+    },
+    {
+      "uuid": "f1aee3f1-1f5e-440b-904a-277e6bf6ff92",
+      "title": "L'Enfant à la grappe de raisin (titre attribué)"
+    },
+    {
+      "uuid": "80d2b7e3-b4ba-4a51-9ad0-fa98c9f94312",
+      "title": "La Prudence et la Tempérance"
+    },
+    {
+      "uuid": "337b227b-5bf1-444d-9408-6dd2f30319d7",
+      "title": "Vase piriforme en marbre gris"
+    },
+    {
+      "uuid": "5c730026-4160-4d56-b86b-a93b3806d856",
+      "title": "Jeune femme en costume de chasse, s'appuyant sur son fusil"
+    },
+    {
+      "uuid": "11e8cad5-91d0-4757-a51a-eeeb5387b630",
+      "title": "Faune enlaçant une nymphe"
+    },
+    {
+      "uuid": "ec1c5549-24c4-4e48-b98c-96bfce3708e4",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "c6367d1f-9cc8-49f6-bb35-51373ede639e",
+      "title": "Jeune homme jouant du violoncelle"
+    },
+    {
+      "uuid": "d1b6ea14-a0e5-4041-8906-470c982cd4ce",
+      "title": "Vase piriforme en marbre gris"
+    },
+    {
+      "uuid": "8486c3cf-5f71-4131-b88f-eaebd3c32728",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "540cfd3c-e809-4a3e-a714-f34a77137121",
+      "title": "Coupe en onyx"
+    },
+    {
+      "uuid": "36372ee0-fee6-4628-ae88-218e11cb6675",
+      "title": "Jeune femme en costume de chasse tenant un fusil"
+    },
+    {
+      "uuid": "540cfd3c-e809-4a3e-a714-f34a77137121",
+      "title": "Coupe en onyx"
+    },
+    {
+      "uuid": "36372ee0-fee6-4628-ae88-218e11cb6675",
+      "title": "Jeune femme en costume de chasse tenant un fusil"
+    },
+    {
+      "uuid": "b851cc71-26f1-4a1f-9e7c-aff561acc179",
+      "title": "Coupe en onyx"
+    },
+    {
+      "uuid": "4e8f620a-862f-4322-aceb-c83a7c3d06d6",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "80c62b61-abeb-45ab-ba85-18d1a0de6b5c",
+      "title": "Coupe en fluorite"
+    },
+    {
+      "uuid": "d79f95ca-3e9c-410f-a7c3-4ebbcc5b11e2",
+      "title": "Allégorie de la Force"
+    },
+    {
+      "uuid": "5856d18c-fe59-4282-ba5e-0c483662ddbb",
+      "title": "Tasse dite \"mignonnette\" et soucoupe"
+    },
+    {
+      "uuid": "bdf798a1-e198-47f0-9c60-808fba338940",
+      "title": "Coupe en fluorite"
+    },
+    {
+      "uuid": "bc8b1e3f-fd98-438a-89dd-8a6a8ba36bbe",
+      "title": "Gobelet Hébert et soucoupe"
+    },
+    {
+      "uuid": "0ff04b84-4ace-46e3-bdcb-2a211e5b2a06",
+      "title": "Paire de potiches avec couvercles"
+    },
+    {
+      "uuid": "99f08a1a-4624-4f4a-ac9a-97b04b75d845",
+      "title": "Petit bol et sa soucoupe"
+    },
+    {
+      "uuid": "4c1ec4cb-9888-4ddf-baee-48ea58025b0f",
+      "title": "Buste de Cérès ou L'Eté"
+    },
+    {
+      "uuid": "ac7c342f-f247-435e-b00c-a1dc1de2193c",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "1d230f68-7b7c-41cd-bd6e-51f7ccb112b3",
+      "title": "Déjeuner bateau, comprenant un plateau bateau, un pot à sucre Bouret et un gobelet Hébert"
+    },
+    {
+      "uuid": "7a02463a-d26b-4f85-8b31-7ef1398c14f2",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "884aef7b-b674-404a-9165-d31135733c82",
+      "title": "Tasse calabre et soucoupe"
+    },
+    {
+      "uuid": "7e558697-0406-4ffd-a984-f8bdf92f1001",
+      "title": "L'Architecture"
+    },
+    {
+      "uuid": "dd9258f1-61b4-4e25-9b11-ff84a0a4f2bd",
+      "title": "Tasse à glace"
+    },
+    {
+      "uuid": "ab84e08d-ca25-47d7-b3bb-0e403cb6c682",
+      "title": "Tasse \"trembleuse\""
+    },
+    {
+      "uuid": "6092b7af-5078-49e4-8c8c-4db0b7e615e0",
+      "title": "Polymnie"
+    },
+    {
+      "uuid": "52557e48-5916-46a7-b5d1-eda9c5bf6880",
+      "title": "Gobelet-cornet à deux anses"
+    },
+    {
+      "uuid": "acb2edbc-70cc-4c69-ba40-e88d5fa0e325",
+      "title": "Faunesse avec un petit faune"
+    },
+    {
+      "uuid": "740fe1f1-456a-4990-a109-e3278a0e633b",
+      "title": "Pot à sucre ovale avec plateau ovale"
+    },
+    {
+      "uuid": "c578ece2-cd02-4b0c-88d2-c4ff192ace08",
+      "title": "Petit vase Parseval"
+    },
+    {
+      "uuid": "1944c61e-37b5-4db3-967f-390d6591a985",
+      "title": "Lévrier couché"
+    },
+    {
+      "uuid": "b411e1af-22e0-494c-a379-15dc53c8eca7",
+      "title": "Lévrier couché"
+    },
+    {
+      "uuid": "0041f2c8-b7e7-4e2c-8e31-295002266541",
+      "title": "Tapisserie à décor de vases et d'instruments de musique"
+    },
+    {
+      "uuid": "02c71eba-cf31-4f30-b5cd-f62a26537cd1",
+      "title": "Tapisserie à décor de semis de bouquets et de cadres"
+    },
+    {
+      "uuid": "0ebfb98e-fdc4-474e-9275-59221cdc1d34",
+      "title": "Lambrequin au mufle de lion"
+    },
+    {
+      "uuid": "df051606-1b67-4370-bd73-31c3e34c5df2",
+      "title": "Jeune faune faisant goûter le fruit de la vigne à Bacchus enfant"
+    },
+    {
+      "uuid": "faaec0e7-8b2b-4057-aa6a-f3fde644b717",
+      "title": "Le meunier, son fils et l'âne (titre attribué)"
+    },
+    {
+      "uuid": "5eac9efb-de62-44d7-b2e4-1bf752fc9b77",
+      "title": "Tapisserie à décor de semis de bouquets et de cadres"
+    },
+    {
+      "uuid": "9b921bf2-4d8d-4e56-a6f6-26ba3e7b03ee",
+      "title": "Tapisserie à décor de draperie et de guirlandes de fleurs"
+    },
+    {
+      "uuid": "d3e0c6fb-b300-49ef-ae85-c077863c46b3",
+      "title": "Tapisserie à décor de semis de bouquets et de cadres"
+    },
+    {
+      "uuid": "055ede9e-311e-45a7-903c-9503f69a3b13",
+      "title": "Tapisserie à décor de draperie et de guirlandes de fleurs"
+    },
+    {
+      "uuid": "9f6c0085-9331-407c-83b1-685a647b6e96",
+      "title": "Gaine sculptée à quatre pans"
+    },
+    {
+      "uuid": "71cfd6e0-c1ab-4900-a39d-3fec08d749a3",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "3f29f030-586a-46d3-a1ac-c514b9ad180f",
+      "title": "Tapisserie à décor d'emblèmes de la chasse et de la moisson"
+    },
+    {
+      "uuid": "720feb36-5905-49be-8f4f-713f88499e99",
+      "title": "Cantonnière à décor d'ovales de lauriers"
+    },
+    {
+      "uuid": "07cc1095-aca3-4a06-a471-fb7f84ab9161",
+      "title": "Hercule ou l'Air"
+    },
+    {
+      "uuid": "61370422-c73e-4447-94e9-28d568699fef",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "81b35aca-8359-484f-a9f6-6a2b01876d64",
+      "title": "Tapisserie à décor d'emblèmes de la chasse et de la moisson"
+    },
+    {
+      "uuid": "01e4a6af-1ab8-4303-a2b2-f02ad3866045",
+      "title": "Cantonnière à décor de draperie et de guirlandes de fleurs"
+    },
+    {
+      "uuid": "d895731b-9392-4395-a299-efdaebec113b",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "4595b9ce-5b09-4787-bd9f-fe6977ea65ec",
+      "title": "Tapisserie au monogramme \"MA\""
+    },
+    {
+      "uuid": "eac29be0-46cd-4076-8a1a-977886fa4b59",
+      "title": "Tapisserie à décor de candélabres, d'oiseaux et de médaillons"
+    },
+    {
+      "uuid": "051625a5-e2bf-43fb-ba57-22bbe2435e78",
+      "title": "Mars ou le Feu"
+    },
+    {
+      "uuid": "bd9a15e1-aa24-40a9-a4b5-672ad1040196",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "ce8bdf51-48a1-4662-9bd3-f07209c5a238",
+      "title": "Deux cantonnières à décor de fleurs"
+    },
+    {
+      "uuid": "50d6633d-f075-4f94-8ef1-2cf34893aed9",
+      "title": "Tapisserie à décor de candélabres, d'oiseaux et de médaillons"
+    },
+    {
+      "uuid": "9f6c0085-9331-407c-83b1-685a647b6e96",
+      "title": "Gaine sculptée à quatre pans"
+    },
+    {
+      "uuid": "71cfd6e0-c1ab-4900-a39d-3fec08d749a3",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "3f29f030-586a-46d3-a1ac-c514b9ad180f",
+      "title": "Tapisserie à décor d'emblèmes de la chasse et de la moisson"
+    },
+    {
+      "uuid": "720feb36-5905-49be-8f4f-713f88499e99",
+      "title": "Cantonnière à décor d'ovales de lauriers"
+    },
+    {
+      "uuid": "07cc1095-aca3-4a06-a471-fb7f84ab9161",
+      "title": "Hercule ou l'Air"
+    },
+    {
+      "uuid": "61370422-c73e-4447-94e9-28d568699fef",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "81b35aca-8359-484f-a9f6-6a2b01876d64",
+      "title": "Tapisserie à décor d'emblèmes de la chasse et de la moisson"
+    },
+    {
+      "uuid": "01e4a6af-1ab8-4303-a2b2-f02ad3866045",
+      "title": "Cantonnière à décor de draperie et de guirlandes de fleurs"
+    },
+    {
+      "uuid": "d895731b-9392-4395-a299-efdaebec113b",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "4595b9ce-5b09-4787-bd9f-fe6977ea65ec",
+      "title": "Tapisserie au monogramme \"MA\""
+    },
+    {
+      "uuid": "eac29be0-46cd-4076-8a1a-977886fa4b59",
+      "title": "Tapisserie à décor de candélabres, d'oiseaux et de médaillons"
+    },
+    {
+      "uuid": "051625a5-e2bf-43fb-ba57-22bbe2435e78",
+      "title": "Mars ou le Feu"
+    },
+    {
+      "uuid": "bd9a15e1-aa24-40a9-a4b5-672ad1040196",
+      "title": "Neptune (titre attribué)"
+    },
+    {
+      "uuid": "ce8bdf51-48a1-4662-9bd3-f07209c5a238",
+      "title": "Deux cantonnières à décor de fleurs"
+    },
+    {
+      "uuid": "50d6633d-f075-4f94-8ef1-2cf34893aed9",
+      "title": "Tapisserie à décor de candélabres, d'oiseaux et de médaillons"
+    },
+    {
+      "uuid": "58003955-22ef-429a-807a-7711d48cd008",
+      "title": "Jeune femme et Amour assis près d'une colonne, dans un paysage (titre attribué)"
+    },
+    {
+      "uuid": "7b8e04ad-007b-4cf5-9bd1-6a94deaf7c8f",
+      "title": "Tapisserie à décor de candélabres, d'oiseaux et de médaillons"
+    },
+    {
+      "uuid": "1633ed3f-fdc3-42c3-8e7f-0a72dd4c519c",
+      "title": "Hommage à Minerve"
+    },
+    {
+      "uuid": "948c1245-47e3-484c-a6b5-17103190dc1e",
+      "title": "La Belle Harpiste"
+    },
+    {
+      "uuid": "a480350f-de94-4405-a3a9-95a0f7a88e42",
+      "title": "Deux Amours"
+    },
+    {
+      "uuid": "fd0faa9b-7fab-4d56-8bcc-b720e7e7faf5",
+      "title": "Portrait de jeune fille"
+    },
+    {
+      "uuid": "ccbd6a04-81ef-4d89-8bd6-aea348f288b4",
+      "title": "Le Bain de Vénus"
+    },
+    {
+      "uuid": "0f2bdad3-9f49-4fd0-87e1-a2e13bc07413",
+      "title": "Portrait présumé de Jean-Jacques Lagrenée dit Portrait d'un homme dans un manteau croisé"
+    },
+    {
+      "uuid": "ee95c4e3-f510-4ac1-a2db-83f642b59dd3",
+      "title": "Vase aux Amours"
+    },
+    {
+      "uuid": "e4577628-0408-42ea-b93e-33a125daf934",
+      "title": "Coupe en jaspe"
+    },
+    {
+      "uuid": "36c73474-fbee-4b7d-96f4-e7db23fc130c",
+      "title": "L'Heure du Matin"
+    },
+    {
+      "uuid": "6593da13-24e7-4533-922c-c84468803d8a",
+      "title": "La Soirée des Tuileries"
+    },
+    {
+      "uuid": "3fd10e40-5e9f-401b-bbf2-2431d85681cc",
+      "title": "Le Roman"
+    },
+    {
+      "uuid": "c24042de-5696-4bda-afca-d73cd11de4bf",
+      "title": "La Brodeuse"
+    },
+    {
+      "uuid": "87044a60-7ad0-41d6-a083-c0586c888f9d",
+      "title": "Jeune Femme se promenant"
+    },
+    {
+      "uuid": "7a4a1fa3-6c02-4955-b95d-580c695b1d27",
+      "title": "Le Remède"
+    },
+    {
+      "uuid": "7465cc38-8233-4e12-b6b8-ce75bd1f63e7",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "60024428-324f-46e0-91e0-d171595418e9",
+      "title": "Le Lever de Vénus"
+    },
+    {
+      "uuid": "afbc6598-260a-4ce9-bfb2-df5c2293e4ec",
+      "title": "Urne montée"
+    },
+    {
+      "uuid": "0917cc5b-53cb-4011-892f-9b4b76ec7c14",
+      "title": "Coupe en marbre blanc"
+    },
+    {
+      "uuid": "b48adce3-2642-4886-b0b3-dbe18a566b23",
+      "title": "Chandelier triangulaire à trois lumières"
+    },
+    {
+      "uuid": "1ad27e52-21b8-48cd-9151-6fc0466f5d58",
+      "title": "La Paysanne querellée par sa mère"
+    },
+    {
+      "uuid": "88537732-e916-4443-82c8-6c3a1f1cd318",
+      "title": "Portrait de jeune femme"
+    },
+    {
+      "uuid": "d51b22b0-d6dc-4cdd-983b-83c6c5a44084",
+      "title": "La Famille du fermier"
+    },
+    {
+      "uuid": "7bfc5f7e-e61a-43e9-ae3d-f4ad54ad7bb5",
+      "title": "La Marchande de modes"
+    },
+    {
+      "uuid": "c4acaf98-c42e-4d53-8e33-014520e65928",
+      "title": "Urne montée"
+    },
+    {
+      "uuid": "24c40164-992f-4910-b3f9-13c160e8eb5e",
+      "title": "Coupe en marbre blanc"
+    },
+    {
+      "uuid": "95ad1ffa-b1dd-4ff7-87eb-8acf0fa9cbad",
+      "title": "Chandelier triangulaire à trois lumières"
+    },
+    {
+      "uuid": "4d3f629a-b12f-48af-ac47-a23ac5241a9b",
+      "title": "Le Bouquet"
+    },
+    {
+      "uuid": "4afdbb76-09a8-4812-9907-d2698fdde9b1",
+      "title": "Le Montreur de marionnettes"
+    },
+    {
+      "uuid": "e70db3ec-3372-42fe-b093-15f632aada3f",
+      "title": "Vue d'un passage voûté, à Venise"
+    },
+    {
+      "uuid": "d8e2fdb9-72ef-45e2-85c2-4cedd781b5e9",
+      "title": "Le Galant militaire"
+    },
+    {
+      "uuid": "2daf6c76-68eb-4e06-aeff-e95f29ebe228",
+      "title": "Vase en marbre rouge et bronze doré"
+    },
+    {
+      "uuid": "c4ff9714-bc33-4375-aac1-db7625c7a48e",
+      "title": "Coupe en quartz montée"
+    },
+    {
+      "uuid": "1f983eae-3248-46c9-beeb-422d46fb1aea",
+      "title": "La Visite à la nourrice"
+    },
+    {
+      "uuid": "9cc36d70-b8bd-4bfc-b560-4ae0d81c6598",
+      "title": "La Belle Cuisinière"
+    },
+    {
+      "uuid": "d1497ffe-dabc-4fc4-b1c9-dd160f9ab52a",
+      "title": "La Visite aux jeunes mariés"
+    },
+    {
+      "uuid": "27d2d73f-b71a-4175-8c45-99bb58b38e69",
+      "title": "Le Naufrage"
+    },
+    {
+      "uuid": "6bcf6f65-9a7f-4e16-8df3-ec676cf683c1",
+      "title": "Vase en albâtre"
+    },
+    {
+      "uuid": "ac875bf0-00f6-4c48-a330-f4d04720d20a",
+      "title": "Portrait d'Ernest Cognacq"
+    },
+    {
+      "uuid": "799bc771-1a01-4441-a208-f91592513afc",
+      "title": "L'Heureuse famille"
+    },
+    {
+      "uuid": "3900ab2b-efe1-4228-88ce-6e0c4292e070",
+      "title": "Le Repentir tardif"
+    },
+    {
+      "uuid": "aa85680c-9d55-4294-83ae-62f2576a86c5",
+      "title": "Conversation dans un intérieur"
+    },
+    {
+      "uuid": "c0d063ac-8ba9-4f06-99e8-3a567eba14c4",
+      "title": "Tête de Brebis"
+    },
+    {
+      "uuid": "07a7cd36-726e-45b0-a4f6-fb3298aa9f8f",
+      "title": "Le Renard confessant les animaux"
+    },
+    {
+      "uuid": "9771316b-6708-44fd-9014-3bc3dc33a115",
+      "title": "Portrait de Madame Cognacq"
+    },
+    {
+      "uuid": "102346f5-a5cd-4615-9945-a2e8e4738bed",
+      "title": "Le Vieillard fardé"
+    },
+    {
+      "uuid": "3096bda1-4fde-48ca-a067-f9302a82b9fe",
+      "title": "Le Repentir tardif"
+    },
+    {
+      "uuid": "6617f94a-6553-4ddd-91fb-cb9901c6ca24",
+      "title": "La Lettre douloureuse"
+    },
+    {
+      "uuid": "6e0887c4-02e3-4dcf-a83e-6ca445b4e8a8",
+      "title": "Trois études de figures d'hommes"
+    },
+    {
+      "uuid": "9ccd534b-095f-44d0-bc8b-a30ed1fe156f",
+      "title": "Sirène couchée sur un dauphin"
+    },
+    {
+      "uuid": "f6f1fed2-fbd9-4511-b881-940b13d43eda",
+      "title": "Les Premiers Pas"
+    },
+    {
+      "uuid": "cba54d0e-d240-43af-b6b0-bdc31195da1b",
+      "title": "Jeune Femme assise, tenant une lettre"
+    },
+    {
+      "uuid": "3f1a1a70-1eb8-4eec-a391-89ef86532d85",
+      "title": "Caprice rustique, avec pont et tour en ruine"
+    },
+    {
+      "uuid": "13655032-cd31-4ce0-b777-f46abce71df1",
+      "title": "Portrait d'un garçonnet tenant un polichinelle"
+    },
+    {
+      "uuid": "5187f963-f81a-45cf-8302-1986a136c8b5",
+      "title": "Jeune Brodeuse à la cage"
+    },
+    {
+      "uuid": "06f8951c-9aef-4a43-bbc6-1de599cd8de8",
+      "title": "Le Souvenir de l'absent"
+    },
+    {
+      "uuid": "67f01ef5-43c8-4e85-ac8e-14b4fb2b51d5",
+      "title": "Deux études de jeune homme dansant"
+    },
+    {
+      "uuid": "d0313a34-c1c5-46db-adc6-8dc97e518da2",
+      "title": "Vingt-quatre petits Amours"
+    },
+    {
+      "uuid": "18cf5674-0f54-4ee7-b214-11c377adb876",
+      "title": "Vase monté en cristal de roche"
+    },
+    {
+      "uuid": "f68ecb11-0d3f-4d9a-92af-4b8e90c3edbe",
+      "title": "Caprice rustique, avec tour au bord de l'eau"
+    },
+    {
+      "uuid": "6d9710b6-6439-48f1-9022-3b2e2a58ec2e",
+      "title": "Portrait présumé de Madame Marie-Alexandre Vincent et de son fils André"
+    },
+    {
+      "uuid": "1a4fe5a1-1611-4a0b-82ab-4c1e68bfb532",
+      "title": "Jeune Femme assise à terre"
+    },
+    {
+      "uuid": "6663cd6f-b99a-4d41-ae40-828542f398f1",
+      "title": "Vase monté en cristal de roche"
+    },
+    {
+      "uuid": "9912c8d5-ce73-441d-9ae1-d39324aec9bc",
+      "title": "Caprice, avec un arc en ruine et port de mer"
+    },
+    {
+      "uuid": "32cc71ca-2e02-4c51-8b2f-082f598c6f11",
+      "title": "Portrait de Mrs Richard Bennett Llyod of Maryland"
+    },
+    {
+      "uuid": "d901b214-661c-402b-bff1-154c023c0f5f",
+      "title": "L'Amour en sentinelle"
+    },
+    {
+      "uuid": "6ff755a6-b0d9-400e-9497-51618a4b3f5f",
+      "title": "Arlequin ou La Danse"
+    },
+    {
+      "uuid": "4b0c9572-125f-4825-9810-08e554fe75d5",
+      "title": "La Buveuse"
+    },
+    {
+      "uuid": "b8685a04-71de-43b8-ab0e-1e6587a5c6a5",
+      "title": "L'Enlèvement des Sabines"
+    },
+    {
+      "uuid": "db96f2ad-7c3f-4c1b-ab06-34ea734b300a",
+      "title": "L'Heure du Midi"
+    },
+    {
+      "uuid": "49fb4b18-8357-49e7-9e39-658194dc96d8",
+      "title": "La Joueuse de guitare ou La Musique"
+    },
+    {
+      "uuid": "47308df6-16e3-4590-903e-59a855d62a41",
+      "title": "Trois danseurs dans un paysage"
+    },
+    {
+      "uuid": "544de308-d2a9-4be6-bad9-f29ff1ce7f71",
+      "title": "Deux études de jeune femme"
+    },
+    {
+      "uuid": "29376362-2044-435f-9c47-d8d70e520dce",
+      "title": "La Rivière"
+    },
+    {
+      "uuid": "17d1c702-12f1-40f3-a5b6-56a3ae1b0caf",
+      "title": "Petites Paysannes d'Europe orientale"
+    },
+    {
+      "uuid": "ba1f8d5b-29fd-4438-8dcb-4bf41fd18544",
+      "title": "Jeune Garçon lisant, assis sur une chaise"
+    },
+    {
+      "uuid": "12ac1abb-db57-4488-b838-e13605698aaa",
+      "title": "L'Etable"
+    },
+    {
+      "uuid": "77311666-87a7-441a-b381-9dec7e6a628c",
+      "title": "Buste d’Adélaïde Julie Mirleau de Neuville, née Garnier d'Isle"
+    },
+    {
+      "uuid": "99af1bc8-5165-49dc-be03-c2d9542994d1",
+      "title": "La Liseuse"
+    },
+    {
+      "uuid": "e84ade06-8e72-4f10-abfa-35b480de91fc",
+      "title": "Petite Fille aux cheveux blonds"
+    },
+    {
+      "uuid": "0f6ecaa5-7e8c-4e45-9116-dad2f8f95089",
+      "title": "Berge de la Seine, en bas du jardin de l'Arsenal"
+    },
+    {
+      "uuid": "91112ad0-d14b-4b2e-bd49-7a8d265a22fc",
+      "title": "Quatre études de mains"
+    },
+    {
+      "uuid": "d3551560-7475-4e45-bc2f-baa5cad34abc",
+      "title": "Etude d'enfant, accoudé sur un carton à dessin"
+    },
+    {
+      "uuid": "ae819769-ade6-4d26-a3d8-aef667c95488",
+      "title": "Vase aux Amours"
+    },
+    {
+      "uuid": "799bc771-1a01-4441-a208-f91592513afc",
+      "title": "L'Heureuse famille"
+    },
+    {
+      "uuid": "3900ab2b-efe1-4228-88ce-6e0c4292e070",
+      "title": "Le Repentir tardif"
+    },
+    {
+      "uuid": "aa85680c-9d55-4294-83ae-62f2576a86c5",
+      "title": "Conversation dans un intérieur"
+    },
+    {
+      "uuid": "c0d063ac-8ba9-4f06-99e8-3a567eba14c4",
+      "title": "Tête de Brebis"
+    },
+    {
+      "uuid": "07a7cd36-726e-45b0-a4f6-fb3298aa9f8f",
+      "title": "Le Renard confessant les animaux"
+    },
+    {
+      "uuid": "9771316b-6708-44fd-9014-3bc3dc33a115",
+      "title": "Portrait de Madame Cognacq"
+    },
+    {
+      "uuid": "102346f5-a5cd-4615-9945-a2e8e4738bed",
+      "title": "Le Vieillard fardé"
+    },
+    {
+      "uuid": "3096bda1-4fde-48ca-a067-f9302a82b9fe",
+      "title": "Le Repentir tardif"
+    },
+    {
+      "uuid": "6617f94a-6553-4ddd-91fb-cb9901c6ca24",
+      "title": "La Lettre douloureuse"
+    },
+    {
+      "uuid": "6e0887c4-02e3-4dcf-a83e-6ca445b4e8a8",
+      "title": "Trois études de figures d'hommes"
+    },
+    {
+      "uuid": "277938a0-9d4f-4d72-966c-7763fda51cc6",
+      "title": "Table-guéridon"
+    },
+    {
+      "uuid": "6744a18d-36ad-4cf7-a5a1-338f26352b6d",
+      "title": "Table-guéridon"
+    },
+    {
+      "uuid": "12e64400-4859-4635-9f5f-d1f209fc50c2",
+      "title": "Bergère, dite \"à la Reine\""
+    },
+    {
+      "uuid": "86d145ca-fd8e-4c22-9c9e-68ac3f928ae1",
+      "title": "Bergère, dite \"à la Reine\""
+    },
+    {
+      "uuid": "c422b65e-4938-4d0b-9056-e30545cd5bd5",
+      "title": "Jeune femme assise dans un parc"
+    },
+    {
+      "uuid": "ae998adb-0b99-4311-8a2d-28b3cc176893",
+      "title": "Toilette transformée en bureau"
+    },
+    {
+      "uuid": "7da22cc1-2be6-4505-9dca-2cfa7f9ede9e",
+      "title": "Table à ouvrage"
+    },
+    {
+      "uuid": "6b5ce14b-ca83-44c6-82b3-eef6158c9827",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "0109467b-9cf3-4f49-ba27-72a73d0e784e",
+      "title": "Siège à la Reine"
+    },
+    {
+      "uuid": "6cfd27b2-13d3-4a09-88b7-f9281f1a1d80",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "6b17f761-5bda-49b4-96ca-d9b213a2679e",
+      "title": "Fauteuil de bureau tournant"
+    },
+    {
+      "uuid": "7233e9e5-9553-4556-8dd4-a0f25bab6a4f",
+      "title": "Toilette"
+    },
+    {
+      "uuid": "dce5d59b-6fa3-4685-bef4-7335f13930a9",
+      "title": "Débarquement de marchandises sur le rivage"
+    },
+    {
+      "uuid": "7f2faf71-b7d4-446f-863f-d63fe6f13f16",
+      "title": "Couple d'amoureux antiques"
+    },
+    {
+      "uuid": "516ecc36-b2c6-4f07-be94-1ffe2cca7fce",
+      "title": "Femmes élégantes, sous trois parasols"
+    },
+    {
+      "uuid": "017d974f-a77e-4df4-908f-4eb6199a7e11",
+      "title": "Exposition des œuvres de la collection Ernest Cognacq à la Samaritaine de luxe, novembre 1925-début janvier 1926"
+    },
+    {
+      "uuid": "e7be60ea-d27a-44bd-b5ba-9cb7ed95acbc",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "55e0c4c7-8ea6-4e0e-8012-4fa9edddfbfb",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "52c68b30-0ef5-43cd-bdb0-a3a8da7874d9",
+      "title": "Réunion de gens élégants entourant trois comédiens"
+    },
+    {
+      "uuid": "0eecd8d0-c323-41bc-96c3-0a42253e1805",
+      "title": "Exposition des œuvres de la collection Ernest Cognacq à la Samaritaine de luxe, novembre 1925-début janvier 1926"
+    },
+    {
+      "uuid": "5e3d7edf-9863-4f9b-978d-b99be2dca2e0",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "4baadf61-0222-4ac7-92eb-387d439e5f72",
+      "title": "Exposition à la Samaritaine de luxe automne1927"
+    },
+    {
+      "uuid": "e9a7e19c-4495-4796-ad13-afe4e6ecf8f0",
+      "title": "Douze petits Amours"
+    },
+    {
+      "uuid": "0c0e3414-fb7b-48f0-887f-d6b3525b3093",
+      "title": "Femmes et enfants, assistant à un spectacle en plein air"
+    },
+    {
+      "uuid": "29f4e3e4-f13a-44a3-9879-39dec9607f00",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "17f78ab1-05ff-4ada-a57a-bd4b4b78d837",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "1b48d09b-ab1d-4413-80c0-3ee284146270",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "4bcb2baa-5051-4e4c-8812-705788fe7fd4",
+      "title": "Vieille Femme assise, vue de profil"
+    },
+    {
+      "uuid": "d21f67cd-52fa-4e82-912b-35dadd47dfcd",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "5b0a6252-7ea4-48aa-bae5-358adf588f4d",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "203aeb24-559a-4ac8-8090-84504c05faa2",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "97632b82-086d-4e15-81ec-b3c0fa6c617d",
+      "title": "Le Carquois épuisé"
+    },
+    {
+      "uuid": "9fc51535-c79d-420a-8b7c-3da3e0e21480",
+      "title": "Le Pont de bois"
+    },
+    {
+      "uuid": "bcc7dec6-d461-45cb-a3db-b0ce436deb83",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "6e93163d-6cee-4330-ae7d-4085340eef15",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "8fcb2597-6ab3-4fc1-a34f-ab66505736e4",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "c72144d7-aa28-43bd-9f87-81de12a58f92",
+      "title": "Amours sculpteurs"
+    },
+    {
+      "uuid": "d10b6722-27a6-4895-8aed-b56a8732b175",
+      "title": "La Rivière en contrebas d'une futaie"
+    },
+    {
+      "uuid": "1a9e6730-3456-4ec4-8ee0-bb625a7eea65",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "f2134c4e-0e4c-47ec-8b3b-1190fcd358b4",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "203aeb24-559a-4ac8-8090-84504c05faa2",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "97632b82-086d-4e15-81ec-b3c0fa6c617d",
+      "title": "Le Carquois épuisé"
+    },
+    {
+      "uuid": "9fc51535-c79d-420a-8b7c-3da3e0e21480",
+      "title": "Le Pont de bois"
+    },
+    {
+      "uuid": "bcc7dec6-d461-45cb-a3db-b0ce436deb83",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "6e93163d-6cee-4330-ae7d-4085340eef15",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "8fcb2597-6ab3-4fc1-a34f-ab66505736e4",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "c72144d7-aa28-43bd-9f87-81de12a58f92",
+      "title": "Amours sculpteurs"
+    },
+    {
+      "uuid": "d10b6722-27a6-4895-8aed-b56a8732b175",
+      "title": "La Rivière en contrebas d'une futaie"
+    },
+    {
+      "uuid": "1a9e6730-3456-4ec4-8ee0-bb625a7eea65",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "f2134c4e-0e4c-47ec-8b3b-1190fcd358b4",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "a0ba5267-58e2-4415-a0bc-c916b94817f5",
+      "title": "Exposition à la Samaritaine de luxe automne 1927"
+    },
+    {
+      "uuid": "b33d014a-20e5-4655-b064-eb565bc5b2ca",
+      "title": "Amours musiciens"
+    },
+    {
+      "uuid": "c9b5fbc7-061f-4b97-9991-e6d84309c74f",
+      "title": "Nature morte au lavoir et à la bassine"
+    },
+    {
+      "uuid": "5088a4d6-542f-47aa-b951-ab70ca24c835",
+      "title": "Déchargement dans un port méditerranéen"
+    },
+    {
+      "uuid": "993b4419-c789-44cb-a112-df85efeb4d4c",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "20a256bd-f248-466f-8d4b-2fdb2d5790c9",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "b66560d8-6ec0-464b-ba2d-d021c2113e36",
+      "title": "Portrait d'Ernest Cognacq"
+    },
+    {
+      "uuid": "d318468b-07e6-46a0-ad1d-454db1a60bd3",
+      "title": "Amours aux raisins"
+    },
+    {
+      "uuid": "f7c7b4f5-b514-43c3-a3c6-f80b862bce1e",
+      "title": "La Route droite, entre les coteaux"
+    },
+    {
+      "uuid": "3a0413ad-6baa-4ad3-91ed-aaa59d2fd59e",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "c50d06b3-ef35-4a2a-85cf-4bd007c0c77b",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "e19b0238-0a5a-4bba-a0cc-3cb1fdd7609f",
+      "title": "Amours jardiniers"
+    },
+    {
+      "uuid": "213362bb-1770-4a20-8c75-181baef57816",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "f51d3961-96a6-4979-9907-714a213f6cb2",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "eee4416d-fa49-4ead-b938-c4833df64102",
+      "title": "Amours moissonneurs"
+    },
+    {
+      "uuid": "e2f539c2-09dd-4335-8833-033ad5b9a8ba",
+      "title": "L'Amant retenu et fronton à l'antique"
+    },
+    {
+      "uuid": "397ba63b-fe48-44c0-b075-cbe2d70f3676",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "e9f20a80-78f2-4aa1-8f19-8621dabe8edd",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "8077ce2a-7a47-4613-b373-793d894036b2",
+      "title": "Amours oiseleurs"
+    },
+    {
+      "uuid": "bd18cb53-4ac3-4da8-a9d0-976db1058290",
+      "title": "Le Départ d'une foire"
+    },
+    {
+      "uuid": "a622b8dc-2a0f-49d9-a15b-bb5e87cb64ed",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "1fb7bb2f-68f5-4764-9b60-daf5f2b1b709",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "df316ca8-32de-49da-bf16-171945dd5a14",
+      "title": "Amours physiciens"
+    },
+    {
+      "uuid": "b992ea57-ae47-4f39-9607-db6211f2eb3f",
+      "title": "La Petite Cascade"
+    },
+    {
+      "uuid": "2bb615f6-30e0-42b6-862b-bdd882ec9923",
+      "title": "Portrait de jeune femme au chapeau"
+    },
+    {
+      "uuid": "d0ff30d9-9b7b-4dad-a017-f4145fd443bb",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "2a0c054c-c8f7-44e2-822b-dff1778b0de4",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "cd1a3c5d-a778-40f1-ba7a-5013fb9af700",
+      "title": "Amours en hiver"
+    },
+    {
+      "uuid": "1b10c06d-39ed-417d-b561-80da2012018b",
+      "title": "Le Sommeil d'une famille"
+    },
+    {
+      "uuid": "642e62d8-668e-491c-a0d9-09f12382041d",
+      "title": "Chemin de campagne dans un site rocheux"
+    },
+    {
+      "uuid": "0ea3112c-649a-42a7-99b7-4e722bf6712c",
+      "title": "Les Trois Grâces et l'Amour"
+    },
+    {
+      "uuid": "51856e68-ff2f-4980-9e3f-96f3df81a095",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "809aaa89-d64e-45db-b181-5aaf7faccbf6",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    },
+    {
+      "uuid": "961393e9-cb24-4971-bf05-277ad46d981d",
+      "title": "Amours architectes"
+    },
+    {
+      "uuid": "7bea80da-b367-4df4-a974-4a4cf0c7d390",
+      "title": "Double Etude de femme en toilette bourgeoise"
+    },
+    {
+      "uuid": "fc613fc8-3bf6-4a7a-9d5c-08d7d3fbe969",
+      "title": "Moulin à vent près d'un village"
+    },
+    {
+      "uuid": "1a17c228-3a61-441e-8b1f-0b46b6c60eb2",
+      "title": "L'Orée d'un bois, à l'arbre mort"
+    },
+    {
+      "uuid": "419a19a3-5c66-4ffe-afb1-48bf1ae2bada",
+      "title": "Exposition à la Samaritaine de luxe, début janvier 1926-au moins jusqu'en mai 1926"
+    },
+    {
+      "uuid": "6d970683-1874-4dbb-9931-439e2196bcb7",
+      "title": "Exposition à la Samaritaine de luxe, automne 1926"
+    }
+  ],
+  "errors": []
+}

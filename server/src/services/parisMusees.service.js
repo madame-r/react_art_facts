@@ -322,6 +322,77 @@ export async function fetchOneArtwork(uuid) {
 }
 
 
+// Liste des oeuvres par musée
+
+export async function fetchMuseumArtworksPaginated(museumCode, offset = 0, limit = 50) {
+  if (!museumCode) {
+    throw new Error("Code musée manquant.");
+  }
+
+  const query = `
+    {
+      nodeQuery(
+        filter: {
+          conditions: [
+            { field: "field_musee.entity.field_lref_adlib", value: "${museumCode}" }
+            { field: "type", value: "oeuvre" }
+          ]
+        }
+        sort: [
+          { field: "created", direction: ASC }
+        ]
+        limit: ${limit}
+        offset: ${offset}
+      ) {
+        count
+        entities {
+          entityUuid
+          ... on NodeOeuvre {
+            title
+            fieldLrefAdlib
+          }
+        }
+      }
+    }
+  `;
+
+  try {
+    const response = await fetch(PARIS_MUSEES_API_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'auth-token': PARIS_MUSEES_API_TOKEN,
+      },
+      body: JSON.stringify({ query }),
+    });
+
+    if (!response.ok) {
+      throw new Error(`Erreur HTTP ${response.status}`);
+    }
+
+    const json = await response.json();
+    const data = json.data.nodeQuery;
+
+    return {
+      totalCount: data.count,
+      artworks: data.entities.map(entity => ({
+        uuid: entity.entityUuid,
+        title: entity.title,
+        external_id: entity.fieldLrefAdlib,
+      })),
+    };
+  } catch (error) {
+    console.error("Erreur lors de la récupération des œuvres du musée:", error.message);
+    throw new Error("Erreur récupération œuvres du musée");
+  }
+}
+
+
+
+
+
+
+
 /* RECHERCHE *************************************** */
 
 
