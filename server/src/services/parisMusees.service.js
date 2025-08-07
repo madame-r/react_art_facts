@@ -324,17 +324,20 @@ export async function fetchOneArtwork(uuid) {
 
 // Liste des oeuvres par musée
 
-export async function fetchMuseumArtworksPaginated(museumCode, offset = 0, limit = 50) {
-  if (!museumCode) {
+export async function fetchMuseumArtworksPaginated(museumLrefAdlib, offset = 0, limit = 50) {
+
+  if (!museumLrefAdlib) {
     throw new Error("Code musée manquant.");
   }
+
+
 
   const query = `
     {
       nodeQuery(
         filter: {
           conditions: [
-            { field: "field_musee.entity.field_lref_adlib", value: "${museumCode}" }
+            { field: "field_musee.entity.field_lref_adlib", value: "${museumLrefAdlib}" }
             { field: "type", value: "oeuvre" }
           ]
         }
@@ -356,6 +359,8 @@ export async function fetchMuseumArtworksPaginated(museumCode, offset = 0, limit
     }
   `;
 
+
+
   try {
     const response = await fetch(PARIS_MUSEES_API_URL, {
       method: 'POST',
@@ -371,15 +376,28 @@ export async function fetchMuseumArtworksPaginated(museumCode, offset = 0, limit
     }
 
     const json = await response.json();
+
     const data = json.data.nodeQuery;
+
+    if (!data || !Array.isArray(data.entities)) {
+      throw new Error("Données invalides ou absence d’entités.");
+    }
+
+
+
+    // Filtrer les null
+    const validEntities = data.entities.filter(entity => entity !== null);
+
 
     return {
       totalCount: data.count,
-      artworks: data.entities.map(entity => ({
-        uuid: entity.entityUuid,
-        title: entity.title,
-        external_id: entity.fieldLrefAdlib,
-      })),
+      artworks: data.entities
+        .filter(entity => entity !== null) // Élimine les entrées null
+        .map(entity => ({
+          uuid: entity.entityUuid,
+          title: entity.title,
+          external_id: entity.fieldLrefAdlib,
+        })),
     };
   } catch (error) {
     console.error("Erreur lors de la récupération des œuvres du musée:", error.message);
@@ -513,7 +531,7 @@ export async function syncOneArtwork(uuid) {
     creation_date: artworkData.artwork.creation_date,
     type: artworkData.artwork.type,
     museum_id: artworkData.museum_id,
-    thumbnail_url: artworkData.artwork.thumbnail_url,  
+    thumbnail_url: artworkData.artwork.thumbnail_url,
     image_url: artworkData.artwork.image_url,
   };
 
