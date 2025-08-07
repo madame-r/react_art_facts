@@ -7,7 +7,7 @@ dotenv.config();
 import { syncOneArtwork } from "../services/parisMusees.service.js";
 
 // UUID d'exemple 
-const uuid = "3333d8a1-8433-44fd-afe1-360c7dd3e2a5";
+const uuid = "83e1d9c5-dccc-41a3-8b65-3aedadecda02";
 
 async function main() {
 

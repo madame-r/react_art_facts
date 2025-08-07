@@ -24,6 +24,8 @@ model artworks {
   museum_id           String?               @db.Uuid
   description         String?
   type                String?               @db.VarChar
+  thumbnail_url       String?               @db.Text 
+  image_url           String?               @db.Text 
   created_at          DateTime?             @default(now()) @db.Timestamp(6)
   updated_at          DateTime?             @default(now()) @db.Timestamp(6)
   museums             museums?              @relation(fields: [museum_id], references: [id], onUpdate: NoAction)
