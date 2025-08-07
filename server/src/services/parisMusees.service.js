@@ -513,6 +513,8 @@ export async function syncOneArtwork(uuid) {
     creation_date: artworkData.artwork.creation_date,
     type: artworkData.artwork.type,
     museum_id: artworkData.museum_id,
+    thumbnail_url: artworkData.artwork.thumbnail_url,  
+    image_url: artworkData.artwork.image_url,
   };
 
   // 5. Upsert en base
@@ -558,29 +560,29 @@ export async function syncOneArtwork(uuid) {
 
   const apiTechniques = apiArtwork.fieldMateriauxTechnique?.map(t => t.entity) || [];
 
-for (const apiTech of apiTechniques) {
+  for (const apiTech of apiTechniques) {
 
-  try {
+    try {
 
-    const name = apiTech?.name?.trim();
-    if (!name) continue;
+      const name = apiTech?.name?.trim();
+      if (!name) continue;
 
-    const technique = await findOrCreateTechniqueByName(name);
+      const technique = await findOrCreateTechniqueByName(name);
 
-    await prisma.artworks_techniques.upsert({
-      where: { artwork_id_technique_id: { artwork_id: artwork.id, technique_id: technique.id}},
-      update: {},
-      create: { artwork_id: artwork.id, technique_id: technique.id},
-    });
-    
-  } catch (error) {
+      await prisma.artworks_techniques.upsert({
+        where: { artwork_id_technique_id: { artwork_id: artwork.id, technique_id: technique.id } },
+        update: {},
+        create: { artwork_id: artwork.id, technique_id: technique.id },
+      });
 
-    console.warn(`Erreur lors du lien technique "${apiTech?.name}":`, error.message);
-    
+    } catch (error) {
+
+      console.warn(`Erreur lors du lien technique "${apiTech?.name}":`, error.message);
+
+    }
+
+
   }
-  
-  
-}
 
 
   return artwork;

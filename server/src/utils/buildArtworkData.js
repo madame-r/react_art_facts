@@ -5,19 +5,21 @@ export function buildArtworkData(apiArtworkEntity) {
 
 
   const external_id = apiArtworkEntity.entityUuid;
-
   if (!external_id) throw new Error("Identifiant externe manquant dans l'œuvre");
 
 
-  // Extraction directe depuis le JSON
+  // Formatage du titre de l'oeuvre 
   const title = apiArtworkEntity.title || "Sans titre";
 
+    // Formatage de la description de l'oeuvre 
   const description =
     apiArtworkEntity.fieldCommentaireHistorique?.value ||
     apiArtworkEntity.fieldOeuvreDescriptionIcono?.value ||
     null;
 
-  const type = apiArtworkEntity.fieldOeuvreTypesObjet?.entity?.name || null;
+
+  // Formatage du type de l'oeuvre 
+  const type = apiArtworkEntity.fieldOeuvreTypesObjet?.[0]?.entity?.name|| null;
 
   //  Formatage date de création
   let creation_date = null;
@@ -53,6 +55,22 @@ export function buildArtworkData(apiArtworkEntity) {
     }
   }
 
+
+
+
+
+  // Images
+  const visuelEntity = apiArtworkEntity.fieldVisuels?.[0]?.entity;
+  const hdVisuelEntity = apiArtworkEntity.fieldHdVisuel?.entity;
+
+
+  const thumbnail_url = visuelEntity?.vignette || null;
+  const image_url = hdVisuelEntity?.fieldMediaImage?.entity?.url || visuelEntity?.publicUrl || null;
+
+
+
+
+
   // Structure finale à retourner
   return {
     external_id,
@@ -61,9 +79,11 @@ export function buildArtworkData(apiArtworkEntity) {
       description,
       creation_date,
       type,
+      thumbnail_url,
+      image_url,
     },
     museum_name,
-    artists,    // tableau de noms
-    techniques, // tableau de noms
+    artists,
+    techniques,
   };
 }
