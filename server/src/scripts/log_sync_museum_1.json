@@ -1,0 +1,402 @@
+{
+  "museumCode": "1",
+  "museumName": "Maison de Balzac",
+  "date": "2025-08-07T14:33:01.224Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "dcadf090-b01a-48c3-9585-3b7697d04e13",
+      "title": "Louis Lambert"
+    },
+    {
+      "uuid": "2735f1fc-d695-4949-a990-8733fbdc5355",
+      "title": "Louise de Chaulieu dans une loge à l'opéra"
+    },
+    {
+      "uuid": "5008ba5a-2916-4a35-9980-72662c9432bc",
+      "title": "Amélie Camusot et Diane de Maufrigneuse"
+    },
+    {
+      "uuid": "94acda05-eabc-408f-8e5a-8ee602a54312",
+      "title": "Le capitaine et Quinola"
+    },
+    {
+      "uuid": "c8d1b7ce-1861-4187-aa66-7cfc47fdf5d3",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "edbe7267-8e5d-4b53-bf0b-66af3f6ef460",
+      "title": "Portrait de femme"
+    },
+    {
+      "uuid": "acb7c704-c728-49bc-9170-219d3c5b2549",
+      "title": "La terrasse du jardin à Saint-Jean"
+    },
+    {
+      "uuid": "c7a6e45f-96ed-4e5c-875b-04af6bda300a",
+      "title": "Dernier manuscrit avec dessin de Théophile Gautier"
+    },
+    {
+      "uuid": "7cc35c26-0c9d-4a14-a0dc-0b75cac03b42",
+      "title": "Dessin original sur un manuscrit de notes préparatoires pour le Roman de la momie"
+    },
+    {
+      "uuid": "706fc997-99a7-4545-86a3-ea3fc6db0aec",
+      "title": "Epreuves corrigées pour le Panthéon, peintures murales par Chenavard"
+    },
+    {
+      "uuid": "24b17142-a021-45aa-9bfe-91717399506d",
+      "title": "Pauvre liberté, qu’elle queue !!"
+    },
+    {
+      "uuid": "d2691114-ad6a-446c-8cfa-9a6921805420",
+      "title": "[Chandelier renversé]"
+    },
+    {
+      "uuid": "d196dd63-3bdf-424f-a814-5a249d0ed0a1",
+      "title": "Jeune femme nue"
+    },
+    {
+      "uuid": "2eacdbff-08ce-4706-aba8-05b621996f12",
+      "title": "Madame de Bastarnay yssit en grant deuil"
+    },
+    {
+      "uuid": "af39858c-3762-487e-bd98-a2355593b001",
+      "title": "Acrostiche de Balzac signé par lui \"George Sand\""
+    },
+    {
+      "uuid": "de072f41-9416-4e79-bc57-f842f9a6b87a",
+      "title": "[... à travers sa chemise et à la lueur des bougies, son corps blanc et rose étincela comme une statue d'argent qui brille sous son enveloppe de gaze]"
+    },
+    {
+      "uuid": "b9a411af-ad7a-4703-a6e2-fc5c77a6b814",
+      "title": "[Chandelier, verre cassé, liquide renversé, fruits et pipe]"
+    },
+    {
+      "uuid": "35028dae-9917-48ea-9fdc-7da1d2374e48",
+      "title": "[Raphaël de Valentin et paysage d'Auvergne]"
+    },
+    {
+      "uuid": "cc8a7121-669e-4013-a375-0b7fd7d24e72",
+      "title": "[Assis comme une duchesse, il présentait le dos au coin de sa loge, et dérobait avec impertinence la moitié de la scène à l'inconnue...]"
+    },
+    {
+      "uuid": "12bb46b1-903a-40c2-955a-26b7f9a48dca",
+      "title": "[Et le jardinier montrait à Raphaël l'inexorable peau de chagrin qui n'avait pas six pouces carrés de superficie]"
+    },
+    {
+      "uuid": "583f136d-3560-4955-bd79-1ca6f04c242f",
+      "title": "[L'Allemand [...] déchargea sur le talisman le plus terrible coup qui jamais eût mugi dans ses ateliers]"
+    },
+    {
+      "uuid": "5b7577f8-6dac-46fe-b0e8-3a9369b2e2d2",
+      "title": "[... Raphaël se trouva par une matinée du mois de mars assis dans un fauteuil, entouré de quatre médecins...]"
+    },
+    {
+      "uuid": "743c29fe-3239-41f1-86cb-4bdb0e77ef08",
+      "title": "[... il chercha promptement la Peau de chagrin pour voir ce que lui coûtait une vie humaine]"
+    },
+    {
+      "uuid": "08bf9c0e-a29a-4ff1-8062-a4eaa823524e",
+      "title": "[Le moribond chercha des paroles pour exprimer le désir qui dévorait toutes ses forces...]"
+    },
+    {
+      "uuid": "141224bc-16f5-440f-9906-7480f0b4f532",
+      "title": "[Têtes de femmes de profil et silhouette masculine de dos]"
+    },
+    {
+      "uuid": "2d3a87a0-d70e-436c-9c5b-7a39d180635e",
+      "title": "[Je rencontrais là des savants, des gens de lettres, d'anciens ministres, des pairs de France]"
+    },
+    {
+      "uuid": "d996b4e4-259c-4c55-8232-edd9c76c31cf",
+      "title": "[Ligne serpentine]"
+    },
+    {
+      "uuid": "48a18de3-47f0-40c9-a6c7-fa11ec09b4ea",
+      "title": "[Trois hommes examinant une pile de pièces d'or]"
+    },
+    {
+      "uuid": "91780659-7dfb-49b0-bba8-d2008a3a4aaa",
+      "title": "[Retournez-vous, dit le marchand en saisissant tout à coup la lampe [...], et regardez cette PEAU DE CHAGRIN''...]"
+    },
+    {
+      "uuid": "9b47a51e-c85f-44e2-8917-373fa11772c2",
+      "title": "[Un poète eut admiré la belle Aquilina; le monde entier devait fuir la touchante Euphrasie : l'une était l'âme du vice, l'autre le vice sans âme]"
+    },
+    {
+      "uuid": "cc4806bd-4010-447c-876d-02a8d136969f",
+      "title": "[Chandelier, coupe de fruits et vase de fleurs]"
+    },
+    {
+      "uuid": "3da9b790-1c55-4b48-95bb-8a1a537e6f20",
+      "title": "[Raphaël de Valentin et Foedora devant la cheminée]"
+    },
+    {
+      "uuid": "32527d1d-a7b3-4d40-a78f-3a2769e8c092",
+      "title": "[Vanité aux livres, encrier, plume, feuilles volantes, miroir et serpent]"
+    },
+    {
+      "uuid": "862035c8-bf8d-4f03-8087-393c934efa18",
+      "title": "Madame Impéria suyvie de sa robe"
+    },
+    {
+      "uuid": "e6778cee-9ebb-4878-884c-281312b304a1",
+      "title": "Exploits de messire Bruyn en Terre-Saincte"
+    },
+    {
+      "uuid": "4f6cc937-2c3f-49c0-a73c-0cc8ef3b9ed8",
+      "title": "La Ieunesse d'aultrefois"
+    },
+    {
+      "uuid": "32c69bdc-3601-443d-bc58-7ed61920fe66",
+      "title": "Le Bon vieil abbé"
+    },
+    {
+      "uuid": "ed64f389-8c87-4da8-a793-fb820af3b499",
+      "title": "L'Advocat Féron abreuvé de mocqueries"
+    },
+    {
+      "uuid": "80aca435-89e2-413d-b45c-9c8c96b8173c",
+      "title": "Doulceur sans pareille"
+    },
+    {
+      "uuid": "2f108736-a57e-4a67-87b8-87ab65dfab07",
+      "title": "Le Tout ioly petit prebstre espiant ung resguard"
+    },
+    {
+      "uuid": "d6049d61-5ce0-4c7f-88e2-902000699864",
+      "title": "Aultres exploits"
+    },
+    {
+      "uuid": "0afec809-7d5d-42ae-ab53-912354d9ac41",
+      "title": "Madame Bruyn se rend à l'ermitaige"
+    },
+    {
+      "uuid": "a6d9bacd-5e28-4f5a-afc8-e1364127438a",
+      "title": "Cholère du vieulx Bruyn"
+    },
+    {
+      "uuid": "27a52f7d-3a5f-4241-a94c-a2b27b0b0930",
+      "title": "L'Advocat Féron mary trompé"
+    },
+    {
+      "uuid": "f0027aa6-4b9d-4de0-86b7-c0ac3608966d",
+      "title": "Suite des exploits"
+    },
+    {
+      "uuid": "de244b92-0a0a-4462-a0d7-349fd3d0ea72",
+      "title": " L'Intendant de messire Bruyn"
+    },
+    {
+      "uuid": "77ea892e-eb78-4897-afdc-7b2388025a8b",
+      "title": "La Meslée"
+    },
+    {
+      "uuid": "158fba26-0647-49c9-a80a-e25d02b90ca8",
+      "title": "L'Infortuné Sieur de Bridoré se tue pour elle"
+    },
+    {
+      "uuid": "e53e7908-7b78-4353-8cb1-3021fb8feec7",
+      "title": "Menus suffraiges au clair de lune"
+    },
+    {
+      "uuid": "008b9302-1dbe-405d-a658-b104ad4b7ef0",
+      "title": "Arrivée du cardinal de Raguse"
+    },
+    {
+      "uuid": "0d362879-4056-462b-993d-54bcbffb0537",
+      "title": "Messire Bruyn rendant la iustice"
+    },
+    {
+      "uuid": "8b84d0cc-5326-4850-8dbd-13bb05700d18",
+      "title": "Punition qu'il mérite"
+    },
+    {
+      "uuid": "b7209e2b-2ef6-48c3-af12-50a2de2f5865",
+      "title": "Le Bonnet à cornes (maulvais resve)"
+    },
+    {
+      "uuid": "3ac82956-e33f-4926-9d0f-7fc3c97a02ea",
+      "title": "Le Rire vainqueur de la meschanceté"
+    },
+    {
+      "uuid": "8a3a9998-b860-4745-a603-890415dcafef",
+      "title": "Le Cardinal de Raguse"
+    },
+    {
+      "uuid": "5d4c449b-d271-45f2-8a25-176d09d64c11",
+      "title": "Usuriers du temps"
+    },
+    {
+      "uuid": "9f9c9f78-184a-49c1-81b8-85365369493c",
+      "title": "Traict de pudeur"
+    },
+    {
+      "uuid": "fd57facb-5a41-436b-b96e-e5fb43e0d4bf",
+      "title": "Ung justiciard"
+    },
+    {
+      "uuid": "f08d9dbc-2bc8-4447-b9f3-dc2dccaefe36",
+      "title": "Ung homme nerveux"
+    },
+    {
+      "uuid": "9703eb85-5a57-4ec9-b344-6b768e65a3ff",
+      "title": "Le Rendez-vous"
+    },
+    {
+      "uuid": "095bbd6d-773a-46d1-9b86-806d4b977b28",
+      "title": "Ung mot à l'aureille"
+    },
+    {
+      "uuid": "d0084f8e-e680-4936-af60-8d171c1c2694",
+      "title": "Messire Bruyn se pourmène dans ses Estats."
+    },
+    {
+      "uuid": "ea0e981f-d48d-40ea-89fe-cb0dfaa329a9",
+      "title": "Le Paige"
+    },
+    {
+      "uuid": "1ba913f6-76de-4d9c-94dc-a70a1f1d11db",
+      "title": "La Mye du Roy"
+    },
+    {
+      "uuid": "cf21a3ed-2866-4417-89fc-6547bbcc8f2a",
+      "title": "Billevesées"
+    },
+    {
+      "uuid": "9025a61f-649c-4649-b21b-2cffdd2978bb",
+      "title": "La Belle Impéria"
+    },
+    {
+      "uuid": "1a0ad646-a80b-4de1-8ac2-96b2aafd8370",
+      "title": "Insuccès de monsieur le cardinal."
+    },
+    {
+      "uuid": "8c43469e-355d-4548-a549-d6eeabf1bfeb",
+      "title": "Les ieux de la troupe aegyptiacque"
+    },
+    {
+      "uuid": "0cb2e721-87f9-4d8f-bacf-5345b27b1ef5",
+      "title": "L'eschole du paige"
+    },
+    {
+      "uuid": "1607df0d-6b54-421b-915b-79f867d9f1b1",
+      "title": "Circumbilivaginations du Roy auprès de la ieune fille"
+    },
+    {
+      "uuid": "a718b5e7-52df-4348-a20a-83f7139c65c2",
+      "title": "Le Prisonnier"
+    },
+    {
+      "uuid": "2324929c-64bb-4d87-b43b-23fc42d2a981",
+      "title": "Madame Impéria rentre chez elle"
+    },
+    {
+      "uuid": "f62511ee-1ba0-44ae-9bdd-9e9e3fde92af",
+      "title": "Les Mauldicts Paiges"
+    },
+    {
+      "uuid": "0e729612-02c5-4728-a080-3a27acc6acef",
+      "title": "En avant deux (style byzantin)"
+    },
+    {
+      "uuid": "706a011d-edcc-4285-a24a-1eb0cc04606d",
+      "title": "Le Voile des convenances"
+    },
+    {
+      "uuid": "96c5f91a-74c5-4c02-a4f5-472e3f96129c",
+      "title": "Le Roy chez l'orphebvre"
+    },
+    {
+      "uuid": "7856e42e-eb15-46b4-971c-6b736714aad0",
+      "title": "Le Tout ioly petit prebstre tourangeau"
+    },
+    {
+      "uuid": "79a02466-8040-4286-8c7d-2bef2d9d0ff5",
+      "title": "Le Chastel du bonhomme Bruyn"
+    },
+    {
+      "uuid": "fb6fe984-12c5-4574-a9f2-30a820ccecd6",
+      "title": "Mariaige de messire Bruyn"
+    },
+    {
+      "uuid": "2c947e18-83c5-4b61-8a92-4ea57a7eb52c",
+      "title": "Attaque du cocquaige"
+    },
+    {
+      "uuid": "9e939de3-0e34-4121-99c0-39844980189a",
+      "title": "Une nuict de nopces"
+    },
+    {
+      "uuid": "f52af1ea-5621-4143-a50c-789a04b2828e",
+      "title": "Ung resve de ieune homme"
+    },
+    {
+      "uuid": "30c9c18c-5e13-4dac-bb3f-ca2d2f6cb439",
+      "title": "Fleur d'innocence de madame Bruyn"
+    },
+    {
+      "uuid": "177444b7-7b58-467e-b488-513eeaf99c97",
+      "title": "Madame la senneschalle court les cerfs"
+    },
+    {
+      "uuid": "6e326748-d420-4b95-bf39-8671de8bcfba",
+      "title": "Pèlerinage du beau René"
+    },
+    {
+      "uuid": "226fd0a4-6ab2-402a-90ba-005ecb38f8d4",
+      "title": "Maints iusticiards"
+    },
+    {
+      "uuid": "04786085-7c35-445c-b65c-2e32fabc5d56",
+      "title": "Le cachot"
+    },
+    {
+      "uuid": "509c5f3e-072d-472d-ba46-cbb95a6f41a6",
+      "title": "Contredanse gothicque"
+    },
+    {
+      "uuid": "fe13054a-6221-4940-8966-8a93229654fc",
+      "title": "Fascheux desportemens du ieune Bruyn"
+    },
+    {
+      "uuid": "0442ca53-b6c3-4e36-9f2a-96bf583c057d",
+      "title": "Les Troubadours. - Halte de chasse"
+    },
+    {
+      "uuid": "567e1b20-6b53-4041-8c78-93618fd540e1",
+      "title": "Ung temps de cloistre"
+    },
+    {
+      "uuid": "273b7a01-f983-4523-8db3-10112da99ba9",
+      "title": "Le Pourvoyeur du Roy"
+    },
+    {
+      "uuid": "1ed9706e-ed4b-4b67-becd-8e88c58ec70b",
+      "title": "Tristan l'Ermite"
+    },
+    {
+      "uuid": "c3b25358-0d50-47d3-a417-3599bc8c3481",
+      "title": "L'eschelette"
+    },
+    {
+      "uuid": "862035c8-bf8d-4f03-8087-393c934efa18",
+      "title": "Madame Impéria suyvie de sa robe"
+    },
+    {
+      "uuid": "e6778cee-9ebb-4878-884c-281312b304a1",
+      "title": "Exploits de messire Bruyn en Terre-Saincte"
+    },
+    {
+      "uuid": "4f6cc937-2c3f-49c0-a73c-0cc8ef3b9ed8",
+      "title": "La Ieunesse d'aultrefois"
+    },
+    {
+      "uuid": "32c69bdc-3601-443d-bc58-7ed61920fe66",
+      "title": "Le Bon vieil abbé"
+    }
+  ],
+  "errors": []
+}
