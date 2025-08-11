@@ -1,401 +1,409 @@
 {
   "museumCode": "1",
   "museumName": "Maison de Balzac",
-  "date": "2025-08-07T14:33:01.224Z",
+  "date": "2025-08-11T10:51:08.566Z",
   "total": 0,
   "limit": 100,
   "successes": [
     {
-      "uuid": "dcadf090-b01a-48c3-9585-3b7697d04e13",
-      "title": "Louis Lambert"
+      "uuid": "d82e82bd-3d98-422c-b3ae-0393f3c7b205",
+      "title": "Le pouvoir use les hommes"
     },
     {
-      "uuid": "2735f1fc-d695-4949-a990-8733fbdc5355",
-      "title": "Louise de Chaulieu dans une loge à l'opéra"
+      "uuid": "132a8725-bb8f-44d2-bce3-ee3cf556f889",
+      "title": "Le Quinctius Cincinnatus moderne"
     },
     {
-      "uuid": "5008ba5a-2916-4a35-9980-72662c9432bc",
-      "title": "Amélie Camusot et Diane de Maufrigneuse"
+      "uuid": "c8edd6e3-2304-452d-81e6-1c6fec8af347",
+      "title": "Le replâtrage"
     },
     {
-      "uuid": "94acda05-eabc-408f-8e5a-8ee602a54312",
-      "title": "Le capitaine et Quinola"
+      "uuid": "f2eb704c-5f08-4618-95bd-623be2d713c5",
+      "title": "Charivari qui pend à l’oreille de Messieurs Guiz.., Dup., Thier., et tutti quanti"
     },
     {
-      "uuid": "c8d1b7ce-1861-4187-aa66-7cfc47fdf5d3",
-      "title": "Portrait de femme"
+      "uuid": "4cda5a55-63f1-411e-9c1f-69e4d1a1a7fb",
+      "title": "Peuple affranchi, dont le bonheur commence, / Croise les bras, après ton œuvre immense ! / ……………….. / Peuple !.. repose-toi !..... / (Côté poétique)"
     },
     {
-      "uuid": "edbe7267-8e5d-4b53-bf0b-66af3f6ef460",
-      "title": "Portrait de femme"
+      "uuid": "5740450d-5bc4-44f0-907c-84f5e94595c2",
+      "title": "L’ordre le plus parfait règne aussi dans Lyon."
     },
     {
-      "uuid": "acb7c704-c728-49bc-9170-219d3c5b2549",
-      "title": "La terrasse du jardin à Saint-Jean"
+      "uuid": "a5e81d1a-83c8-458e-9741-98131afb6061",
+      "title": "Le juste milieu se crotte"
     },
     {
-      "uuid": "c7a6e45f-96ed-4e5c-875b-04af6bda300a",
-      "title": "Dernier manuscrit avec dessin de Théophile Gautier"
+      "uuid": "5bd9716e-ed38-47cf-91c0-fd61362bc0f6",
+      "title": "Marche de Gros Gras et Bête, Planches 7 et 8"
     },
     {
-      "uuid": "7cc35c26-0c9d-4a14-a0dc-0b75cac03b42",
-      "title": "Dessin original sur un manuscrit de notes préparatoires pour le Roman de la momie"
+      "uuid": "e1668434-a6f0-4c36-a121-6edac98dad75",
+      "title": "Pere-scie"
     },
     {
-      "uuid": "706fc997-99a7-4545-86a3-ea3fc6db0aec",
-      "title": "Epreuves corrigées pour le Panthéon, peintures murales par Chenavard"
+      "uuid": "1e7f6cf3-c9a3-49bc-b972-4a444ae2eefb",
+      "title": "D'Arg..."
     },
     {
-      "uuid": "24b17142-a021-45aa-9bfe-91717399506d",
-      "title": "Pauvre liberté, qu’elle queue !!"
+      "uuid": "2e233684-c46e-4fe2-b34f-7209d4143a26",
+      "title": "Quand finira donc cette partie ?"
     },
     {
-      "uuid": "d2691114-ad6a-446c-8cfa-9a6921805420",
-      "title": "[Chandelier renversé]"
+      "uuid": "f7c02aa7-368e-4726-9fd6-fd6b6f90fdd1",
+      "title": "La Grippe"
     },
     {
-      "uuid": "d196dd63-3bdf-424f-a814-5a249d0ed0a1",
-      "title": "Jeune femme nue"
+      "uuid": "1fdda837-a21f-4749-9945-b0b308248fbe",
+      "title": "Ce n’est pas une chambre, c’est un chenil"
     },
     {
-      "uuid": "2eacdbff-08ce-4706-aba8-05b621996f12",
-      "title": "Madame de Bastarnay yssit en grant deuil"
+      "uuid": "c1f91f14-4bcc-44be-91c5-f9a461304632",
+      "title": "Voilà Messieurs vos seules espérances de diminution de charges"
     },
     {
-      "uuid": "af39858c-3762-487e-bd98-a2355593b001",
-      "title": "Acrostiche de Balzac signé par lui \"George Sand\""
+      "uuid": "eb56a862-f4aa-4bd0-a447-5d97cde4dc9a",
+      "title": "La Marche de Gros Gras et Bête (annoncée par le Corsaire du Mercredi 15 Fevrier)"
     },
     {
-      "uuid": "de072f41-9416-4e79-bc57-f842f9a6b87a",
-      "title": "[... à travers sa chemise et à la lueur des bougies, son corps blanc et rose étincela comme une statue d'argent qui brille sous son enveloppe de gaze]"
+      "uuid": "b35408d9-46f5-4ccf-9e34-687b6aed1ba4",
+      "title": "Ah ! scélérate de poire pourquoi n’es tu pas une vérité !"
     },
     {
-      "uuid": "b9a411af-ad7a-4703-a6e2-fc5c77a6b814",
-      "title": "[Chandelier, verre cassé, liquide renversé, fruits et pipe]"
+      "uuid": "bf0dd0a1-5ae7-4efb-a010-b61c4242f596",
+      "title": "Dup..."
     },
     {
-      "uuid": "35028dae-9917-48ea-9fdc-7da1d2374e48",
-      "title": "[Raphaël de Valentin et paysage d'Auvergne]"
+      "uuid": "39fcc25f-e866-4e7a-8834-13bec12a1c00",
+      "title": "Gare les quilles"
     },
     {
-      "uuid": "cc8a7121-669e-4013-a375-0b7fd7d24e72",
-      "title": "[Assis comme une duchesse, il présentait le dos au coin de sa loge, et dérobait avec impertinence la moitié de la scène à l'inconnue...]"
+      "uuid": "5b54d92e-c8c4-4cb7-9f31-3823048ca43a",
+      "title": "Donnez moi la première chose venue"
     },
     {
-      "uuid": "12bb46b1-903a-40c2-955a-26b7f9a48dca",
-      "title": "[Et le jardinier montrait à Raphaël l'inexorable peau de chagrin qui n'avait pas six pouces carrés de superficie]"
+      "uuid": "a6f45a39-ced0-4854-a963-3942e4413cf2",
+      "title": "Cessez vos vœux, vert-vert n’en est plus digne"
     },
     {
-      "uuid": "583f136d-3560-4955-bd79-1ca6f04c242f",
-      "title": "[L'Allemand [...] déchargea sur le talisman le plus terrible coup qui jamais eût mugi dans ses ateliers]"
+      "uuid": "a8a56d2d-03ce-45d8-b1ad-e7e8eedf6072",
+      "title": "Basse-cour politique"
     },
     {
-      "uuid": "5b7577f8-6dac-46fe-b0e8-3a9369b2e2d2",
-      "title": "[... Raphaël se trouva par une matinée du mois de mars assis dans un fauteuil, entouré de quatre médecins...]"
+      "uuid": "7c77c2bb-112f-4d04-9f7a-a1d709897ca9",
+      "title": "Armes du peuple. Armes du juste milieu."
     },
     {
-      "uuid": "743c29fe-3239-41f1-86cb-4bdb0e77ef08",
-      "title": "[... il chercha promptement la Peau de chagrin pour voir ce que lui coûtait une vie humaine]"
+      "uuid": "37b652c7-5315-4d9d-af67-7c2499664206",
+      "title": "Bonne aventure"
     },
     {
-      "uuid": "08bf9c0e-a29a-4ff1-8062-a4eaa823524e",
-      "title": "[Le moribond chercha des paroles pour exprimer le désir qui dévorait toutes ses forces...]"
+      "uuid": "048fab3e-0fa6-4f25-a83b-a546a08691cd",
+      "title": "Dieu fit l’homme à son image"
     },
     {
-      "uuid": "141224bc-16f5-440f-9906-7480f0b4f532",
-      "title": "[Têtes de femmes de profil et silhouette masculine de dos]"
+      "uuid": "8f6b0733-8fd4-4e6d-b361-5ef0ee1ca646",
+      "title": "Sou..."
     },
     {
-      "uuid": "2d3a87a0-d70e-436c-9c5b-7a39d180635e",
-      "title": "[Je rencontrais là des savants, des gens de lettres, d'anciens ministres, des pairs de France]"
+      "uuid": "8c39f1c6-69ca-4356-98a3-7b1c37eb81de",
+      "title": "La police tenait le fil du complot"
     },
     {
-      "uuid": "d996b4e4-259c-4c55-8232-edd9c76c31cf",
-      "title": "[Ligne serpentine]"
+      "uuid": "5069996f-2ac5-4440-9052-381b62b3c18f",
+      "title": "Ils ne savent plus à quel saint se vouer"
     },
     {
-      "uuid": "48a18de3-47f0-40c9-a6c7-fa11ec09b4ea",
-      "title": "[Trois hommes examinant une pile de pièces d'or]"
+      "uuid": "0b381a4f-bd76-47c1-99a0-7fad35d4660d",
+      "title": "Une députation"
     },
     {
-      "uuid": "91780659-7dfb-49b0-bba8-d2008a3a4aaa",
-      "title": "[Retournez-vous, dit le marchand en saisissant tout à coup la lampe [...], et regardez cette PEAU DE CHAGRIN''...]"
+      "uuid": "6be7f7cc-f593-4b0a-b18f-428162a345c2",
+      "title": "L’état de nos finances est rassurant si les besoins sont grands, d’abondantes ressources sont ménagées pour y pourvoir."
     },
     {
-      "uuid": "9b47a51e-c85f-44e2-8917-373fa11772c2",
-      "title": "[Un poète eut admiré la belle Aquilina; le monde entier devait fuir la touchante Euphrasie : l'une était l'âme du vice, l'autre le vice sans âme]"
+      "uuid": "2eddf3f9-63ad-496e-bb9f-0c6475c3a105",
+      "title": "L’Eclipse de 1832"
     },
     {
-      "uuid": "cc4806bd-4010-447c-876d-02a8d136969f",
-      "title": "[Chandelier, coupe de fruits et vase de fleurs]"
+      "uuid": "52216852-af2e-4cd1-ae4b-f4be076ea194",
+      "title": "A quatorze millions !.....à quatorze millions !.....c’est pour rien…..personne ne dit mot ?......quatorze millions !! quatorze millions ! à quatorze millions ! adjugé !"
     },
     {
-      "uuid": "3da9b790-1c55-4b48-95bb-8a1a537e6f20",
-      "title": "[Raphaël de Valentin et Foedora devant la cheminée]"
+      "uuid": "c093d650-002b-4cb1-94b5-8e7936290b51",
+      "title": "Que cachez-vous là, mes gaillards, n'est-ce pas un pot de... ?"
     },
     {
-      "uuid": "32527d1d-a7b3-4d40-a78f-3a2769e8c092",
-      "title": "[Vanité aux livres, encrier, plume, feuilles volantes, miroir et serpent]"
+      "uuid": "66b1fb73-ab67-4e1c-85d4-8866e35c29c8",
+      "title": "Singeries. Morales, Politiques, etc."
     },
     {
-      "uuid": "862035c8-bf8d-4f03-8087-393c934efa18",
-      "title": "Madame Impéria suyvie de sa robe"
+      "uuid": "87b93a5d-bca3-4c12-99eb-253e8de9e6b6",
+      "title": "La Charge n’est elle pas une vérité ?"
     },
     {
-      "uuid": "e6778cee-9ebb-4878-884c-281312b304a1",
-      "title": "Exploits de messire Bruyn en Terre-Saincte"
+      "uuid": "d2612e9c-2610-4eba-8a2c-32c96bdfd1ac",
+      "title": "Rien n’est si dangereux qu’un ignorant ami ; Mieux vaudrait un sage ennemi"
     },
     {
-      "uuid": "4f6cc937-2c3f-49c0-a73c-0cc8ef3b9ed8",
-      "title": "La Ieunesse d'aultrefois"
+      "uuid": "b46d907d-6606-4614-b923-00ef4ff1cfdd",
+      "title": "Pendant qu’il plume son coq, le russe, l’autrichien et le prussien prennent des libertés avec françe oise sa femme"
     },
     {
-      "uuid": "32c69bdc-3601-443d-bc58-7ed61920fe66",
-      "title": "Le Bon vieil abbé"
+      "uuid": "e630ea1f-5ec0-4e10-8a8c-22bf3525b5fb",
+      "title": "Théâtre du vaudeville"
     },
     {
-      "uuid": "ed64f389-8c87-4da8-a793-fb820af3b499",
-      "title": "L'Advocat Féron abreuvé de mocqueries"
+      "uuid": "03f9f064-cbda-4a87-8468-f3ebeb5e8a11",
+      "title": "Monseigneur… –  ca-ca ! – Monseigneur… – pi-pi ! – oui, Monseigneur, nous vous ferons ca…capitaine."
     },
     {
-      "uuid": "80aca435-89e2-413d-b45c-9c8c96b8173c",
-      "title": "Doulceur sans pareille"
+      "uuid": "3b8913b9-c7d4-41fe-8a60-cec91cf1e48b",
+      "title": "Je suis le bon Pasteur. le bon Pasteur donne sa vie pour ses brebis"
     },
     {
-      "uuid": "2f108736-a57e-4a67-87b8-87ab65dfab07",
-      "title": "Le Tout ioly petit prebstre espiant ung resguard"
+      "uuid": "d5567ce0-5eb2-475d-af10-22b040b3d189",
+      "title": "Repas du peuple"
     },
     {
-      "uuid": "d6049d61-5ce0-4c7f-88e2-902000699864",
-      "title": "Aultres exploits"
+      "uuid": "a445f95d-d82a-451a-9dd2-aa1f0a0dd1e5",
+      "title": "Une fournée de galettes"
     },
     {
-      "uuid": "0afec809-7d5d-42ae-ab53-912354d9ac41",
-      "title": "Madame Bruyn se rend à l'ermitaige"
+      "uuid": "ae05235d-aa7e-4bd6-8140-7ca982c68b58",
+      "title": "Ch. De Lam..."
     },
     {
-      "uuid": "a6d9bacd-5e28-4f5a-afc8-e1364127438a",
-      "title": "Cholère du vieulx Bruyn"
+      "uuid": "8ceba404-f4da-4a7f-a664-004c753a8b3c",
+      "title": "Corbleu Général ! vous nous avez fait là un fichu présent"
     },
     {
-      "uuid": "27a52f7d-3a5f-4241-a94c-a2b27b0b0930",
-      "title": "L'Advocat Féron mary trompé"
+      "uuid": "f95c4531-1ea8-4e7c-a2f8-c6b308bd495a",
+      "title": "La cour du roi Petaud"
     },
     {
-      "uuid": "f0027aa6-4b9d-4de0-86b7-c0ac3608966d",
-      "title": "Suite des exploits"
+      "uuid": "774fa265-effa-4b03-8989-5adf67678efc",
+      "title": "[Ah! His!... Ah! His! Ah! His!...]"
     },
     {
-      "uuid": "de244b92-0a0a-4462-a0d7-349fd3d0ea72",
-      "title": " L'Intendant de messire Bruyn"
+      "uuid": "c12d916e-e452-4c94-98ad-063fd3f7fab8",
+      "title": "Les faux ouvriers assomeurs payés"
     },
     {
-      "uuid": "77ea892e-eb78-4897-afdc-7b2388025a8b",
-      "title": "La Meslée"
+      "uuid": "4f68091b-c244-4a70-9a35-57b0c68ef4d5",
+      "title": "Bravo ! bravo ! bravo !! courage !"
     },
     {
-      "uuid": "158fba26-0647-49c9-a80a-e25d02b90ca8",
-      "title": "L'Infortuné Sieur de Bridoré se tue pour elle"
+      "uuid": "a5f7ba15-77b7-4db1-adc6-6c69e6021833",
+      "title": "…………. !!"
     },
     {
-      "uuid": "e53e7908-7b78-4353-8cb1-3021fb8feec7",
-      "title": "Menus suffraiges au clair de lune"
+      "uuid": "06686f45-3636-4cd5-9a12-33b646c3cc69",
+      "title": "Repas d’un représentant du peuple"
     },
     {
-      "uuid": "008b9302-1dbe-405d-a658-b104ad4b7ef0",
-      "title": "Arrivée du cardinal de Raguse"
+      "uuid": "45425b8c-69c4-4868-8f6c-9358577dafdb",
+      "title": "Procession à l’Autel de la Paix, Planches 3, 4, 5 et 6"
     },
     {
-      "uuid": "0d362879-4056-462b-993d-54bcbffb0537",
-      "title": "Messire Bruyn rendant la iustice"
+      "uuid": "3e037a83-87b9-4523-bf71-48c2ccb10deb",
+      "title": "Prosternez-vous, épiciers, devant ce pot de mélasse !"
     },
     {
-      "uuid": "8b84d0cc-5326-4850-8dbd-13bb05700d18",
-      "title": "Punition qu'il mérite"
+      "uuid": "fa1f3023-77fc-45c4-bbcf-5bf3837d9f0a",
+      "title": "Quel saut ! Quels sots !!!!!!!"
     },
     {
-      "uuid": "b7209e2b-2ef6-48c3-af12-50a2de2f5865",
-      "title": "Le Bonnet à cornes (maulvais resve)"
+      "uuid": "1fb3d617-5b8a-4eac-acb4-be2e51ce5058",
+      "title": "Les médecins : la diète, la diète, ne sortez pas delà / Le garde malade : si vous suivez ce régime vous êtes perdu ! / Le malade : mon lit est il solide ?.... ne suis je pas dans de mauvais draps ?"
     },
     {
-      "uuid": "3ac82956-e33f-4926-9d0f-7fc3c97a02ea",
-      "title": "Le Rire vainqueur de la meschanceté"
+      "uuid": "69d124de-87e1-49af-9f98-3267dad5a224",
+      "title": "Mauvaise charge"
     },
     {
-      "uuid": "8a3a9998-b860-4745-a603-890415dcafef",
-      "title": "Le Cardinal de Raguse"
+      "uuid": "b5da5757-6c59-4f34-a60b-dd1f6d98d773",
+      "title": "Cauchemar du Préfet de police, ou la conspiration des cannes et parapluies."
     },
     {
-      "uuid": "5d4c449b-d271-45f2-8a25-176d09d64c11",
-      "title": "Usuriers du temps"
+      "uuid": "28bb9cea-8d1e-4dbc-b31e-721ab22dae58",
+      "title": "Adoration des Mages"
     },
     {
-      "uuid": "9f9c9f78-184a-49c1-81b8-85365369493c",
-      "title": "Traict de pudeur"
+      "uuid": "846a7177-aa54-417a-9f48-fcb933a22630",
+      "title": "Crachez en l’air ça vous retombera sur le nez"
     },
     {
-      "uuid": "fd57facb-5a41-436b-b96e-e5fb43e0d4bf",
-      "title": "Ung justiciard"
+      "uuid": "76c1c194-4ec5-452d-874d-c79f8493c72a",
+      "title": "Monsieur Budget et Mademoiselle Cassette se promenant aux Tuilleries"
     },
     {
-      "uuid": "f08d9dbc-2bc8-4447-b9f3-dc2dccaefe36",
-      "title": "Ung homme nerveux"
+      "uuid": "fec0814f-dbc0-4efe-8847-5f9c026902af",
+      "title": "Singeries. Morales, Politiques, etc. Planche 2"
     },
     {
-      "uuid": "9703eb85-5a57-4ec9-b344-6b768e65a3ff",
-      "title": "Le Rendez-vous"
+      "uuid": "1be56b12-618e-46a5-ab84-838d2629a849",
+      "title": "Levez le siège, polissons !"
     },
     {
-      "uuid": "095bbd6d-773a-46d1-9b86-806d4b977b28",
-      "title": "Ung mot à l'aureille"
+      "uuid": "4de12552-84fb-4950-8b78-ca372fbc6a82",
+      "title": "La fête a été magnifique et l’allégresse universelle"
     },
     {
-      "uuid": "d0084f8e-e680-4936-af60-8d171c1c2694",
-      "title": "Messire Bruyn se pourmène dans ses Estats."
+      "uuid": "0083b843-ec4f-4df9-a083-10328eced775",
+      "title": "Fantasmagorie, Politiquo burlesque"
     },
     {
-      "uuid": "ea0e981f-d48d-40ea-89fe-cb0dfaa329a9",
-      "title": "Le Paige"
+      "uuid": "5abcf92c-f9e5-45bb-8fb7-6cf35392fa0b",
+      "title": "Le ministère attaqué du Choléra morbus"
     },
     {
-      "uuid": "1ba913f6-76de-4d9c-94dc-a70a1f1d11db",
-      "title": "La Mye du Roy"
+      "uuid": "f6e3f72d-52cf-4c96-9bc8-be830af3ef34",
+      "title": "Vois tu, Chapolard, quand y disent : Citoyens, c’est que leux barraque se lézarde quand y disent : brave garde Nationale, c’est qu’y z’ont peur mais quand y z’affichent : habitans de Paris, c’est fini, y sont surs de leux affaires, le peuple est enfoncé"
     },
     {
-      "uuid": "cf21a3ed-2866-4417-89fc-6547bbcc8f2a",
-      "title": "Billevesées"
+      "uuid": "e5ce232e-070a-4e1c-9ab2-becdfc50dc2f",
+      "title": "Une distribution de Croix"
     },
     {
-      "uuid": "9025a61f-649c-4649-b21b-2cffdd2978bb",
-      "title": "La Belle Impéria"
+      "uuid": "04fe03f9-0760-49f6-b884-b737dcd820ea",
+      "title": "Naissance du juste milieu. Après un enfantement pénible de la Liberté"
     },
     {
-      "uuid": "1a0ad646-a80b-4de1-8ac2-96b2aafd8370",
-      "title": "Insuccès de monsieur le cardinal."
+      "uuid": "76ead51b-6ba7-4030-8cef-f60d1df0255a",
+      "title": "Regardons, Messieurs, autour de nous, tout aspire au rétablissement de l’ordre, partout les esprits se calment, l’activité sociale recommence..."
     },
     {
-      "uuid": "8c43469e-355d-4548-a549-d6eeabf1bfeb",
-      "title": "Les ieux de la troupe aegyptiacque"
+      "uuid": "253ab331-93e4-4466-93e7-53928a775361",
+      "title": "Emporté dans l’amas de ces noirs tourbillons, / Il ne voit plus du char les écarts vagabonds"
     },
     {
-      "uuid": "0cb2e721-87f9-4d8f-bacf-5345b27b1ef5",
-      "title": "L'eschole du paige"
+      "uuid": "52ed14c5-ec89-462c-ad5f-7fc5c21d398d",
+      "title": "Nous pouvons nous vanter de l’avoir joliment gagnée, nous autres !"
     },
     {
-      "uuid": "1607df0d-6b54-421b-915b-79f867d9f1b1",
-      "title": "Circumbilivaginations du Roy auprès de la ieune fille"
+      "uuid": "708f789c-054e-4eb9-aa99-0fbbe9696d87",
+      "title": "Le Bouquet de Persil"
     },
     {
-      "uuid": "a718b5e7-52df-4348-a20a-83f7139c65c2",
-      "title": "Le Prisonnier"
+      "uuid": "cc3f7f69-54a3-49fa-81fb-a6f9b7ca1403",
+      "title": "Elèvement des immondices"
     },
     {
-      "uuid": "2324929c-64bb-4d87-b43b-23fc42d2a981",
-      "title": "Madame Impéria rentre chez elle"
+      "uuid": "8d794447-9cae-4d8d-9698-bbf5c198af33",
+      "title": "[sans titre] La Caricature politique, morale, littéraire et scénique"
     },
     {
-      "uuid": "f62511ee-1ba0-44ae-9bdd-9e9e3fde92af",
-      "title": "Les Mauldicts Paiges"
+      "uuid": "5131e48b-1ed8-4da5-8baa-304fb002df3d",
+      "title": "Cérémonie des cendres politiques. (Suite)"
     },
     {
-      "uuid": "0e729612-02c5-4728-a080-3a27acc6acef",
-      "title": "En avant deux (style byzantin)"
+      "uuid": "dd5dfb65-dd49-466c-910b-229c609f4b0e",
+      "title": "Père-scie"
     },
     {
-      "uuid": "706a011d-edcc-4285-a24a-1eb0cc04606d",
-      "title": "Le Voile des convenances"
+      "uuid": "dcac9492-3247-4a42-82f1-c879024fa086",
+      "title": "Pauvres aveugles"
     },
     {
-      "uuid": "96c5f91a-74c5-4c02-a4f5-472e3f96129c",
-      "title": "Le Roy chez l'orphebvre"
+      "uuid": "bdb79e6f-a1f3-4c86-88fa-832788c35388",
+      "title": "Ecritoire monarchique"
     },
     {
-      "uuid": "7856e42e-eb15-46b4-971c-6b736714aad0",
-      "title": "Le Tout ioly petit prebstre tourangeau"
+      "uuid": "c3e41c5f-918e-4581-a981-3b58ab0f35c0",
+      "title": "Zin ! zin ! baoun – baoun – baoun !! – zin ! baoun ! zin ! baoun ! zin – zin – zin !.......... Entrrrrrrrrrrrez, messieurrrrs et dames ! venez, venez, venez voirrrr ici dedans les grrrands sauteurrrs politiques qui font l’admirrration de tous les..."
     },
     {
-      "uuid": "79a02466-8040-4286-8c7d-2bef2d9d0ff5",
-      "title": "Le Chastel du bonhomme Bruyn"
+      "uuid": "327ab1b7-d9df-48d9-8860-7297bebb1479",
+      "title": "Echec et mat !"
     },
     {
-      "uuid": "fb6fe984-12c5-4574-a9f2-30a820ccecd6",
-      "title": "Mariaige de messire Bruyn"
+      "uuid": "cfd2b888-9070-44af-b866-1145d863d955",
+      "title": "Le passé, le présent, l'avenir."
     },
     {
-      "uuid": "2c947e18-83c5-4b61-8a92-4ea57a7eb52c",
-      "title": "Attaque du cocquaige"
+      "uuid": "9c8c1db5-00c7-43a7-bbc8-8c33393f173b",
+      "title": "Le grand prix de vertu"
     },
     {
-      "uuid": "9e939de3-0e34-4121-99c0-39844980189a",
-      "title": "Une nuict de nopces"
+      "uuid": "46bdd1c7-06d6-427e-b6f5-26fd4a4ab846",
+      "title": "Entreprise royale de déménagemens"
     },
     {
-      "uuid": "f52af1ea-5621-4143-a50c-789a04b2828e",
-      "title": "Ung resve de ieune homme"
+      "uuid": "82ccb178-d56f-4c56-bd90-2b8fd53af78d",
+      "title": "La fenaison"
     },
     {
-      "uuid": "30c9c18c-5e13-4dac-bb3f-ca2d2f6cb439",
-      "title": "Fleur d'innocence de madame Bruyn"
+      "uuid": "80e2d7df-7b96-44bc-8a3f-cdbfad62ea64",
+      "title": "Vite main et Coussin pleurant le 21 Janvier"
     },
     {
-      "uuid": "177444b7-7b58-467e-b488-513eeaf99c97",
-      "title": "Madame la senneschalle court les cerfs"
+      "uuid": "f6fa3857-65be-4f9e-8570-6101bb55b24c",
+      "title": "Règne animal"
     },
     {
-      "uuid": "6e326748-d420-4b95-bf39-8671de8bcfba",
-      "title": "Pèlerinage du beau René"
+      "uuid": "b44b5530-9647-4588-87b5-82a9be8b8144",
+      "title": "Mr Etien..."
     },
     {
-      "uuid": "226fd0a4-6ab2-402a-90ba-005ecb38f8d4",
-      "title": "Maints iusticiards"
+      "uuid": "8e2e7a0b-e457-4ef7-abae-1a3f210c6bef",
+      "title": "Marche de la Banlieue venant au secours des Cent mille hommes de troupe réglée assiégés par quelques centaines de lâches républicains"
     },
     {
-      "uuid": "04786085-7c35-445c-b65c-2e32fabc5d56",
-      "title": "Le cachot"
+      "uuid": "4281af3e-e6d5-40c0-8550-3e39ebf4b68f",
+      "title": "Décidément ! l’arbre est pourri, il n’y a pas une branche de bonne"
     },
     {
-      "uuid": "509c5f3e-072d-472d-ba46-cbb95a6f41a6",
-      "title": "Contredanse gothicque"
+      "uuid": "57694bdf-bfa1-4c27-bce3-a566aafb873a",
+      "title": "Voyez Messieurs et Dames !"
     },
     {
-      "uuid": "fe13054a-6221-4940-8966-8a93229654fc",
-      "title": "Fascheux desportemens du ieune Bruyn"
+      "uuid": "2d330fbf-d6aa-420a-98ba-4ab1653c1d0e",
+      "title": "La tour de Babel politique."
     },
     {
-      "uuid": "0442ca53-b6c3-4e36-9f2a-96bf583c057d",
-      "title": "Les Troubadours. - Halte de chasse"
+      "uuid": "93740adb-56a0-44ec-9e7c-ecbe5b1e6405",
+      "title": "Yeux noirs, front haut, teint brun, barbe, favoris……c’est bon !...on te reconnaîtra, mon gaillard"
     },
     {
-      "uuid": "567e1b20-6b53-4041-8c78-93618fd540e1",
-      "title": "Ung temps de cloistre"
+      "uuid": "ed593103-0a48-483e-8f3e-e74b5fc9e948",
+      "title": "Etrennes au pouvoir"
     },
     {
-      "uuid": "273b7a01-f983-4523-8db3-10112da99ba9",
-      "title": "Le Pourvoyeur du Roy"
+      "uuid": "d1601492-5c67-4e87-a5d7-bfbd84c75395",
+      "title": "Grenier d'abondance"
     },
     {
-      "uuid": "1ed9706e-ed4b-4b67-becd-8e88c58ec70b",
-      "title": "Tristan l'Ermite"
+      "uuid": "52c65266-0ac0-4dbd-b58d-04d0cb0da8fb",
+      "title": "Sans titre"
     },
     {
-      "uuid": "c3b25358-0d50-47d3-a417-3599bc8c3481",
-      "title": "L'eschelette"
+      "uuid": "92f8e711-fd25-422a-8952-62a3250577be",
+      "title": "Cortège du commandant Général des Apothicaires, le prince Lancelot de Tricanule, à son entrée dans la chambre des Pairs"
     },
     {
-      "uuid": "862035c8-bf8d-4f03-8087-393c934efa18",
-      "title": "Madame Impéria suyvie de sa robe"
+      "uuid": "c9dbd843-9c62-4c54-81a5-8454ef30e39b",
+      "title": "Mr Kerartr."
     },
     {
-      "uuid": "e6778cee-9ebb-4878-884c-281312b304a1",
-      "title": "Exploits de messire Bruyn en Terre-Saincte"
+      "uuid": "e60bd9ca-0463-4444-b804-21a39096ddbf",
+      "title": "Mes bons amis, je ne veux que votre bien, je veux tout votre bien, je veux tout votre bien…"
     },
     {
-      "uuid": "4f6cc937-2c3f-49c0-a73c-0cc8ef3b9ed8",
-      "title": "La Ieunesse d'aultrefois"
+      "uuid": "64c1de47-9a7d-44d0-b7c4-fc90a0fc8edd",
+      "title": "Grand banquet monarchique et antinational"
     },
     {
-      "uuid": "32c69bdc-3601-443d-bc58-7ed61920fe66",
-      "title": "Le Bon vieil abbé"
+      "uuid": "5462f5cd-69e9-40df-9438-2571f3b85c9d",
+      "title": "Les trois parques"
+    },
+    {
+      "uuid": "54f40d33-3af1-4a53-837c-3ef2de91135c",
+      "title": "Enfans, croyez-moi, ne jouez pas avec ces armes là"
+    },
+    {
+      "uuid": "69d4b10b-a425-4ee6-a2d0-35c6bd337a47",
+      "title": "Etrennes au peuple"
     }
   ],
   "errors": []
