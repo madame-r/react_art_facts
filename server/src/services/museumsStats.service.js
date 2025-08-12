@@ -131,7 +131,7 @@ export async function getArtworksCountByCenturyByMuseum() {
 
 
 
-//  ARTISTES LES PLUS REPRESENTES
+//  ARTISTES LES PLUS REPRESENTES PAR MUSEE
 export async function getTopArtistsByMuseum(limit = 10) {
 
   try {

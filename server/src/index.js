@@ -2,10 +2,11 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 
-import prisma from "./prismaClient.js"; 
 import authRoutes from "./routes/auth.routes.js"; 
 import authenticateToken from "./middlewares/auth.middleware.js";
 import parisMuseesRoutes from "./routes/parisMusees.routes.js";
+import museumsStatsRoutes from "./routes/museumsStats.routes.js";
+
 
 dotenv.config();
 
@@ -22,16 +23,6 @@ app.get("/", (req, res) => {
 });
 
 
-// Route test pour récupérer les artworks (fonctionne)
-app.get("/test-artworks", async (req, res) => {
-  try {
-    const artworks = await prisma.artworks.findMany();
-    res.json(artworks);
-  } catch (error) {
-    console.error("Erreur lors de la récupération des artworks:", error);
-    res.status(500).json({ error: "Erreur serveur" });
-  }
-});
 
 
 
@@ -43,9 +34,13 @@ app.get("/protected", authenticateToken, (req, res) => {
 });
 
 
-
 // Routes API Paris Musées 
 app.use("/api/paris-musees", parisMuseesRoutes);
+
+
+// Routes API Statistique Musées
+app.use("/api/museums/stats", museumsStatsRoutes);
+
 
 
 
