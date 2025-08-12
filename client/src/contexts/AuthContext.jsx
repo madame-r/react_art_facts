@@ -1,48 +1,58 @@
-import React, { createContext, useState, useContext } from "react";
+import { createContext, useState, useContext, useEffect } from "react";
+
 
 export const AuthContext = createContext(null);
 
+
 export const AuthProvider = ({ children }) => {
+
   const [token, setToken] = useState(null);
   const [user, setUser] = useState(null);
 
   const isAuthenticated = !!token;
 
-const login = async (email, password) => {
-  try {
-    const response = await fetch("http://localhost:5000/auth/login", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ email, password }),
-    });
-
-    if (!response.ok) {
-      // Gérer les erreurs HTTP, ex: mauvais email/mot de passe
-      throw new Error("Email ou mot de passe invalide");
+  useEffect(() => {
+    const savedToken = localStorage.getItem("token");
+    if (savedToken) {
+      setToken(savedToken);
     }
+  }, []);
 
-    const data = await response.json();
+  const login = async (email, password) => {
+    try {
+      const response = await fetch("http://localhost:5000/auth/login", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ email, password }),
+      });
 
-    // stocker le token dans le state et localStorage pour persistance
-    setToken(data.token);
-    localStorage.setItem("token", data.token);
+      if (!response.ok) {
+        throw new Error("Email ou mot de passe invalide");
+      }
 
-    // Tu peux aussi décoder le token JWT pour extraire user info si besoin
-    // mais ici on laisse user à null ou à gérer plus tard.
+      const data = await response.json();
 
-    return true; // succès
-  } catch (error) {
-    console.error("Erreur login :", error.message);
-    return false; // échec
-  }
-};
+      
+      setToken(data.token);
+      localStorage.setItem("token", data.token);
+
+      return true; 
+
+    } catch (error) {
+
+      console.error("Erreur login :", error.message);
+      return false; 
+
+    }
+  };
 
 
   const logout = () => {
     setToken(null);
     setUser(null);
+    localStorage.removeItem("token");
   };
 
   return (
