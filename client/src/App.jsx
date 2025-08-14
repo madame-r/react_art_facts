@@ -6,11 +6,14 @@ import DashboardMuseums from "./pages/DashboardMuseums.jsx";
 import { useAuth } from "./contexts/AuthContext.jsx";
 
 
+
 // Sécurisation des routes
 function PrivateRoute({ children }) {
+
   const { isAuthenticated } = useAuth();
 
   return isAuthenticated ? children : <Navigate to="/" replace />;
+
 }
 
 
@@ -20,6 +23,7 @@ function PrivateRoute({ children }) {
 function App() {
   return (
     <Routes>
+    
       {/* Page de connexion accessible à tous */}
       <Route path="/" element={<Login />} />
 
@@ -27,7 +31,7 @@ function App() {
       <Route
         path="/dashboard" element={
           <PrivateRoute>
-            <DashboardMuseums />
+              <DashboardMuseums />
           </PrivateRoute>
         }
       />
