@@ -6,6 +6,7 @@ import {
   getArtworksCountHandler,
   getArtworksTypesCountHandler,
   getArtworksByCenturyHandler,
+  getMuseumsListHandler,
 } from "../controllers/museumsStats.controller.js";
 
 const router = express.Router();
@@ -37,6 +38,15 @@ GET /api/museums/stats/top-artists
 ARTISTES LES PLUS REPRESENTES PAR MUSEE
  */
 router.get("/top-artists", getTopArtistsHandler);
+
+
+/*
+GET /api/museums/stats/list-museums
+LISTE DES MUSEES
+*/
+router.get("/list-museums", getMuseumsListHandler);
+
+
 
 
 export default router;

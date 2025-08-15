@@ -4,6 +4,7 @@ import {
   getArtworksCountByMuseum,
   getArtworksTypesCountByMuseum,
   getArtworksCountByCenturyByMuseum,
+  getMuseumsList,
 } from "../services/museumsStats.service.js";
 
 
@@ -99,7 +100,6 @@ export async function getArtworksByCenturyHandler(req, res) {
 
 
 /*
-GET /top-artists
 ARTISTES LES PLUS REPRESENTES PAR MUSEE
  * Query:
  *   - limit (optional) : nombre d'artistes par musée (par défaut 10)
@@ -129,5 +129,22 @@ export async function getTopArtistsHandler(req, res) {
   } catch (error) {
     console.error("getTopArtistsHandler error:", error);
     return res.status(500).json({ success: false, message: "Erreur serveur lors de la récupération des top artists." });
+  }
+}
+
+
+/*
+LISTE DES MUSEES
+*/
+export async function getMuseumsListHandler(req, res) {
+  try {
+    const museums = await getMuseumsList();
+    return res.status(200).json({ success: true, data: museums });
+  } catch (error) {
+    console.error("getMuseumsListHandler error:", error);
+    return res.status(500).json({
+      success: false,
+      message: "Erreur serveur lors de la récupération de la liste des musées."
+    });
   }
 }

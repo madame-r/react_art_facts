@@ -2,12 +2,14 @@
 import prisma from "../prismaClient.js";
 
 
-// NOMBRE D'OEUVRES PAR MUSEE
-export async function getArtworksCountByMuseum() {
 
+// NOMBRE D'OEUVRES PAR MUSEE (filtrable)
+export async function getArtworksCountByMuseum(museumId = null) {
   try {
+    const whereClause = museumId ? { id: museumId } : {};
 
     const result = await prisma.museums.findMany({
+      where: whereClause,
       select: {
         id: true,
         name: true,
@@ -17,13 +19,11 @@ export async function getArtworksCountByMuseum() {
       },
     });
 
-    // Formatage si nécessaire
     return result.map(({ id, name, _count }) => ({
       museumId: id,
       museumName: name,
       artworksCount: _count.artworks,
     }));
-    
   } catch (error) {
     console.error('Error fetching artworks count by museum:', error);
     throw error;
@@ -32,18 +32,20 @@ export async function getArtworksCountByMuseum() {
 
 
 
-// TYPES D'OEUVRES PAR MUSEE
-export async function getArtworksTypesCountByMuseum() {
+
+// TYPES D'OEUVRES PAR MUSEE (filtrable)
+export async function getArtworksTypesCountByMuseum(museumId = null) {
   try {
+    const whereClause = museumId ? { museum_id: museumId } : {};
 
     const grouped = await prisma.artworks.groupBy({
       by: ['museum_id', 'type'],
+      where: whereClause,
       _count: { _all: true },
     });
 
-    // Récupération des musées pour associer le nom
     const museumsList = await prisma.museums.findMany({
-      select: { id: true, name: true }
+      select: { id: true, name: true },
     });
 
     const museumNameMap = museumsList.reduce((acc, museum) => {
@@ -51,43 +53,37 @@ export async function getArtworksTypesCountByMuseum() {
       return acc;
     }, {});
 
-    // Formatage en liste plate
     return grouped.map(item => ({
       museumId: item.museum_id,
       museumName: museumNameMap[item.museum_id] || null,
       type: item.type || 'Inconnu',
-      count: item._count._all
+      count: item._count._all,
     }));
-
   } catch (error) {
-
     console.error('Error fetching artworks types count by museum:', error);
     throw error;
-
   }
 }
 
 
-// ŒUVRES PAR SIECLE ET PAR MUSEE
-export async function getArtworksCountByCenturyByMuseum() {
-  try {
 
-    // 1. Récupérer toutes les œuvres avec musée + date de création (non null)
+
+
+// ŒUVRES PAR SIECLE ET PAR MUSEE (filtrable)
+export async function getArtworksCountByCenturyByMuseum(museumId = null) {
+  try {
+    const whereClause = {
+      museum_id: museumId ? museumId : { not: null },
+      creation_date: { not: null },
+    };
+
     const artworks = await prisma.artworks.findMany({
-      where: {
-        museum_id: { not: null },
-        creation_date: { not: null }
-      },
-      select: {
-        museum_id: true,
-        creation_date: true
-      }
+      where: whereClause,
+      select: { museum_id: true, creation_date: true },
     });
 
-
-    // 2. Récupérer noms des musées pour mapping
     const museumsList = await prisma.museums.findMany({
-      select: { id: true, name: true }
+      select: { id: true, name: true },
     });
 
     const museumNameMap = museumsList.reduce((acc, museum) => {
@@ -95,59 +91,34 @@ export async function getArtworksCountByCenturyByMuseum() {
       return acc;
     }, {});
 
-
-    // 3. Calcul du siècle et regroupement par musée + siècle
     const counts = {};
-
     artworks.forEach(({ museum_id, creation_date }) => {
       const year = creation_date.getFullYear();
-      // Calcul du siècle (ex: 1999 → 20, 1850 → 19)
       const century = Math.floor((year - 1) / 100) + 1;
-
-      if (!counts[museum_id]) {
-        counts[museum_id] = {};
-      }
-
+      if (!counts[museum_id]) counts[museum_id] = {};
       counts[museum_id][century] = (counts[museum_id][century] || 0) + 1;
     });
 
-
-    // 4. Formatage final
-    const result = Object.entries(counts).map(([museumId, countsByCentury]) => ({
-      museumId,
-      museumName: museumNameMap[museumId] || null,
-      countsByCentury
+    return Object.entries(counts).map(([museumIdKey, countsByCentury]) => ({
+      museumId: museumIdKey,
+      museumName: museumNameMap[museumIdKey] || null,
+      countsByCentury,
     }));
-
-    return result;
-
   } catch (error) {
-
     console.error('Error fetching artworks count by century by museum:', error);
     throw error;
-
   }
 }
 
 
 
-//  ARTISTES LES PLUS REPRESENTES PAR MUSEE
-export async function getTopArtistsByMuseum(limit = 10) {
 
+
+// ARTISTES LES PLUS REPRESENTES PAR MUSEE (filtrable)
+export async function getTopArtistsByMuseum(limit = 10, museumId = null) {
   try {
-    // 1. Récupérer tous les musées (id + name)
-    const museums = await prisma.museums.findMany({
-      select: { id: true, name: true },
-    });
+    const museumCondition = museumId ? `WHERE m.id = ${museumId}` : '';
 
-    // 2. Récupérer le nombre d’œuvres par artiste et par musée
-    // on joint artworks, artworks_artists, artists
-    const rawData = await prisma.artworks_artists.groupBy({
-      by: ["artist_id", "artwork_id"],
-    });
-
-
-    // 3. Utilisation de requête brute SQL optimisée (PostgreSQL)
     const query = `
       SELECT 
         m.id AS museum_id, 
@@ -159,15 +130,14 @@ export async function getTopArtistsByMuseum(limit = 10) {
       JOIN artworks aw ON aw.museum_id = m.id
       JOIN artworks_artists aa ON aa.artwork_id = aw.id
       JOIN artists a ON a.id = aa.artist_id
+      ${museumCondition}
       GROUP BY m.id, m.name, a.id, a.full_name
       ORDER BY m.id, artworks_count DESC
     `;
 
     const groupedData = await prisma.$queryRawUnsafe(query);
 
-    // 4. Regrouper par musée et limiter le top N par musée
     const resultMap = {};
-
     groupedData.forEach(({ museum_id, museum_name, artist_id, artist_name, artworks_count }) => {
       if (!resultMap[museum_id]) {
         resultMap[museum_id] = {
@@ -176,7 +146,6 @@ export async function getTopArtistsByMuseum(limit = 10) {
           topArtists: [],
         };
       }
-
       resultMap[museum_id].topArtists.push({
         artistId: artist_id,
         artistName: artist_name,
@@ -184,8 +153,6 @@ export async function getTopArtistsByMuseum(limit = 10) {
       });
     });
 
-
-    // Appliquer la limite top N
     Object.values(resultMap).forEach(museum => {
       museum.topArtists = museum.topArtists
         .sort((a, b) => b.artworksCount - a.artworksCount)
@@ -193,11 +160,25 @@ export async function getTopArtistsByMuseum(limit = 10) {
     });
 
     return Object.values(resultMap);
-
   } catch (error) {
-
     console.error("Error fetching top artists by museum:", error);
     throw error;
-    
+  }
+}
+
+
+
+
+// LISTE DES MUSEES (MENU DEROULANT FRONT)
+
+export async function getMuseumsList() {
+  try {
+    const museums = await prisma.museums.findMany({
+      select: { id: true, name: true },
+    });
+    return museums.map(m => ({ museumId: m.id, museumName: m.name }));
+  } catch (error) {
+    console.error("Error fetching museums list:", error);
+    throw error;
   }
 }
