@@ -1,0 +1,843 @@
+{
+  "museumCode": "4",
+  "museumName": "Musée Cernuschi",
+  "date": "2025-08-14T16:23:56.348Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "c02a1f9a-059e-4ddb-b5db-bedf8fc4eb35",
+      "title": "Modèle réduit d'habitation : base avant droite"
+    },
+    {
+      "uuid": "7038d136-b5d4-47b7-9e1e-77bb54268b0d",
+      "title": "Maison miniature"
+    },
+    {
+      "uuid": "2c24992b-ec65-4d41-83ed-7c6e26fa78b1",
+      "title": "Modèle funéraire de maison"
+    },
+    {
+      "uuid": "6fbf11a8-532d-42e5-b93a-9a3afc974366",
+      "title": "Vase tripode à couvercle"
+    },
+    {
+      "uuid": "5f72ea4e-401f-490d-94cf-803e74b1ac2b",
+      "title": "Fragment de brique estampée"
+    },
+    {
+      "uuid": "41961c21-5a75-42ed-a221-45c17bf43fce",
+      "title": "Pot"
+    },
+    {
+      "uuid": "cddc0634-adbd-4e7b-ab96-9f826243ea34",
+      "title": "Coupe à oreilles"
+    },
+    {
+      "uuid": "bf717266-e253-44c9-a44e-16c306a6ae5e",
+      "title": "Emblème en forme d'oiseau"
+    },
+    {
+      "uuid": "18b59b09-f2c9-4064-b399-65fc2257b9f7",
+      "title": "Jarre"
+    },
+    {
+      "uuid": "c27b137a-4013-4a2f-b1dd-a78bba78bbe5",
+      "title": "Coupe"
+    },
+    {
+      "uuid": "a5ba863a-fb65-4d83-b41c-7388dcc8277a",
+      "title": "Présentoir"
+    },
+    {
+      "uuid": "3bf66d12-f941-4882-a869-3d1e80447f40",
+      "title": "Bol"
+    },
+    {
+      "uuid": "b9b2e42f-68fb-451c-854e-b4510775d666",
+      "title": "Jarre"
+    },
+    {
+      "uuid": "e4bb0165-ef38-4544-a13d-0de29740ae97",
+      "title": "Trace"
+    },
+    {
+      "uuid": "f0446ca9-76e7-4cc3-bd52-6d9fe10185d2",
+      "title": "Composition (구성)"
+    },
+    {
+      "uuid": "78cbb3ae-4188-4a8f-b70e-45352b9276c5",
+      "title": "Singes (원숭이, 猴)"
+    },
+    {
+      "uuid": "2f4e2e24-8cab-48b1-bd77-e051290e8924",
+      "title": "Reflet bleu"
+    },
+    {
+      "uuid": "40a70326-cddf-4301-9f5e-9a1a200ce9e1",
+      "title": "Lumière née de la lumière"
+    },
+    {
+      "uuid": "67382ab6-acd9-4c3a-86df-f6bd2854890b",
+      "title": "Récurrence (회귀)"
+    },
+    {
+      "uuid": "85e49723-5f3f-4be1-9d2f-fd6dec405403",
+      "title": "Sans titre"
+    },
+    {
+      "uuid": "888393ba-f70e-4116-a6c5-86fda9ae4b15",
+      "title": "Karma"
+    },
+    {
+      "uuid": "74ac28f3-7c19-4d87-8682-44dd8374bbab",
+      "title": "Les femmes de Shin Yunbok III"
+    },
+    {
+      "uuid": "37bb3e2d-62f2-469a-831b-3ba773ff19d9",
+      "title": "Cloche"
+    },
+    {
+      "uuid": "a367e409-59e2-461b-ba16-9b3a4c609c2a",
+      "title": "Grand bol en céramique punch'ŏng"
+    },
+    {
+      "uuid": "21f99b00-3c62-4e5e-b2c6-974ab572e6ba",
+      "title": "Epitaphe de Yi Kyŏngjik (1577-1640)"
+    },
+    {
+      "uuid": "32d74070-f591-43b2-8a9e-56328be0e3a8",
+      "title": "Jarre-lune"
+    },
+    {
+      "uuid": "53bda14b-1582-4e7f-a688-0138b8004a3b",
+      "title": "Petite jarre"
+    },
+    {
+      "uuid": "9b869906-5fed-438e-a34f-b6867cf8c104",
+      "title": "Coupe"
+    },
+    {
+      "uuid": "2a2d431e-a54c-4e7e-bf76-d7469d3aa82e",
+      "title": "Verseuse"
+    },
+    {
+      "uuid": "a9212b4e-8c05-4ed4-971e-4d4a65e66cf2",
+      "title": "Grand bol"
+    },
+    {
+      "uuid": "e6036c0a-d8ff-44fa-8b39-a45fdd0dfdb9",
+      "title": "Présentoir"
+    },
+    {
+      "uuid": "dad2ac16-2cf6-4e16-8600-603efc28a676",
+      "title": "Coupe"
+    },
+    {
+      "uuid": "191eaedc-0624-4a07-9518-fd53f4672eee",
+      "title": "Verseuse"
+    },
+    {
+      "uuid": "18860cc5-a123-4ec4-9022-5aa27aafffa7",
+      "title": "Bol"
+    },
+    {
+      "uuid": "63b04c13-0c35-48ec-bdf3-7e0b8c23609b",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "be068dc3-f612-47a0-a747-d3a8d502221b",
+      "title": "Grand plat aux phénix"
+    },
+    {
+      "uuid": "18848953-35d3-4365-8a9c-cfbe9089e5f2",
+      "title": "Brûle-parfum"
+    },
+    {
+      "uuid": "f332f78d-950a-407f-b5ef-805d8f1d6f93",
+      "title": "Pot à chaux"
+    },
+    {
+      "uuid": "c6de02a0-d964-4e0d-8fc3-db06b38f2bf1",
+      "title": "Jeune Femme en train de se peigner"
+    },
+    {
+      "uuid": "db39691f-bc98-433d-bb8e-a69f190695c7",
+      "title": "Portofolio \"La nature prie sans parole\" Planche 10"
+    },
+    {
+      "uuid": "05fa13c0-a40e-4cb9-b087-c4c98ecd5fdc",
+      "title": "Paysage indomptable"
+    },
+    {
+      "uuid": "81007bfd-e278-4342-ba86-3407797049d0",
+      "title": "Space K"
+    },
+    {
+      "uuid": "ad027928-27cb-423c-9bc4-7abd5c70590d",
+      "title": "Cosmic Family"
+    },
+    {
+      "uuid": "dd115bbf-fa79-45d8-9dd4-920d06440809",
+      "title": "Lampe funéraire"
+    },
+    {
+      "uuid": "7052803c-1abe-4d5d-8db5-8d099d88e84f",
+      "title": "Danseuse"
+    },
+    {
+      "uuid": "4a61c98e-0a0f-4f23-b428-e31da436313c",
+      "title": "Sorcier"
+    },
+    {
+      "uuid": "9ea41d1e-b79b-44ed-a07a-4fa5b8aca860",
+      "title": "Cheval"
+    },
+    {
+      "uuid": "d57c2fc7-725b-4b8e-97eb-aa21713cf592",
+      "title": "Boîte contenant des peignes"
+    },
+    {
+      "uuid": "e0b17956-e4b7-47e5-bb6d-900c75b98fed",
+      "title": "Base de lampe funéraire"
+    },
+    {
+      "uuid": "ca98245a-8a70-455a-8014-86f58240263e",
+      "title": "Arbre divin shenshu 神樹"
+    },
+    {
+      "uuid": "4cb5f66a-bf9c-49d1-9952-528576f06e90",
+      "title": "Pilier"
+    },
+    {
+      "uuid": "6edb57d9-05ee-460d-950a-05280390c1f2",
+      "title": "Vase wenjiuzun 温酒尊"
+    },
+    {
+      "uuid": "40415b95-b979-4066-b3e7-450d7e0f6cc9",
+      "title": "Linteau"
+    },
+    {
+      "uuid": "14a5a45d-c96d-48b2-987a-b8ee99d7d152",
+      "title": "Musicien céleste"
+    },
+    {
+      "uuid": "99278460-9a8e-4a50-8997-e0cd4821ac63",
+      "title": "Gardien de tombe"
+    },
+    {
+      "uuid": "410ea852-40d9-4cfc-a9c6-ffbf58a9ebd1",
+      "title": "Chamelier"
+    },
+    {
+      "uuid": "4029e224-3ef6-499b-87d7-3d0bdf099da0",
+      "title": "Cavalier portant une trompe \"barbare\" hujiao 胡角 à l'épaule"
+    },
+    {
+      "uuid": "55bad832-fe55-4fdc-aaed-dbd67d891fcb",
+      "title": "Animal horaire à tête de dragon"
+    },
+    {
+      "uuid": "c838832a-149e-43dc-a33e-bb8f3e2912ba",
+      "title": "Bête gardienne du tombeau (zhenmushou 鎮墓獸)"
+    },
+    {
+      "uuid": "4740e58d-4aed-4a0d-b4d4-62ab5d377f1a",
+      "title": "Bodhisattva Avalokiteśvara"
+    },
+    {
+      "uuid": "1197bea6-0c23-4c73-8874-4e0d6c844d70",
+      "title": "Bodhisattva"
+    },
+    {
+      "uuid": "fac03d57-8669-4b64-be5d-8956ff6eff50",
+      "title": "Tête de Buddha"
+    },
+    {
+      "uuid": "fff5684c-b2bc-4ded-ad26-0950c0195554",
+      "title": "Tête de bodhisattva"
+    },
+    {
+      "uuid": "817da9ea-eb02-47ed-962e-6b9d1d56a995",
+      "title": "Récipient en forme d'urinal huzi 虎子"
+    },
+    {
+      "uuid": "5fd3daac-005e-4e80-aa1d-28911f69f68f",
+      "title": "Fonctionnaire militaire"
+    },
+    {
+      "uuid": "68e1b0df-a581-48c3-9602-05767246a495",
+      "title": "Cavalier"
+    },
+    {
+      "uuid": "b128859c-0fea-45b0-adb6-6a75fbdb264e",
+      "title": "Guerrier"
+    },
+    {
+      "uuid": "50641790-6670-498d-87f7-3b4a2da16130",
+      "title": "Boeuf attelé"
+    },
+    {
+      "uuid": "de17f6b0-069a-4615-9f1b-b74c4883517d",
+      "title": "Tête de Bouddha"
+    },
+    {
+      "uuid": "5153dfa0-4036-4c10-bc7c-78a2e6205a47",
+      "title": "Bouddha \"Doucet\""
+    },
+    {
+      "uuid": "3ade1078-d2da-48ad-9368-f1206f886b84",
+      "title": "Tête de bodhisattva"
+    },
+    {
+      "uuid": "209297d9-35ca-4861-9719-cf9de3c380b1",
+      "title": "Gobelet"
+    },
+    {
+      "uuid": "b5171cf3-6aad-4499-a53c-6b58630c9552",
+      "title": "Jarre"
+    },
+    {
+      "uuid": "f34f24d3-df78-4614-96b1-ccb3e0f278cb",
+      "title": "Bodhisattva"
+    },
+    {
+      "uuid": "609c47e3-0de9-42ab-aa4f-676cbdcd4423",
+      "title": "Barbare à la corne"
+    },
+    {
+      "uuid": "90a2cf04-2c9f-4442-a717-3f6ee147f4a4",
+      "title": "Chameau"
+    },
+    {
+      "uuid": "53fae0b8-9aad-4184-bedd-4651da94d4d2",
+      "title": "Joueuse de polo"
+    },
+    {
+      "uuid": "c1c0577a-813d-4096-9159-78a6ff715108",
+      "title": "Cheval"
+    },
+    {
+      "uuid": "db25fe6d-5f39-4c12-8c94-364c8e39acc8",
+      "title": "Gardien de tombe"
+    },
+    {
+      "uuid": "25ea7d63-ebc2-4f38-8c58-a974f01185e9",
+      "title": "Marchand sogdien"
+    },
+    {
+      "uuid": "134001b5-9541-48a7-8c4e-e8a913bb831d",
+      "title": "Cavalière-musicienne"
+    },
+    {
+      "uuid": "ff13ca5c-f817-4ec6-bea7-cfb38995ee2e",
+      "title": "Buste de femme"
+    },
+    {
+      "uuid": "6bbbd931-d3ab-4b61-8a90-5f311e2d4e3c",
+      "title": "Cheval"
+    },
+    {
+      "uuid": "c237e8a7-aadb-406d-89a9-86d8c61f0a3c",
+      "title": "Tête de bodhisattva"
+    },
+    {
+      "uuid": "1e577c7f-50a9-476b-9899-dab7ed972eb2",
+      "title": "Stèle bouddhique"
+    },
+    {
+      "uuid": "026937c0-b4d1-48d4-84ac-2c72a1973fb9",
+      "title": "Bol à thé zhan 盞"
+    },
+    {
+      "uuid": "d8e21cfd-c7e7-4d58-855a-8ff2076094e2",
+      "title": "Avalokitesvara"
+    },
+    {
+      "uuid": "35ba2e35-b31f-4949-acde-f0da43170af8",
+      "title": "Dalle gravée"
+    },
+    {
+      "uuid": "fefe2509-afb1-4794-811d-a5bc3891541f",
+      "title": "Suivante"
+    },
+    {
+      "uuid": "e7325bb1-6fe9-43fa-b029-bf2e64d8cc73",
+      "title": "Chandelier"
+    },
+    {
+      "uuid": "dbf8e374-1ed8-4f48-88c9-afb33fe483da",
+      "title": "Plat"
+    },
+    {
+      "uuid": "2ab02948-cc04-4aad-b9df-90d4f65e96f0",
+      "title": "Petit plat"
+    },
+    {
+      "uuid": "0176a1b8-a597-43fe-a15d-61511a8876af",
+      "title": "Coupelle"
+    },
+    {
+      "uuid": "6278e392-448e-4b39-978f-86c67650d550",
+      "title": "Jarre"
+    },
+    {
+      "uuid": "c1bf933f-a94c-48cc-af5b-6dd2ed552570",
+      "title": "Jarre"
+    },
+    {
+      "uuid": "7711fcb1-7aed-4de4-8e2b-6b809b04ddfa",
+      "title": "Masque funéraire"
+    },
+    {
+      "uuid": "b834ec26-987c-4b76-ba78-9b724d8a2829",
+      "title": "Masque féminin"
+    },
+    {
+      "uuid": "d20b7a09-2ce5-4e05-acdc-3ed90d08991e",
+      "title": "Bouddha Amitābha"
+    },
+    {
+      "uuid": "000ac475-e01f-459a-a41c-e6b93b557e43",
+      "title": "Instrument cultuel"
+    },
+    {
+      "uuid": "50a272f7-24f9-4f04-8030-e58deb485442",
+      "title": "Oreiller"
+    },
+    {
+      "uuid": "9c8e4730-fade-4c02-9eee-40cadc876dd6",
+      "title": "Bol"
+    },
+    {
+      "uuid": "e55cbe18-67ee-4c39-a3ee-b841ebca232c",
+      "title": "Ceinture"
+    },
+    {
+      "uuid": "f62da9d7-b602-47fe-bad0-ac1567af87d8",
+      "title": "Plat"
+    },
+    {
+      "uuid": "4d5457f9-575c-47f3-af1b-bd6e5fb9850e",
+      "title": "Porteuse d'offrande"
+    },
+    {
+      "uuid": "ffb45322-c4bf-402f-bdce-b07fa28d9b21",
+      "title": "Jarre funéraire"
+    },
+    {
+      "uuid": "ef0e9429-23d8-47d3-afff-3993aeb954c7",
+      "title": "Avalokiteśvara"
+    },
+    {
+      "uuid": "e9ba710d-fb17-4421-86a5-33689b7a701f",
+      "title": "Tête de bodhisattva"
+    },
+    {
+      "uuid": "d9aa9298-e635-43b5-9cc9-49d1f9521cdd",
+      "title": "Boîte à encens"
+    },
+    {
+      "uuid": "9a7ef4a9-76a9-4d54-9fd1-882d6a0d58e4",
+      "title": "Plat"
+    },
+    {
+      "uuid": "c4e37e0f-b554-458c-8c3f-9f9e0d6b017a",
+      "title": "Coupelle"
+    },
+    {
+      "uuid": "139dd8d9-dd0d-48b8-b465-b728bc546096",
+      "title": "Boîte à encens, à fard, à onguent ou à médicament"
+    },
+    {
+      "uuid": "1938cc3b-3fbb-49a2-b13e-66c677f06cc2",
+      "title": "Bol"
+    },
+    {
+      "uuid": "2a37eb99-5fc1-45c4-8781-2dd0ab68cd3e",
+      "title": "Bol à thé dans sa gazette"
+    },
+    {
+      "uuid": "9bc6890b-9289-43b3-946a-0942c0cbd968",
+      "title": "Vase dou 豆"
+    },
+    {
+      "uuid": "9e15f36d-43ba-4921-beb7-69bb51bc467b",
+      "title": "Bouteille à anses tubulaires (guan er ping 管耳瓶)"
+    },
+    {
+      "uuid": "953d07a9-73f9-41c0-8d77-e65d39070243",
+      "title": "Bassin"
+    },
+    {
+      "uuid": "aa455d44-7162-44b6-8bec-f3f74d99d3a1",
+      "title": "Oreiller"
+    },
+    {
+      "uuid": "49c3966a-463d-4172-865a-1dc8c2c343b4",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "0f579f14-cb7e-4703-9a59-7e86a0fa3d56",
+      "title": "Bodhisattva"
+    },
+    {
+      "uuid": "fc98a441-a498-484e-9b93-76a1bba5d40c",
+      "title": "Tête de Bodhisattva"
+    },
+    {
+      "uuid": "8b51e9b9-6624-4d14-8f38-68dc3d542a42",
+      "title": "Paysage au rocher"
+    },
+    {
+      "uuid": "a62b1916-49b7-40c9-b304-be8fa61f2c24",
+      "title": "Faucon"
+    },
+    {
+      "uuid": "a5d05fb2-c817-4d51-8bc5-0e88105d8465",
+      "title": "Bodhisattva Avalokiteśvara (Guanyin 觀音)"
+    },
+    {
+      "uuid": "1760d7e7-016a-41c2-9cde-36e45f78fe2a",
+      "title": "Bouddha"
+    },
+    {
+      "uuid": "cb63a0f7-1270-4a88-ab4b-a97acaacb4cc",
+      "title": "Calligraphie"
+    },
+    {
+      "uuid": "0eb4e23e-287b-46b5-9f27-5b4385dfbed7",
+      "title": "Immortels"
+    },
+    {
+      "uuid": "277ed1c4-e7f2-4b67-98e3-149456889c9a",
+      "title": "La Falaise  rouge"
+    },
+    {
+      "uuid": "e2b49a7a-dfd8-4bcc-9e7e-56288dbdd358",
+      "title": "Bambous, arbre et rocher"
+    },
+    {
+      "uuid": "ddaba7ab-f921-4463-af5b-96f9a68ed5ab",
+      "title": "Coffre"
+    },
+    {
+      "uuid": "11ffc547-69f0-4223-b351-0e24bb2c6cd3",
+      "title": "Calligraphie (éventail)"
+    },
+    {
+      "uuid": "105e9273-3bb0-4ff7-a3d3-1da8280f481c",
+      "title": "Paysage"
+    },
+    {
+      "uuid": "7d633ccd-01dc-4cd7-9e15-76a6d42ce83e",
+      "title": "Vase xizun 犧尊 en forme de tapir"
+    },
+    {
+      "uuid": "3b7dc6d3-164a-4cf7-8af9-c6ef02ac6afe",
+      "title": "Vase en forme d'oiseau céleste (tianjizun 天雞尊)"
+    },
+    {
+      "uuid": "f7bb860c-b91a-4d6f-a667-ab4c8d57be92",
+      "title": "Porte-miroir (jingjia 鏡架) en forme de rhinocéros"
+    },
+    {
+      "uuid": "c2ff8176-cbba-47ef-b7ec-71f138e3555d",
+      "title": "Vase en forme de zun 尊"
+    },
+    {
+      "uuid": "66e23422-24c2-4276-b394-58974a45cdea",
+      "title": "Brûle-parfum (xianglu 香爐)"
+    },
+    {
+      "uuid": "c9b09d8b-507d-472a-aaa8-a73a3ec10139",
+      "title": "Brûle-parfum (xianglu 香爐)"
+    },
+    {
+      "uuid": "97f0d9a8-b598-4994-8138-cf50b17f6bc6",
+      "title": "Falaise et pins, cascade en suspens"
+    }
+  ],
+  "errors": [
+    {
+      "uuid": "a77704d0-d21c-420c-8ee3-7434bf8dd78b",
+      "title": "Anneau fendu",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000500-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "5485a547-c476-4598-adea-d5939546f58d",
+      "title": "Lame de hache",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000450-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "ee1cd38b-b705-40a2-a0e6-538e76350cd1",
+      "title": "Situle thạp",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000500-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "37069851-3921-4366-aac2-76533b888675",
+      "title": "Situle thố",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "d010762c-cb27-4411-9129-b8d55d9cff36",
+      "title": "Tambour miniature",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "fb134a6f-2d4c-421f-ad0f-98279a2e2bdd",
+      "title": "Pointe de lance",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "7b3c8e6f-470a-44b7-8cde-513ef763703d",
+      "title": "Plaque de protection",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000500-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "7a8f7c7d-10bd-48d1-b68e-092ae7c2ac0a",
+      "title": "Coupe",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "0b357dfa-e0d7-4f97-98f2-bd55b98fc899",
+      "title": "La Tigresse (vase you 卣)",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001100-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "7802bc17-ad1e-462f-85f0-cbda091008f8",
+      "title": "Vase fanglei 方罍",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001200-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "48d82a45-a538-4bdb-bb07-e15a119c7229",
+      "title": "Vase zun 尊",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "6b396eab-f31a-4aea-89e8-fce755dbcd21",
+      "title": "Personnage",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-002100-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "2acfc2f9-3923-4363-a4a7-a8651460737b",
+      "title": "Vase jia 斝",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001500-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "2e8aec53-4fdf-4fc2-88e1-7a4dd98809ef",
+      "title": "Vase jue 爵",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001550-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "0a6485a0-d67c-421d-bd65-e4369083c007",
+      "title": "Vase liding  鬲鼎",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001050-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "15116a39-0bc5-4363-b106-cb66649665a9",
+      "title": "Vase yu 盂",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001199-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "129fbe34-95ae-4914-a0f3-f7ef23e1df97",
+      "title": "Vase gui 簋",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "7da378a1-2128-4467-a5d5-1e17bc93ff87",
+      "title": "Vase you 卣",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "f1b70e77-992b-4373-b1ee-5e82019443ed",
+      "title": "Vase pou 瓿",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001200-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "432b7df9-cdc4-4447-99ee-67c9742ad69e",
+      "title": "Vase gu 觚",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "5c12cc45-47e3-4dac-bf23-67d0ae0981e8",
+      "title": "Vase gui 簋",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001200-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "3a6d0c90-3205-44db-af0d-72ca0c381dad",
+      "title": "Vase liding 鬲鼎",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001050-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "9a7cbce4-7484-4ab6-b47b-16cb786d59cf",
+      "title": "Vase ding 鼎",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001300-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "a243d3cc-1d54-4779-aa0c-50cbdc32cd4d",
+      "title": "Vase lei 罍",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001050-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "243479b3-e222-405c-b951-50ec1ad50599",
+      "title": "Vase gui 簋",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000899-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "af589b85-1038-4a6b-8069-5d2ace913c81",
+      "title": "Etendard",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001050-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "13dfafe2-acd1-4ba6-8601-8a5272ee325a",
+      "title": "Vase you 卣",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001050-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "e079f6c7-66bb-4c69-b89c-5ecc47c09636",
+      "title": "Vase ding 鼎 dit \"Ge ding\"",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-001000-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "023869af-0880-40f1-93d9-dd6db224a139",
+      "title": "Glaive",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000453-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "f847f535-a836-418b-8346-1b2efdadd945",
+      "title": "Bassin jian",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000770-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "52b91d7b-1091-41c5-bdda-0c95aea71123",
+      "title": "Plaque",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000499-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "784a45b5-a394-4190-8a27-c10e99adbe0c",
+      "title": "Vase hu 壺",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000453-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "573a2ea7-1e14-4724-be09-9b743410c8da",
+      "title": "Boucle de ceinture",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000299-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "a0aece5f-0de1-4564-ae42-ef239c086b30",
+      "title": "Guerrier",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000156-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "c8ccb865-7b03-4356-aaa4-9467bbf7c29b",
+      "title": "Hibou",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "1a59b5f9-37b9-437d-87ab-67fb2eda93cd",
+      "title": "Oiseau",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "b8aabf4c-bd87-460e-aad0-3d6578876ecd",
+      "title": "Oie",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "f84b743b-d709-402f-a3f9-75dd8a53f8a6",
+      "title": "Vases pour réchauffer l'alcool (wenjiuzun 温酒尊)",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "bedf1f5c-9dc8-4eaa-a9e7-dc06acbe7b0d",
+      "title": "Dame",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "c755a862-decf-48d9-b9bd-4e0ebd08bfc4",
+      "title": "Poignée",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "3b149902-9c68-478a-9b04-0b9f303c67b7",
+      "title": "Boucle de ceinture",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000900-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "0818a78a-e919-4d8e-8ce6-9770507cf80e",
+      "title": "Vase cocon",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "2934a24f-3d37-4938-8617-093d5684b4c6",
+      "title": "Cheval",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "d893a73d-8584-4d88-bb3d-29d8c9569f19",
+      "title": "Ours",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "5c5efae7-d8ab-42d1-b734-83c87b16fc19",
+      "title": "Jarre bu 瓿",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "ca77056e-c93f-4443-a277-475cad5e83ae",
+      "title": "Plateau supérieur d'une table basse",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "3ae61b89-6667-4a79-ac10-75afcf2c8f7d",
+      "title": "Coupe à oreilles erbei 耳杯",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "448c669f-b372-4e36-b966-28a7bcb01d19",
+      "title": "Vase ding 鼎",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "1e1e57f1-5a2f-4f67-b962-8b229796c5f2",
+      "title": "Boîte  à cosmétique lian 奩",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "dbbbed4c-3d47-41d7-9373-8b29fa6ae736",
+      "title": "Vase à décor spiralé",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000250-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "2354189f-f979-4851-9b6e-8d0b1a19c127",
+      "title": "Tube",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "2772b35c-ec95-400a-86dc-a8ed767ded3c",
+      "title": "Gourde bianhu 扁壺",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000453-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "424dbbc6-6953-4d31-a60c-23140e2e998f",
+      "title": "Personnage masculin",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000156-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "92af4cc1-72e6-4418-b413-4411208fa701",
+      "title": "Paire de Vases fanghu 方壺",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "e64c8072-8395-446b-b49a-e8e050a7ec42",
+      "title": "Brique",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000206-01-01T00:00:00.000Z\")} to ArgumentValue."
+    },
+    {
+      "uuid": "68c29389-8725-4fc5-a9c0-75f2998506e8",
+      "title": "Brique",
+      "message": "\nInvalid `prisma.artworks.upsert()` invocation:\n\n\nCould not convert argument value Object {\"$type\": String(\"DateTime\"), \"value\": String(\"-000221-01-01T00:00:00.000Z\")} to ArgumentValue."
+    }
+  ]
+}

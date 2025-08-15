@@ -1,0 +1,410 @@
+{
+  "museumCode": "5",
+  "museumName": "Musée Cognacq-Jay",
+  "date": "2025-08-14T16:27:24.485Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "3333d8a1-8433-44fd-afe1-360c7dd3e2a5",
+      "title": "L'Abreuvoir"
+    },
+    {
+      "uuid": "1e238fab-306f-418e-bf62-fbd589656c85",
+      "title": "L'Indiscret"
+    },
+    {
+      "uuid": "00880503-349e-4e05-80b1-4511ec2155b7",
+      "title": "La Belle Cuisinière"
+    },
+    {
+      "uuid": "8fef1ba8-c066-44bd-84cb-3218de2e6527",
+      "title": "La Consolation de l'absence"
+    },
+    {
+      "uuid": "47c7e144-f05e-4e2a-b77f-c818d092866e",
+      "title": "La Lettre"
+    },
+    {
+      "uuid": "254f4084-1202-4b9d-99b0-a1a6bd8f5612",
+      "title": "Le Banquet de Cléopâtre"
+    },
+    {
+      "uuid": "83e1d9c5-dccc-41a3-8b65-3aedadecda02",
+      "title": "Le Grand Canal, vu du pont du Rialto"
+    },
+    {
+      "uuid": "3e2bf978-c15c-4f59-ae5c-8e211a802bd2",
+      "title": "Le Repos des nymphes au retour de la chasse, dit Le Retour de chasse de Diane"
+    },
+    {
+      "uuid": "d373336d-6930-48a2-b7d8-3a7931fc3ab5",
+      "title": "Le Vieux Chêne"
+    },
+    {
+      "uuid": "aa52f204-e6ca-4ec1-9fd0-27c6ad1fd74a",
+      "title": "L'Accident"
+    },
+    {
+      "uuid": "55cc97ca-ad5f-49dd-99c6-55bbcf0a927f",
+      "title": "Perrette et le pot au lait"
+    },
+    {
+      "uuid": "04e0551e-8209-41c1-a9d0-a68879430cab",
+      "title": "Portrait de l'architecte Claude-Nicolas Ledoux"
+    },
+    {
+      "uuid": "e6464e7e-8794-4cf8-b218-66bb19354f10",
+      "title": "Portrait présumé de Marie-Emilie Baudouin, fille du peintre"
+    },
+    {
+      "uuid": "9744656f-74f8-4d4b-97c0-09fdd3f59ab9",
+      "title": "Vue du canal de Santa Chiara, à Venise"
+    },
+    {
+      "uuid": "904978f2-31e7-464b-bb70-50520eaed9e9",
+      "title": "Une jeune nymphe chassant des Amours importuns"
+    },
+    {
+      "uuid": "8065a079-618a-47f1-872d-28c857207206",
+      "title": "Portrait de Miss Frances Maria Kelly, actrice et chanteuse"
+    },
+    {
+      "uuid": "ffa1df52-739d-42e2-a2c8-e2222cf9896e",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "e48def36-fff4-4972-af77-b5a765dafe26",
+      "title": "Tabatière"
+    },
+    {
+      "uuid": "3f4987da-fb88-40d3-9f77-8412ce783d61",
+      "title": "Portrait de jeune garçon avec un chapeau à plumes"
+    },
+    {
+      "uuid": "502a2f98-559b-4791-a075-4203f0873c4a",
+      "title": "Portrait présumé de la princesse Clémentine de Metternich"
+    },
+    {
+      "uuid": "847e3d98-42ac-4d23-9351-ce63954c9629",
+      "title": "Assemblée dans un parc"
+    },
+    {
+      "uuid": "15d70722-cf4e-4f5c-a2ee-bf20e4e6c14c",
+      "title": "Nature morte au chaudron de cuivre"
+    },
+    {
+      "uuid": "b86c56a0-0845-471b-947a-897e686f13eb",
+      "title": "Le Marchand d'orviétan ou l'opérateur Barri"
+    },
+    {
+      "uuid": "fe09c85f-d8e2-4de1-b743-774bfa482008",
+      "title": "L'Ânesse du prophète Balaam"
+    },
+    {
+      "uuid": "0f2e9b5d-cbd8-44ea-9989-28b72ef885b4",
+      "title": "Buste de Marie-Antoinette sur un piédestal dynastique"
+    },
+    {
+      "uuid": "f4bb7fe3-d3fd-4a15-8814-2f8f99fe800f",
+      "title": "La Baigneuse"
+    },
+    {
+      "uuid": "5ece928f-57df-47eb-974b-f645956fa72a",
+      "title": "Portrait de Robert Henley, deuxième comte de Northington"
+    },
+    {
+      "uuid": "b6a35222-b5b1-4cd7-9299-1f8bfb649e72",
+      "title": "Une Paysanne de Frascati"
+    },
+    {
+      "uuid": "d9cf0809-25d2-4983-b71c-3f92e6941c1a",
+      "title": "L'Amour frivole"
+    },
+    {
+      "uuid": "7ccca62a-d258-4db8-87c0-3ac7ef714b58",
+      "title": "Chinoise versant du chocolat, avec deux enfants"
+    },
+    {
+      "uuid": "9517842f-9278-448a-abb8-9e5265ac2352",
+      "title": "Tasse calabre et soucoupe"
+    },
+    {
+      "uuid": "aaeffea6-a2f4-4b4f-8d82-db0193ce1d3c",
+      "title": "Lit à la polonaise"
+    },
+    {
+      "uuid": "d1055eb2-cb81-4664-9008-2fe18e135af9",
+      "title": "Guéridon en athénienne"
+    },
+    {
+      "uuid": "0af12111-15e3-42b2-9d19-f60e75778b59",
+      "title": "Portrait présumé du baron Charles-François, comte de Sassenage, dit marquis de Sassenage"
+    },
+    {
+      "uuid": "d613de72-c75b-4e80-a883-4bac1ca824f3",
+      "title": "La Bascule"
+    },
+    {
+      "uuid": "f96e3ec3-fbff-4449-9aaf-3affe1ebb726",
+      "title": "Ha ! le joli petit chien"
+    },
+    {
+      "uuid": "f78c8e50-900f-414c-898c-adf897adc45a",
+      "title": "Vénus"
+    },
+    {
+      "uuid": "6de43fa8-1011-4ac3-bd32-53f6ae8a40a3",
+      "title": "Coffret-nécessaire"
+    },
+    {
+      "uuid": "754cf22d-f1f4-436b-a1ee-e8e224d630f0",
+      "title": "Le Petit Conseil"
+    },
+    {
+      "uuid": "859c101c-cc20-44f4-9dd7-7832d313ecef",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "3ebf238d-c0a1-4fcf-93d9-c64b27a9c21b",
+      "title": "Canapé"
+    },
+    {
+      "uuid": "70c184fb-6d0b-4805-ac81-b91389d7d093",
+      "title": "Bonheur-du-jour"
+    },
+    {
+      "uuid": "bbbaf4cd-0eb3-43fc-92dd-e38eef8bc0be",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "7a25b085-1eca-4be8-9d99-69e46b2d6c95",
+      "title": "Boîte"
+    },
+    {
+      "uuid": "97997169-e488-4e92-b0aa-05be2b7e04ad",
+      "title": "La Descente de l'escalier"
+    },
+    {
+      "uuid": "8227abd8-e5ad-4b34-b1cf-5a01315f7e7f",
+      "title": "Châtelaine"
+    },
+    {
+      "uuid": "2422a3a1-eac7-41b8-b2ee-8eca50486b52",
+      "title": "Petit Garçon au gilet rouge"
+    },
+    {
+      "uuid": "628a631e-b433-45cc-af79-76af8e6288e7",
+      "title": "Le Faune au chevreau"
+    },
+    {
+      "uuid": "b6cdca9f-f549-4561-a456-2fce0d850ab9",
+      "title": "Portrait de Marie-Louise-Adélaïde-Jacquette de Robien, vicomtesse de Mirabeau"
+    },
+    {
+      "uuid": "12d8399d-f7f1-4727-a85d-86918d4b7839",
+      "title": "Tasse Bouillard"
+    },
+    {
+      "uuid": "0f405e06-2fdf-45f2-84f7-e9bc038382c6",
+      "title": "Tasse litron et soucoupe"
+    },
+    {
+      "uuid": "24a1dc45-f8e1-421d-adf8-ddabb9feb4a0",
+      "title": "Enée, portant son père Anchise, s'enfuit de Troie avec son fils Iule"
+    },
+    {
+      "uuid": "e6dad0e1-a495-4806-ba8d-ed2ff4a05021",
+      "title": "La Laitière"
+    },
+    {
+      "uuid": "5deb881a-42b6-474e-be03-88dd85ccc496",
+      "title": "Cybèle"
+    },
+    {
+      "uuid": "a2baaaa7-1995-4b74-b36a-0a66a64dec0e",
+      "title": "Jeune femme assise lisant une lettre"
+    },
+    {
+      "uuid": "cea33bd8-e027-4402-b2a2-3859094a14d9",
+      "title": "Buste de faune"
+    },
+    {
+      "uuid": "e8cc0fae-71a7-47e2-8794-8d440c3cd731",
+      "title": "Pendule lyre bleu de roi"
+    },
+    {
+      "uuid": "2172283b-8d33-49eb-a145-9e4ea25d349a",
+      "title": "Pendule en forme de jardinière"
+    },
+    {
+      "uuid": "addd657b-cc83-4847-801a-3addde6af6a5",
+      "title": "Vase en fluorite"
+    },
+    {
+      "uuid": "73ae19b2-822a-4f18-ae89-14e25d86ec29",
+      "title": "Jeune Femme et Mezzetin"
+    },
+    {
+      "uuid": "287f9147-26fb-4f85-9b48-8932ecb6d938",
+      "title": "Candélabre à deux branches garni d'un oiseau et de fleurs"
+    },
+    {
+      "uuid": "f5be4410-3c68-4ff0-a146-4d6f72f5b804",
+      "title": "Etude pour \"L'Enseigne de Gersaint\""
+    },
+    {
+      "uuid": "98cd0666-2ae0-4e0f-9365-8ad0cee39f01",
+      "title": "Portrait de Wilhelmine de Prusse, princesse d'Orange-Nassau, en miniaturiste entourée de sa famille"
+    },
+    {
+      "uuid": "ba308381-9230-450f-9442-cdb2aaca122d",
+      "title": "Portrait présumé de Rosalie Fragonard"
+    },
+    {
+      "uuid": "f4b18309-c285-4efa-a0ad-1d07c8a79eab",
+      "title": "Bonheur-du-jour"
+    },
+    {
+      "uuid": "77eec6ba-8aca-4d1f-9898-a9bad69c0b79",
+      "title": "Etui"
+    },
+    {
+      "uuid": "1fb2365a-d68c-4876-aeb7-edbbf53df4de",
+      "title": "Etui à tablettes en forme de violon"
+    },
+    {
+      "uuid": "c3ac0cf2-b469-42fe-9105-d99c4e7c8187",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "809d6395-7a85-426b-8d2a-ec8b25cb62f4",
+      "title": "Pistolet à parfum"
+    },
+    {
+      "uuid": "30ba5dda-2252-4620-8504-4057e73a4e8e",
+      "title": "La Leçon de musique"
+    },
+    {
+      "uuid": "38f46b44-aad4-4434-b5a9-fed3ac2be982",
+      "title": "Phénix ou Fong Hoang posé sur un rocher"
+    },
+    {
+      "uuid": "ca2f159f-c778-4f39-a857-6747a395902e",
+      "title": "Chat assis, formant veilleuse"
+    },
+    {
+      "uuid": "51d14c87-a474-46ef-9ea5-98b0219c1464",
+      "title": "Bacchante courant"
+    },
+    {
+      "uuid": "892afeee-523f-410c-8847-0b68c381d8bc",
+      "title": "Faune Borghèse"
+    },
+    {
+      "uuid": "b1cb7a94-9028-4def-a23a-fbe672c36696",
+      "title": "Buste présumé de Juliette Récamier"
+    },
+    {
+      "uuid": "6a426a0f-f6cd-4bdd-9b59-ac326f2a9fc5",
+      "title": "Eléphant portant un pot-pourri"
+    },
+    {
+      "uuid": "b3c6dce9-f1b5-4aa2-902f-4783ea0e3449",
+      "title": "Portrait de Madame la présidente de Rieux, en habit de bal, tenant un masque"
+    },
+    {
+      "uuid": "43fccba9-d227-450a-b094-27478d93e9d8",
+      "title": "Portrait de Charles Lenormant du Coudray"
+    },
+    {
+      "uuid": "6c08cf42-a938-4765-922f-45885aac66ff",
+      "title": "Table mécanique"
+    },
+    {
+      "uuid": "24b63eff-e02a-4c6a-a676-93c6f10a0fb6",
+      "title": "Portrait présumé de Philiberte-Orléans Perrin de Cypierre, comtesse de Maussion"
+    },
+    {
+      "uuid": "5680a070-5d6a-4840-8205-a4c7de1a3507",
+      "title": "Portrait de Marie-Louise Cognacq, née Jay"
+    },
+    {
+      "uuid": "d7fad11f-017a-45be-a096-9b370b275901",
+      "title": "Portrait d'Ernest Cognacq"
+    },
+    {
+      "uuid": "6b00270f-f500-460b-a56f-5c9c82b43af0",
+      "title": "Commode"
+    },
+    {
+      "uuid": "438cb4aa-3349-428d-9a0c-1ca8aea11076",
+      "title": "La Coiffe blanche"
+    },
+    {
+      "uuid": "bc182c3e-cc5d-4309-847b-abb81046f36c",
+      "title": "Vue de la place Saint-Marc, à Venise"
+    },
+    {
+      "uuid": "07367bb1-9497-44be-8f4b-d988f0a57c08",
+      "title": "Portrait de Charles-Marin de La Haye des Fossés, fermier général du roi (1736-1790)"
+    },
+    {
+      "uuid": "2d317a82-99f1-4091-961a-e7591e99c983",
+      "title": "Portrait de Pierre-François-Jean Du Cluzel, marquis de Montpipeau"
+    },
+    {
+      "uuid": "2c01009a-13bc-48ee-8a95-28c52fcca1c8",
+      "title": "Portrait présumé de Madame la duchesse de Beaufort"
+    },
+    {
+      "uuid": "7c664b53-5afa-45e8-a131-550d6a97d16e",
+      "title": "Monument pour un chien"
+    },
+    {
+      "uuid": "af5304eb-b072-4643-a97f-50fea9dd5058",
+      "title": "L'Amour médecin"
+    },
+    {
+      "uuid": "ad2c932c-99b2-4e67-8fcb-9015cad53f72",
+      "title": "Le pasteur galant : La guirlande"
+    },
+    {
+      "uuid": "10e4c954-edae-411f-9fd4-0f4ff3c7a9dc",
+      "title": "L'Amour et la Fidélité"
+    },
+    {
+      "uuid": "7dd54c8e-c827-4999-a5fe-13033b5b7107",
+      "title": "Jeune Léopard s'étirant"
+    },
+    {
+      "uuid": "b14b10b9-e6f5-435b-8aee-67f8e82d3fb8",
+      "title": "L'Heureuse Famille"
+    },
+    {
+      "uuid": "7e864429-e116-4922-aed7-3041992573f6",
+      "title": "Les Marchandes de modes"
+    },
+    {
+      "uuid": "8b841cb2-5b76-479b-9ec6-2c1f2b1dc61d",
+      "title": "Commode"
+    },
+    {
+      "uuid": "db404955-ec37-4931-8391-d8ef3fdc45ad",
+      "title": "Buste du maréchal de France Hermann-Maurice, comte de Saxe et duc de Courlande, dit le Maréchal de Saxe"
+    },
+    {
+      "uuid": "e781af2c-beef-4576-aca0-428464b92ea6",
+      "title": "Table à écrire"
+    },
+    {
+      "uuid": "9bdf87ce-7328-410a-8b0e-db2e4d2f8a51",
+      "title": "Autoportrait au jabot de dentelle"
+    },
+    {
+      "uuid": "373bf783-94b6-45f5-bd0e-7f3d453abf27",
+      "title": "Bonheur-du-jour"
+    }
+  ],
+  "errors": []
+}
