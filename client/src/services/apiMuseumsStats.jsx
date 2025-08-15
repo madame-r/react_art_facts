@@ -40,19 +40,31 @@ async function fetchWithAuth(path, { method = "GET", headers = {}, body } = {}) 
   return data;
 }
 
-// Fonctions dédiées aux endpoints côté back-end
-export function getArtworksCount() {
-  return fetchWithAuth("/museums/stats/artworks-count");
+
+
+// Fonctions dédiées aux endpoints côté back-end, avec filtrage par museumId
+export function getArtworksCount(museumId = null) {
+  const query = museumId ? `?museumId=${museumId}` : "";
+  return fetchWithAuth(`/museums/stats/artworks-count${query}`);
 }
 
-export function getTypesCount() {
-  return fetchWithAuth("/museums/stats/types-count");
+export function getTypesCount(museumId = null) {
+  const query = museumId ? `?museumId=${museumId}` : "";
+  return fetchWithAuth(`/museums/stats/types-count${query}`);
 }
 
-export function getByCentury() {
-  return fetchWithAuth("/museums/stats/by-century");
+export function getByCentury(museumId = null) {
+  const query = museumId ? `?museumId=${museumId}` : "";
+  return fetchWithAuth(`/museums/stats/by-century${query}`);
 }
 
-export function getTopArtists() {
-  return fetchWithAuth("/museums/stats/top-artists");
+export function getTopArtists(museumId = null) {
+  const query = museumId ? `?museumId=${museumId}` : "";
+  return fetchWithAuth(`/museums/stats/top-artists${query}`);
+}
+
+
+// Récupération de la liste des musées
+export function getMuseumsList() {
+  return fetchWithAuth(`/museums/stats/list-museums`);
 }

@@ -1,29 +1,37 @@
 import { useEffect } from "react";
-import Navbar from "../components/Navbar.jsx";
 import { useMuseumsStats } from "../contexts/MuseumsStatsContext.jsx";
 
-export default function DashboardMuseums() {
+import Navbar from "../components/Navbar.jsx";
+import MuseumSelector from "../components/MuseumSelector.jsx";
 
+import ArtworksCountChart from "../components/ArtworksCountChart.jsx";
+import TypesCountChart from "../components/TypesCountChart.jsx";
+import ByCenturyChart from "../components/ByCenturyChart.jsx";
+import TopArtistsChart from "../components/TopArtistsChart.jsx";
+
+
+
+
+export default function DashboardMuseums() {
   const {
     artworksCount,
     typesCount,
     byCentury,
-    topArtists,
+    selectedMuseumId,
     loading,
     error,
-    refreshAllStats,
+    refreshAllStats, // pour recharger toutes les stats
   } = useMuseumsStats();
 
-  // Charger les stats dès l'arrivée sur la page
+  // Charger les stats à l'arrivée sur la page
   useEffect(() => {
     refreshAllStats();
   }, [refreshAllStats]);
 
-
   return (
     <>
       <Navbar />
-      <div>
+      <div style={{ padding: "1rem" }}>
         <h1>Dashboard Musées</h1>
 
         {loading && <p>Chargement des statistiques...</p>}
@@ -31,21 +39,23 @@ export default function DashboardMuseums() {
 
         {!loading && !error && (
           <div>
+            {/* Menu déroulant via le component réutilisable */}
+            <MuseumSelector />
+
             <h2>Artworks Count</h2>
-            <pre>{JSON.stringify(artworksCount, null, 2)}</pre>
+            <ArtworksCountChart data={artworksCount} />
 
             <h2>Types Count</h2>
-            <pre>{JSON.stringify(typesCount, null, 2)}</pre>
+            <TypesCountChart data={typesCount} />
 
             <h2>By Century</h2>
-            <pre>{JSON.stringify(byCentury, null, 2)}</pre>
+            <ByCenturyChart data={byCentury} />
 
             <h2>Top Artists</h2>
-            <pre>{JSON.stringify(topArtists, null, 2)}</pre>
+            <TopArtistsChart museumId={selectedMuseumId} />
           </div>
         )}
       </div>
     </>
   );
-
 }
