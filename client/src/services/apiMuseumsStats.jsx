@@ -1,5 +1,5 @@
 
-const API_BASE_URL = import.meta.env?.VITE_API_BASE_URL ;
+const API_BASE_URL = import.meta.env?.VITE_API_BASE_URL;
 
 /**
  * fetchWithAuth
@@ -17,6 +17,10 @@ async function fetchWithAuth(path, { method = "GET", headers = {}, body } = {}) 
   if (token) {
     finalHeaders.Authorization = `Bearer ${token}`;
   }
+
+
+
+
 
   const res = await fetch(`${API_BASE_URL}${path}`, {
     method,
