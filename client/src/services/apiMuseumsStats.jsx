@@ -19,7 +19,7 @@ async function fetchWithAuth(path, { method = "GET", headers = {}, body } = {}) 
   }
 
 
-
+  console.log("fetchWithAuth called:", method, `${API_BASE_URL}${path}`, "Token:", token);
 
 
   const res = await fetch(`${API_BASE_URL}${path}`, {
