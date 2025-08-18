@@ -6,6 +6,8 @@ import { BrowserRouter } from "react-router-dom";
 import { AuthProvider } from "./contexts/AuthContext.jsx";
 import { MuseumsStatsProvider } from "./contexts/MuseumsStatsContext.jsx";
 
+import './index.css';
+
 
 
 ReactDOM.createRoot(document.getElementById("root")).render(

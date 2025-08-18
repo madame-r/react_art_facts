@@ -2,6 +2,8 @@ import { useState, useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../contexts/AuthContext.jsx";
 
+import './Login.css';
+
 export default function Login() {
   const { login } = useContext(AuthContext);
   const navigate = useNavigate();
@@ -11,7 +13,7 @@ export default function Login() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
-  
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
@@ -34,34 +36,41 @@ export default function Login() {
 
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h2>Connexion</h2>
 
-      <div>
-        <label>Email :</label>
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
-      </div>
+    <div id="main-login">
 
-      <div>
-        <label>Mot de passe :</label>
-        <input
-          type="password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
-      </div>
+    <h1>Art Facts</h1>
 
-      <button type="submit" disabled={loading}>
-        {loading ? "Connexion..." : "Se connecter"}
-      </button>
+      <form onSubmit={handleSubmit}>
 
-      {error && <p style={{ color: "red" }}>{error}</p>}
-    </form>
+        <div>
+          <input
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            required
+            placeholder="Email"
+          />
+        </div>
+
+        <div>
+          <input
+            type="password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            required
+            placeholder="Password"
+          />
+        </div>
+
+        <button type="submit" disabled={loading}>
+          {loading ? "Log In..." : "Log In"}
+        </button>
+
+        {error && <p style={{ color: "red" }}>{error}</p>}
+      </form>
+
+    </div>
+
   );
 }
