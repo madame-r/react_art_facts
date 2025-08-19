@@ -1,0 +1,19 @@
+.museumSelector {
+    margin: 3.75rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.selectTitle {
+    font-size: 1.125rem;
+    margin-bottom: 1.25rem;
+}
+
+.museumSelect {
+    height: 5vh;
+    font-size: 1.125rem;
+    padding: 0.625rem;
+    width: 90%;
+}
+

@@ -1,5 +1,10 @@
-import { FiLogOut } from "react-icons/fi"; 
+import { FiLogOut } from "react-icons/fi";
 import { useAuth } from "../contexts/AuthContext.jsx";
+
+
+import styles from "./Navbar.module.css";
+
+
 
 export default function Navbar() {
   const { logout } = useAuth();
@@ -11,36 +16,19 @@ export default function Navbar() {
   };
 
   return (
-    <nav style={styles.navbar}>
-      <div style={styles.title}>Art Facts</div>
-      <button onClick={handleLogout} style={styles.logoutButton}>
-        <FiLogOut size={20} style={{ marginRight: 8 }} />
-        Déconnexion
-      </button>
-    </nav>
+    <header>
+
+      <nav className={styles.navTop}>
+        <div className={styles.navLogo}>Art Facts</div>
+        <div className={styles.navLogout} onClick={handleLogout}>
+          <FiLogOut className={styles.logoutIcon} />
+          <p className={styles.logoutTxt}>Log Out</p>
+        </div>
+
+      </nav>
+
+    </header>
   );
 }
 
-const styles = {
-  navbar: {
-    display: "flex",
-    justifyContent: "space-between",
-    alignItems: "center",
-    padding: "0.5rem 1rem",
-    backgroundColor: "#282c34",
-    color: "white",
-  },
-  title: {
-    fontWeight: "bold",
-    fontSize: "1.2rem",
-  },
-  logoutButton: {
-    backgroundColor: "transparent",
-    border: "none",
-    color: "white",
-    fontSize: "1rem",
-    cursor: "pointer",
-    display: "flex",
-    alignItems: "center",
-  },
-};
+
