@@ -2,7 +2,8 @@ import { useState, useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../contexts/AuthContext.jsx";
 
-import './Login.css';
+import styles from "./Login.module.css";
+
 
 export default function Login() {
   const { login } = useContext(AuthContext);
@@ -24,10 +25,10 @@ export default function Login() {
       if (success) {
         navigate("/dashboard");
       } else {
-        setError("Erreur lors de la connexion. Vérifie tes identifiants.");
+        setError("Error logging in. Check your credentials.");
       }
     } catch (err) {
-      setError("Erreur lors de la connexion. Vérifie tes identifiants.");
+      setError("Error logging in. Check your credentials.");
     } finally {
       setLoading(false);
     }
@@ -37,11 +38,11 @@ export default function Login() {
 
   return (
 
-    <div id="main-login">
+    <div className={styles.mainLogin}>
 
-    <h1>Art Facts</h1>
+      <h1 className={styles.loginH1}>Art Facts</h1>
 
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} className={styles.loginForm}>
 
         <div>
           <input
@@ -50,6 +51,7 @@ export default function Login() {
             onChange={(e) => setEmail(e.target.value)}
             required
             placeholder="Email"
+            className={styles.loginInput}
           />
         </div>
 
@@ -60,14 +62,15 @@ export default function Login() {
             onChange={(e) => setPassword(e.target.value)}
             required
             placeholder="Password"
+            className={styles.loginInput}
           />
         </div>
 
-        <button type="submit" disabled={loading}>
+        <button type="submit" disabled={loading} className={styles.loginButton}>
           {loading ? "Log In..." : "Log In"}
         </button>
 
-        {error && <p style={{ color: "red" }}>{error}</p>}
+        {error && <p className={styles.loginError}>{error}</p>}
       </form>
 
     </div>

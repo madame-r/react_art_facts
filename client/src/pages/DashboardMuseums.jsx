@@ -10,6 +10,8 @@ import ByCenturyChart from "../components/ByCenturyChart.jsx";
 import TopArtistsChart from "../components/TopArtistsChart.jsx";
 
 
+import styles from "./DashboardMuseums.module.css";
+
 
 
 export default function DashboardMuseums() {
@@ -31,8 +33,8 @@ export default function DashboardMuseums() {
   return (
     <>
       <Navbar />
-      <div style={{ padding: "1rem" }}>
-        <h1>Dashboard Musées</h1>
+      <div className={StyleSheet.mainDashboard}>
+        
 
         {loading && <p>Chargement des statistiques...</p>}
         {error && <p style={{ color: "red" }}>{error}</p>}

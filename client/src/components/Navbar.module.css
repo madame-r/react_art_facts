@@ -1,0 +1,22 @@
+.navTop {
+    justify-self: center;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    margin-top: 1.25rem;
+}
+
+.navLogo {
+    font-family: "Getai", sans-serif;
+    font-size:2.5rem;
+}
+
+.logoutIcon {
+    font-size: 1.875rem;
+}
+
+.logoutTxt {
+    display: none;
+}
