@@ -175,10 +175,10 @@ export async function getMuseumsList() {
   try {
     const museums = await prisma.museums.findMany({
       select: { id: true, name: true },
-      // On peut filtrer ici directement si on veut
+      //filtrage des musées
       where: {
         name: {
-          notIn: ["Palais Galliera, musée de la Mode de la Ville de Paris", "Petit Palais, musée des Beaux-arts de la Ville de Paris"]
+          notIn: ["Musée Bourdelle","Palais Galliera, musée de la Mode de la Ville de Paris", "Petit Palais, musée des Beaux-arts de la Ville de Paris","Musée Zadkine"]
         }
       }
     });
