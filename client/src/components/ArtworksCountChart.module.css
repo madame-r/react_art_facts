@@ -1,0 +1,42 @@
+.artworksCountChart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 80px;
+    width: 90%;
+    justify-self: center;
+    padding: 10px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid gray;
+}
+
+
+.artworksNumber {
+    font-size: 3.75rem;
+}
+
+.artworksTxt {
+    font-size: 1.125rem;
+}
+
+
+
+/* MEDIA QUERIES ******************************************************* */
+
+
+@media screen and (min-width: 1024px) {
+
+    .artworksCountChart {
+        background-color: rgb(238, 236, 236);
+        border-radius: 20px;
+        width: 90%;
+        justify-self: center;
+        padding: 20px;
+        border-bottom: none;
+    }
+
+    .artworksNumber {
+        font-size: 6.25rem;
+    }
+
+}

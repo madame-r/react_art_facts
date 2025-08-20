@@ -10,7 +10,7 @@
 
 .navLogo {
     font-family: "Getai", sans-serif;
-    font-size:2.5rem;
+    font-size: 2.5rem;
 }
 
 .logoutIcon {
@@ -19,4 +19,25 @@
 
 .logoutTxt {
     display: none;
+}
+
+
+/* MEDIA QUERIES ******************************************************* */
+@media screen and (min-width: 1024px) {
+
+    .navTop {
+        width: 50%;
+
+    }
+
+    .navLogout {
+        display: flex;
+        align-items: center;
+    }
+
+    .logoutTxt {
+        display: block;
+        width: 10vw;
+    }
+
 }

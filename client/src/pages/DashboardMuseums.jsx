@@ -33,28 +33,43 @@ export default function DashboardMuseums() {
   return (
     <>
       <Navbar />
-      <div className={StyleSheet.mainDashboard}>
-        
+      <div>
 
         {loading && <p>Chargement des statistiques...</p>}
         {error && <p style={{ color: "red" }}>{error}</p>}
 
+
         {!loading && !error && (
-          <div>
+          <div className={styles.mainDashboard}>
             {/* Menu déroulant via le component réutilisable */}
             <MuseumSelector />
 
-            <h2>Artworks Count</h2>
-            <ArtworksCountChart data={artworksCount} />
 
-            <h2>Types Count</h2>
-            <TypesCountChart data={typesCount} />
 
-            <h2>By Century</h2>
-            <ByCenturyChart data={byCentury} />
 
-            <h2>Top Artists</h2>
-            <TopArtistsChart museumId={selectedMuseumId} />
+            <div className={styles.threeCharts}>
+              <div className={styles.leftCharts}>
+
+                <ArtworksCountChart data={artworksCount} />
+
+                <TypesCountChart data={typesCount} />
+
+              </div>
+              <div className={styles.rightCharts}>
+
+                
+                <TopArtistsChart museumId={selectedMuseumId} />
+
+              
+                <ByCenturyChart data={byCentury} />
+
+
+              </div>
+            </div>
+
+
+
+
           </div>
         )}
       </div>

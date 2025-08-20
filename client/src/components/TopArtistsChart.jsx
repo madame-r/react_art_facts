@@ -10,6 +10,12 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
+
+import styles from "./TopArtistsChart.module.css";
+
+
+
+
 export default function TopArtistsChart({ museumId }) {
   const [data, setData] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -20,14 +26,18 @@ export default function TopArtistsChart({ museumId }) {
     getTopArtists()
       .then((res) => {
         if (!res.success) throw new Error("Erreur API");
-        // trouver le musée correspondant
+
         const museum = res.data.find((m) => m.museumId === museumId);
         if (museum) {
-          // transformer topArtists en format adapté pour Recharts
-          const chartData = museum.topArtists.map((a) => ({
-            name: a.artistName,
-            artworks: a.artworksCount,
-          }));
+          // Trier par nombre d'œuvres et garder seulement les 5 premiers
+          const chartData = museum.topArtists
+            .sort((a, b) => b.artworksCount - a.artworksCount)
+            .slice(0, 5)
+            .map((a) => ({
+              name: a.artistName,
+              artworks: a.artworksCount,
+            }));
+
           setData(chartData);
         } else {
           setData([]);
@@ -42,13 +52,26 @@ export default function TopArtistsChart({ museumId }) {
   if (!data.length) return <div>Aucun artiste trouvé pour ce musée.</div>;
 
   return (
-    <div style={{ width: "100%", height: 400 }}>
-      <h3>Top Artists</h3>
+    <div className={styles.topArtistsChart}>
+      <h2 className={styles.artistsTitle}>Top Artists</h2>
+
+
       <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={data} margin={{ top: 20, right: 30, left: 20, bottom: 50 }}>
+        <BarChart
+          layout="vertical"
+          data={data}
+          margin={{
+            top: 20,
+            right: 10,
+            left: window.innerWidth < 768 ? 20 : 100,
+            bottom: 20
+          }}
+        >
           <CartesianGrid strokeDasharray="3 3" />
-          <XAxis dataKey="name" angle={-45} textAnchor="end" interval={0} height={60} />
-          <YAxis />
+          {/* YAxis = noms des artistes */}
+          <YAxis type="category" dataKey="name" width={200} />
+          {/* XAxis = nombre d'œuvres */}
+          <XAxis type="number" label={{ value: "Artworks", position: "insideBottom", offset: -20 }} />
           <Tooltip />
           <Bar dataKey="artworks" fill="#8884d8" />
         </BarChart>

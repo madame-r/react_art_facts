@@ -21,8 +21,8 @@ export default function Navbar() {
       <nav className={styles.navTop}>
         <div className={styles.navLogo}>Art Facts</div>
         <div className={styles.navLogout} onClick={handleLogout}>
-          <FiLogOut className={styles.logoutIcon} />
           <p className={styles.logoutTxt}>Log Out</p>
+          <FiLogOut className={styles.logoutIcon} />
         </div>
 
       </nav>
