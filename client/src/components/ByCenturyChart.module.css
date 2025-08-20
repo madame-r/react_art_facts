@@ -1,0 +1,25 @@
+.byCenturyChart {
+    height: 480px;
+    width: 90%;
+    justify-self: center;
+    padding: 20px;
+}
+
+.centuryTitle {
+    text-align: center;
+}
+
+
+/* MEDIA QUERIES ******************************************************* */
+
+
+@media screen and (min-width: 1024px) {
+
+    .byCenturyChart {
+        height: 520px;
+        background-color: rgb(238, 236, 236);
+        border-radius: 20px;
+    }
+
+
+}

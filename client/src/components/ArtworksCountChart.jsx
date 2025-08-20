@@ -1,6 +1,6 @@
 import { useMuseumsStats } from "../contexts/MuseumsStatsContext.jsx";
 
-
+import styles from "./ArtworksCountChart.module.css";
 
 export default function ArtworksCountChart() {
 
@@ -24,13 +24,13 @@ export default function ArtworksCountChart() {
   }
 
   return (
-    <div>
-      <p>
-        Nombre d'œuvres{" "}
+    <div className={styles.artworksCountChart}>
+      <p className={styles.artworksNumber}>
         {selectedMuseumId
-          ? `pour le musée sélectionné : ${displayCount}`
+          ? `${displayCount}`
           : `total pour tous les musées : ${displayCount}`}
       </p>
+      <p className={styles.artworksTxt}>Total Artworks</p>
     </div>
   );
 }

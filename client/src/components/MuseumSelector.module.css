@@ -17,3 +17,14 @@
     width: 90%;
 }
 
+
+
+/* MEDIA QUERIES ******************************************************* */
+@media screen and (min-width: 1024px) {
+
+.museumSelect {
+    height: 8vh;
+    width: 50%;
+}
+
+}
