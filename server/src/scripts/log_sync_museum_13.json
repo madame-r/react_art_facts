@@ -1,0 +1,782 @@
+{
+  "museumCode": "13",
+  "museumName": "Musée de la Vie romantique",
+  "date": "2025-08-20T16:13:01.579Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "55c2235e-1109-4d74-8837-2fdb9f79912b",
+      "title": "Atelier d'Ary Scheffer, rue Chaptal"
+    },
+    {
+      "uuid": "34fe3611-d7a1-4c34-9bfa-340a1c872bf1",
+      "title": "Eventail des caricatures"
+    },
+    {
+      "uuid": "1131385f-22d2-49c2-8ba2-dd12e77fd61c",
+      "title": "Le Concert"
+    },
+    {
+      "uuid": "d5c221f9-1d02-43c0-9b3a-a99ecab85ba6",
+      "title": "Lénore, les morts vont vite"
+    },
+    {
+      "uuid": "efb7463c-addc-428c-bb74-b5d4162d945c",
+      "title": "Marguerite tenant le corps de son enfant"
+    },
+    {
+      "uuid": "38a55d64-3e7f-443f-9e2e-49ff1408c53e",
+      "title": "Miranda fait une partie d'échec avec Ferdinand qu'elle accuse, en plaisantant, de tricher"
+    },
+    {
+      "uuid": "ae990590-c570-4905-ac9d-f1ce7567a4da",
+      "title": "Papaver Somniferum"
+    },
+    {
+      "uuid": "f873425b-8422-43c6-821a-976c01843234",
+      "title": "Paysage imaginaire"
+    },
+    {
+      "uuid": "929714e8-021b-4e27-82df-c236de3a6ebe",
+      "title": "Portrait charge d'Alexandre Dumas"
+    },
+    {
+      "uuid": "11ee628d-f2af-4c11-b868-c2dd381680b0",
+      "title": "Portrait de George Sand"
+    },
+    {
+      "uuid": "7edda00a-6c85-475d-80ae-07482af55f45",
+      "title": "Portrait de Pauline Viardot"
+    },
+    {
+      "uuid": "244199b6-dc31-4d4b-a008-2c9d2d2a2d8b",
+      "title": "Eberhard, comte de Wurtemberg, pleurant la mort de son fils, dit le Larmoyeur"
+    },
+    {
+      "uuid": "ffeebc75-54c5-439c-a248-a63259989b65",
+      "title": "Paolo et Francesca"
+    },
+    {
+      "uuid": "0ec75922-1029-4536-a13f-774cd021c812",
+      "title": "Faust dans son cabinet"
+    },
+    {
+      "uuid": "5bec87f7-0d36-4441-9f95-7f15bb09c9a8",
+      "title": "La Mort de Géricault"
+    },
+    {
+      "uuid": "d9dc3314-390a-4a83-b4e2-cd19645723c4",
+      "title": "L'éducation de la Vierge, d'après Rubens"
+    },
+    {
+      "uuid": "612b4a6b-d2f9-4a43-811f-7855240935a6",
+      "title": "Moulage original du bras droit et de la main droite de George Sand"
+    },
+    {
+      "uuid": "f5c4c2e4-610c-47e4-a831-da144d33b196",
+      "title": "Saint Augustin et Sainte Monique"
+    },
+    {
+      "uuid": "4dfcd9a0-ffdf-41e4-893a-7c4b998152f0",
+      "title": "Portrait de la Reine Marie-Amélie en deuil"
+    },
+    {
+      "uuid": "f8e62a72-d553-480b-8ec7-dfab6b2e7b14",
+      "title": "La mort d'Harold"
+    },
+    {
+      "uuid": "749890ab-2d15-44a7-97e9-76dc99c39354",
+      "title": "Portrait de Sophie Marin, veuve du lieutenant général Baudrand"
+    },
+    {
+      "uuid": "78572715-326c-45d5-ae62-fb6aa9c8f945",
+      "title": "Jeanne d'Arc en prière"
+    },
+    {
+      "uuid": "7e7b1e25-cf0e-4e08-a815-0113141a6c86",
+      "title": "Portrait de Pauline Viardot en sainte Cécile"
+    },
+    {
+      "uuid": "fc5fe265-322a-46d3-84e6-6f58e027ff7a",
+      "title": "Main de Rachel servant d'encrier"
+    },
+    {
+      "uuid": "861cb027-05ad-4bee-b9ab-89f95a1a454f",
+      "title": "Le Giaour"
+    },
+    {
+      "uuid": "3a40d626-b5bc-4fa4-aaf2-392cc2f8cc4c",
+      "title": "Moulage original de la main gauche de Chopin"
+    },
+    {
+      "uuid": "968106f0-9291-4c31-8809-180facca827e",
+      "title": "Portrait d'Ernest Renan"
+    },
+    {
+      "uuid": "9d1c9118-3a32-43bb-b99c-b15e395782a9",
+      "title": "Effie et Jeanie"
+    },
+    {
+      "uuid": "6712b2ff-84e8-443f-89a3-61d19257b940",
+      "title": "La dernière scène de Lélia de George Sand"
+    },
+    {
+      "uuid": "4617822b-bc15-4a1b-94ec-bac4035c1768",
+      "title": "Satan"
+    },
+    {
+      "uuid": "9b6d11fb-a04d-41ef-9926-aa8b1b5875e1",
+      "title": "Manfred et l'Esprit"
+    },
+    {
+      "uuid": "51a01de0-27b3-4e2a-8e6c-184cd1d37a75",
+      "title": "Le duc et la duchesse de Guise, d’après Henri III et sa cour, acte III Scène 5, d’Alexandre Dumas"
+    },
+    {
+      "uuid": "43a09498-ce5e-46b5-b851-0ec1354889db",
+      "title": "La tempête"
+    },
+    {
+      "uuid": "e437ccf5-c5ac-4882-9925-1e32d43d708c",
+      "title": "La communion d’Atala"
+    },
+    {
+      "uuid": "0b8ad31a-373d-43da-a801-221f75822729",
+      "title": "La Suppliante"
+    },
+    {
+      "uuid": "915bc10e-3c89-4331-9cef-648c6ae99a0b",
+      "title": "Rosmapamon en Louannec, l'allée"
+    },
+    {
+      "uuid": "d2b61924-47e9-4d33-a9a3-d1ee2ecee6d3",
+      "title": "Inauguration de la statue de Renan. Tréguier, 1903. Anatole France prononçant son discours"
+    },
+    {
+      "uuid": "39a7e90e-9735-44a6-a9a0-2ea090ad6654",
+      "title": "Inauguration du musée Renan 20 juillet 1947. Banquet au Collège."
+    },
+    {
+      "uuid": "5dddcf54-9a5e-4141-817b-45106e687c67",
+      "title": "Chambre natale d'Ernest Renan à Tréguier"
+    },
+    {
+      "uuid": "cf806051-b954-4bef-ae26-2990b73a422e",
+      "title": "Renan et la Bretagne. Promenade à Rosmapamon. Corrie Siohan au bord de la fontaine du verger, 22 juillet 1972"
+    },
+    {
+      "uuid": "a3845ed4-eb4a-46ad-8fd5-8e813c142def",
+      "title": "Réception du 23 mai 1977. Pierre de Boisdeffre, Michel Etcheverry, Annie Jean Guéhenno, Jean Guéhenno"
+    },
+    {
+      "uuid": "e40da4a0-87a7-4f68-a009-81f665028e8f",
+      "title": "Réception Siohan. Discours de Robert Siohan"
+    },
+    {
+      "uuid": "397a89a1-0e3a-47db-b6e9-f0b9f27618ab",
+      "title": "Exposition Ernest Renan, Bibliothèque nationale, 1974. Etienne Dennery, Sophie de Vilmorin, André Malraux et Jacques Lethève"
+    },
+    {
+      "uuid": "ff7cdde7-49d1-4ccb-a0e2-54f751247d52",
+      "title": "Hommage à Jean Pommier. Collège de France, 26 avril 1974"
+    },
+    {
+      "uuid": "34cde6e3-b4f0-49f7-b543-215f55fb083c",
+      "title": "Hôtel de Ville de Paris, 1872"
+    },
+    {
+      "uuid": "9496bc1f-5af2-430e-8a84-c282eb947890",
+      "title": "La Reine Victoria"
+    },
+    {
+      "uuid": "c67a80de-5162-483b-a364-ed98dd328260",
+      "title": "Ernest Renan, assis avec une légère inclinaison du buste vers la gauche"
+    },
+    {
+      "uuid": "edac8e24-e02c-4559-89c7-65d320f0eb90",
+      "title": "Ernest Psichari et Ernest Renan"
+    },
+    {
+      "uuid": "00fdc86c-b6ed-4659-8ac8-0472dc42d0a1",
+      "title": "Ernest Renan en famille à Rosmapamon, 1891"
+    },
+    {
+      "uuid": "342cb84b-aefb-45cd-93f3-2e57d27720a5",
+      "title": "Salon du Collège de France, 1892"
+    },
+    {
+      "uuid": "3e991c49-98a4-499e-b77b-23628fdf9431",
+      "title": "Vue d'Afrique - Paysage rocheux avec personnages"
+    },
+    {
+      "uuid": "40baedb3-4ee0-43f8-bab5-55da57e10a52",
+      "title": "Pose d'un homme vêtu d'un drapé descendant jusqu'aux genoux (vue de face et de plain-pied)"
+    },
+    {
+      "uuid": "290ac473-97e7-4990-be5b-8f9faee51aea",
+      "title": "Meyerbeer"
+    },
+    {
+      "uuid": "f318ca8e-9b06-4fba-9489-f6efe867570a",
+      "title": "Ary Scheffer, \"Deux têtes d'enfants\""
+    },
+    {
+      "uuid": "68858a56-cab2-452f-a0e5-827b143fb7e1",
+      "title": "Album de photographies de Cornélia Marjolin, de soldats et infirmières anonymes, guerre de 1870. Soldat"
+    },
+    {
+      "uuid": "00f04e02-a0ab-4527-a333-dcfd8391f79d",
+      "title": "Tasse à déjeuner et sous-tasse"
+    },
+    {
+      "uuid": "bd267969-4267-4365-9557-a8fddd2f49ad",
+      "title": "Etude d'un couple"
+    },
+    {
+      "uuid": "b287023d-4a42-436d-9651-dfa98516e6d7",
+      "title": "Portrait de George Sand"
+    },
+    {
+      "uuid": "0760e7db-309d-43e0-939f-80cb0883815f",
+      "title": "Portrait de Jules Sandeau"
+    },
+    {
+      "uuid": "e4e47b73-e6fa-465b-9783-82020188b5df",
+      "title": "Alfred de Musset"
+    },
+    {
+      "uuid": "2fb876c7-2577-4d84-95a6-f9f2c1f94ce5",
+      "title": "Mort de Gaston de Foix à la bataille de Ravenne, le 11 avril 1512"
+    },
+    {
+      "uuid": "2a9ea083-56f0-4380-a830-f5f6bdac9de4",
+      "title": "Portrait d'Alfred de Vigny"
+    },
+    {
+      "uuid": "21ebcb35-b3ba-4a58-9d05-3e293e280c98",
+      "title": "Etude de trois figures drapées à l'antique (Paris et Hélène)"
+    },
+    {
+      "uuid": "e6a5f1ee-0f9a-4597-aae1-0289b3535c88",
+      "title": "Etude de personnage dans un paysage"
+    },
+    {
+      "uuid": "f825a009-d510-46d9-9d0e-61ed2ef748f3",
+      "title": "Etude de personnages dont l'un est ailé"
+    },
+    {
+      "uuid": "dde49c13-0f61-491f-9c5a-2468ec9b3e7d",
+      "title": "Portrait de Marie Dorval"
+    },
+    {
+      "uuid": "924b48bf-fa8a-44f4-a47f-618773d6abbc",
+      "title": "Portrait de Maurice Sand en officier de la garde nationale"
+    },
+    {
+      "uuid": "1d14eb57-08d1-477d-92d4-50e0714a1e79",
+      "title": "Bague en argent doré et grenats"
+    },
+    {
+      "uuid": "1fb07b67-95f8-4c0e-b625-bd989063dbcc",
+      "title": "Bracelet aux fleurs d'émail"
+    },
+    {
+      "uuid": "ec394620-07aa-4f30-90e5-af89239fe2f0",
+      "title": "Montre"
+    },
+    {
+      "uuid": "3db858ab-d0fd-4ceb-84b9-80db89479cd9",
+      "title": "Portrait d'Aurore de Kœnigsmark"
+    },
+    {
+      "uuid": "b550b0c2-b0b2-4096-9281-5554e638cbdd",
+      "title": "Bonbonnière"
+    },
+    {
+      "uuid": "53125bef-6b23-4669-8df0-f6a7135126e8",
+      "title": "Arrestation de Charlotte Corday"
+    },
+    {
+      "uuid": "ab53459b-51a0-45dc-a9ac-5ca668a4c12f",
+      "title": "Plume"
+    },
+    {
+      "uuid": "cdf9ff14-5f64-4145-b662-88aa19a9ee77",
+      "title": "Croix de l'ordre des Saints-Maurice-et-Lazare"
+    },
+    {
+      "uuid": "93660dda-a353-49fa-8db9-0f80a8f94995",
+      "title": "Portrait de Saint-Amand Bazard"
+    },
+    {
+      "uuid": "7a45678d-c5d6-4705-afed-e11f36ee3f2f",
+      "title": "Delphine Gay"
+    },
+    {
+      "uuid": "10154bf9-6201-44d5-8d73-4a27c5f417c9",
+      "title": "L'Etna"
+    },
+    {
+      "uuid": "1ad97470-92ab-4a8e-be90-eb05a1083033",
+      "title": "Portrait de Mélingue dans le rôle de D'Artagnan"
+    },
+    {
+      "uuid": "c0c33fbb-d737-4bdf-9a41-57b2cc1e7b02",
+      "title": "Cœur breton"
+    },
+    {
+      "uuid": "4208e095-3ecc-45e1-bdce-96a01a380e15",
+      "title": "La Cenci, portrait de Beatrice Cenci"
+    },
+    {
+      "uuid": "4104446a-f817-48a8-8fb3-3fd7d3e88226",
+      "title": "Femme accoudée à sa porte observant son enfant"
+    },
+    {
+      "uuid": "c25f2e59-ee71-4fa6-ae92-0083f12281f9",
+      "title": "Soucoupe"
+    },
+    {
+      "uuid": "f083c667-2313-4c77-9f7c-47b0a18a7566",
+      "title": "Pius II. pont. catharinam senem."
+    },
+    {
+      "uuid": "abac64cc-6ac4-43ce-95bf-4dee8df859aa",
+      "title": "Ensemble de pièces ayant appartenu à Ernest Psichari (un chronomètre, six boutons de cuivre, deux boutons, une pièce de monnaie)"
+    },
+    {
+      "uuid": "35e3a31c-2f6f-4c62-a5fc-a0ce92cb1bf5",
+      "title": "Poupée de Java"
+    },
+    {
+      "uuid": "12529bff-4e71-4229-82a4-d90043165c11",
+      "title": "Echiquier pliant"
+    },
+    {
+      "uuid": "cd46cf49-9f8c-4e8d-b977-f53210d44cc2",
+      "title": "Fauteuil à haut dossier droit dit hollandais ou néo-Louis XIII"
+    },
+    {
+      "uuid": "6ad1e28a-c59f-4bb0-8bf9-3fbdac3eb22c",
+      "title": "Assiette en porcelaine de Chine"
+    },
+    {
+      "uuid": "89b39deb-fefc-4c38-a5e4-966ec1d63902",
+      "title": "Planche de motifs variés"
+    },
+    {
+      "uuid": "b0b5f1c3-ba95-4de2-9482-2bf5134175b9",
+      "title": "La convalescence d'une mère"
+    },
+    {
+      "uuid": "59b3eed5-9527-4f3d-bd46-524a34a92b65",
+      "title": "Etude d'objets mobiliers : panier"
+    },
+    {
+      "uuid": "3eadb8ad-3f9f-468f-b075-e7ea003e871d",
+      "title": "Rachel"
+    },
+    {
+      "uuid": "b22630e2-4ec7-4a8a-9874-ed5c95aa8f0b",
+      "title": "Femme couronnée tenant un crâne"
+    },
+    {
+      "uuid": "4c191c3a-3313-41e5-b3d1-b99dab32b865",
+      "title": "Femme nue, assise de trois-quart dos"
+    },
+    {
+      "uuid": "db342629-6f44-4e74-a7b4-10ac0350b1af",
+      "title": "Etude pour le portrait de Madame Jules-François Dietz n°1"
+    },
+    {
+      "uuid": "27ffd20b-0fd3-4602-aa01-302001ab8510",
+      "title": "Album de dessins et de souvenirs de voyage"
+    },
+    {
+      "uuid": "467c6dc1-7084-417d-8e47-1eb191564b14",
+      "title": "Tasse à thé"
+    },
+    {
+      "uuid": "1d6a3a26-1bf5-433b-b21f-331653dae053",
+      "title": "Petite boite en forme de base de colonne surmontée d'un vase"
+    },
+    {
+      "uuid": "cd92e3eb-87bf-43bf-935e-86d156b96272",
+      "title": "Secrétaire à cylindre"
+    },
+    {
+      "uuid": "11b22d4f-ef06-4144-a8a0-33eb81e821da",
+      "title": "Déjeuner de Sèvres"
+    },
+    {
+      "uuid": "a000ee4a-542f-4b75-9f7b-a0cb74f561fb",
+      "title": "Bol à thé de la Compagnie des Indes"
+    },
+    {
+      "uuid": "334e3da8-cf28-42eb-ba59-e98b93c28874",
+      "title": "Seau rafraichissoir"
+    },
+    {
+      "uuid": "9ecddddb-4d83-431d-97d3-cdb80ce3f331",
+      "title": "Recueil Golfe Juan 1885"
+    },
+    {
+      "uuid": "016cb77e-02e2-457d-83c0-a10a8591108e",
+      "title": "Bouton en Wedgwood"
+    },
+    {
+      "uuid": "d27a846e-22de-4c90-b9b8-71e853eca2cf",
+      "title": "Portrait de Jacques Chazot dansant"
+    },
+    {
+      "uuid": "15ff4e17-ef0c-4980-916e-39564707384b",
+      "title": "Portrait en pied de Sarah Bernhardt dans l'Aiglon"
+    },
+    {
+      "uuid": "3b67f603-33b3-47e4-a525-645a97c485b2",
+      "title": "Couvercle de bonbonnière à décor historié et floral"
+    },
+    {
+      "uuid": "6fda5ec2-615c-4998-86a0-292ecd24b550",
+      "title": "Boucle de soulier (paire)"
+    },
+    {
+      "uuid": "6788bf35-defe-43ca-a517-91f92e5ebdb7",
+      "title": "Bouton de manchette (d'une paire)"
+    },
+    {
+      "uuid": "1ecf8f25-bd52-4e42-9355-a7a39a267757",
+      "title": "Etude de femme en buste"
+    },
+    {
+      "uuid": "1d6210c4-f653-40a5-a6c9-44bf10bda946",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "43ff4556-b16a-4910-8fc1-a064d3a9db02",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "62b2d549-24ff-457a-b8a4-7b7d73b44379",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "158c1bf7-c500-40e7-b065-72f842c068ef",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "659d2f31-46ba-4e0f-8874-cddc22eff275",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "4389b4c5-4b6c-44b2-a866-6c3a1a8084a8",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "98fcc1b4-1994-4fcc-bad5-5ab69fa77443",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "5f9fa2dc-3da4-458e-8e3c-19f369a2786d",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "276b0bf0-a6bf-4119-b47c-f102e0ccf7d8",
+      "title": "Pompeies : Casa del Fauno"
+    },
+    {
+      "uuid": "c0c68511-170a-4ec3-8987-4df783d52307",
+      "title": "Pompeies : Femme de face tenant un plateau"
+    },
+    {
+      "uuid": "66a27ead-d92b-435e-ac76-c2f21f4a3de6",
+      "title": "Pompeies : Enfant chevauchant un centaure"
+    },
+    {
+      "uuid": "f4d13164-edf4-475d-bb07-1b5d12d73a82",
+      "title": "Illustrations pour Servitude et grandeur militaires d'Alfred de Vigny"
+    },
+    {
+      "uuid": "3ae32158-daa3-4ac6-a12c-e3c96c529446",
+      "title": "Vue de Venise (48)"
+    },
+    {
+      "uuid": "996b0e2d-5617-43bc-b0fc-c80fc64ed05f",
+      "title": "Palazzo Widmann. - Venezia. (111)"
+    },
+    {
+      "uuid": "5ce8e755-fc29-45ec-af51-d06ec1af524b",
+      "title": "Pauline Viardot dans Orphée"
+    },
+    {
+      "uuid": "bb4971be-cd32-4e5f-b586-8d5775f64df4",
+      "title": "Ernest Renan, debout"
+    },
+    {
+      "uuid": "ff305a27-6079-490c-9707-811eb3c6b7a0",
+      "title": "Ernest Renan, portrait pris de 3/4 sur la gauche"
+    },
+    {
+      "uuid": "53175dc8-3f52-4790-b8a8-1af722516879",
+      "title": "Henri Renan, debout et pris de 3/4 sur la droite"
+    },
+    {
+      "uuid": "61a7f445-5e54-48b9-b6e2-09fa68db5b72",
+      "title": "Sophie Berthelot et ses enfants: André, Hélène,Camille, Daniel, Philippe"
+    },
+    {
+      "uuid": "7d7218c7-0ecf-49e3-9ab1-3bd277a828f8",
+      "title": "Cornélie Renan"
+    },
+    {
+      "uuid": "8bffa642-e4fb-4a41-8108-f3473c951f98",
+      "title": "Noémi Renan, enfant, portrait pris de 3/4 sur la gauche"
+    },
+    {
+      "uuid": "938dc387-e152-4025-92c1-d6e39a8651f4",
+      "title": "Horace Vernet"
+    },
+    {
+      "uuid": "a57be17f-1eed-4fd0-aa15-8b917bcf09a4",
+      "title": "Sainte Beuve"
+    },
+    {
+      "uuid": "87093e61-2b7a-478d-9425-0d0813f59ad8",
+      "title": "Garibaldi"
+    },
+    {
+      "uuid": "ded6063f-f048-4900-bf60-303e4de48fce",
+      "title": "Madame la Princesse Marcelline Czartoryska"
+    },
+    {
+      "uuid": "cb8259a4-b652-45e3-b1da-ef22fb161ca7",
+      "title": "Famille d'Orléans : Duc de Chartres en uniforme militaire"
+    },
+    {
+      "uuid": "952f7b3d-152e-46c3-b5d4-8f1be18b5276",
+      "title": "Atelier d''Ary Scheffer, 16 rue Chaptal, Paris 9ème"
+    },
+    {
+      "uuid": "3fed498e-80a1-4f3e-bda7-e29ea1b4da1b",
+      "title": "Vue de la ville de Dordrecht"
+    },
+    {
+      "uuid": "981a5510-1b58-4bf8-9feb-19457ab24b4f",
+      "title": "Menthon Saint Bernard: Renan lut sur ce balcon les Souvenirs à la famille Taine"
+    },
+    {
+      "uuid": "b1f2df24-e577-4b49-a3e8-9e7575537a4f",
+      "title": "Larmor. Pleubian"
+    },
+    {
+      "uuid": "eba8503c-36a4-4f74-b790-ea3c88ae1d92",
+      "title": "Inauguration du musée Renan. Mr Jean Verrier, Inspecteur général des Monuments historiques, prononçant son discours, 20 juillet 1947"
+    },
+    {
+      "uuid": "d9f9212b-7ded-4d51-be5c-a76662000119",
+      "title": "Chambre natale d'Ernest Renan à Tréguier"
+    },
+    {
+      "uuid": "b69e7891-c906-457f-b504-b6388634cc36",
+      "title": "Tréguier. Renan et la Bretagne. Hotel de ville de Tréguier, 22 juillet 1972. Le Dr Fourais, maire de Tréguier lisant son allocution."
+    },
+    {
+      "uuid": "f6a33799-e26c-4b65-8519-e7aac791761a",
+      "title": "Réception du 23 mai 1977. André Dupont-Sommer, Robert Siohan, Mme Dupont-Sommer"
+    },
+    {
+      "uuid": "e88375fb-c376-4935-9050-2ba43ee423e4",
+      "title": "Réception Siohan. Discours de Corrie Siohan"
+    },
+    {
+      "uuid": "f0b61e17-d24d-4c81-a214-6430f2083440",
+      "title": "Exposition Ernest Renan, Bibliothèque nationale, 1974. Sophie de Vilmorin, André Malraux, Etienne Dennery"
+    },
+    {
+      "uuid": "3e1b0215-2736-43fd-bf4c-163ec9a8b720",
+      "title": "Salles d'expositions, Exposition Renan, Bibliothèque nationale 1974. Galerie Mazarine"
+    },
+    {
+      "uuid": "713cc917-211b-4d44-9096-557c6282a38b",
+      "title": "Colloque Science et Philosophie 31 mai 1976."
+    },
+    {
+      "uuid": "c5d36eb3-0039-4ef7-8c85-ed8b40d20bc9",
+      "title": "Alfred Tennyson"
+    },
+    {
+      "uuid": "e7273e52-fac4-4b47-b5bd-e541760cf857",
+      "title": "Ary Scheffer, \"La Tentation du Christ\""
+    },
+    {
+      "uuid": "07600c05-4d5d-4a3e-b9e9-9a89f55afd60",
+      "title": "Eve tressant une couronne de fleurs"
+    },
+    {
+      "uuid": "6bf9b891-7801-45e6-8e85-9187b9d9acb4",
+      "title": "Noémi Renan, devant la maison de la rue Chaptal (Maman Renan)"
+    },
+    {
+      "uuid": "cd2c6f57-88e9-486a-9b24-99a4e947fef9",
+      "title": "Salon du Collège de France, 1892"
+    },
+    {
+      "uuid": "1cb7fb42-91f3-41ff-be5f-f301979101fa",
+      "title": "Vue d'Afrique - Paysage rocheux"
+    },
+    {
+      "uuid": "3ff3adec-2556-4e3d-9aa5-cb1c3516a485",
+      "title": "Pose d'un jeune homme de profil"
+    },
+    {
+      "uuid": "17beafae-719d-4e7b-b0ee-05360cf44d9c",
+      "title": "Adélaïde Ristori dans \"Médée\""
+    },
+    {
+      "uuid": "e53ff9fe-1142-4881-a6aa-9391542300cf",
+      "title": "Ary Scheffer, \"Maria Magdalena\""
+    },
+    {
+      "uuid": "5393d811-1216-4b9e-856b-1c1a98cda3d7",
+      "title": "Album de photographies de Cornélia Marjolin, de soldats et infirmières anonymes, guerre de 1870. Soldat blessé"
+    },
+    {
+      "uuid": "a6734cd7-e25d-404a-99d7-1d75cdad6e06",
+      "title": "Tube en verre de lampe à huile"
+    },
+    {
+      "uuid": "8003b1a2-509e-423f-99ef-72962a1fd0c7",
+      "title": "Sarah Bernhardt dans le rôle de \"Mariette\" de François le Champi"
+    },
+    {
+      "uuid": "44998944-24c9-408e-ad14-13ff14edbe37",
+      "title": "Etude de femme drapée"
+    },
+    {
+      "uuid": "eb8af320-4fbb-4f86-b050-696ac7fdb405",
+      "title": "Portrait de Bocage"
+    },
+    {
+      "uuid": "5b5a9012-e6e2-4a55-a471-ea4572709d10",
+      "title": "Portrait de Stendhal en 1840"
+    },
+    {
+      "uuid": "d82cfc91-501f-4ee9-8c42-6fee16912b29",
+      "title": "Portrait de Désiré Raoul Rochette"
+    },
+    {
+      "uuid": "ab6321ef-4893-473a-9e7a-1b2a6c720dd9",
+      "title": "Profil de femme"
+    },
+    {
+      "uuid": "755bb4a2-ceb1-4ae9-b165-0843fb0778d0",
+      "title": "Etude de femme dans un paysage"
+    },
+    {
+      "uuid": "2fb9f300-bb83-4592-928e-b8f14a391df5",
+      "title": "Personnages à l'entrée d'une ville"
+    },
+    {
+      "uuid": "83ba148c-b46c-43f0-b5f7-b98909d8605e",
+      "title": "Etude de personnages enlacés"
+    },
+    {
+      "uuid": "e09c6cb8-63e3-493c-83eb-37e39fbcf43c",
+      "title": "Portrait d'Alfred de Vigny"
+    },
+    {
+      "uuid": "1504909e-db2d-410e-9d48-2af859fe66bc",
+      "title": "Portrait de Sophie Delaborde"
+    },
+    {
+      "uuid": "1bf713b5-b3ba-491b-b950-59850342f22a",
+      "title": "Bague avec intaille antique"
+    },
+    {
+      "uuid": "cd7e51eb-ca64-4666-a107-fd57299f5f95",
+      "title": "Bague à décor d'émail"
+    },
+    {
+      "uuid": "35c0f20e-1142-4270-b204-ea54ab9a4cf8",
+      "title": "Broche avec corail et diamant"
+    },
+    {
+      "uuid": "7abdd8ee-6de8-478a-93f9-2f4938688b9a",
+      "title": "Vue de Nohant"
+    },
+    {
+      "uuid": "e97b0057-27e2-4aff-a1e6-f53c45067796",
+      "title": "Portrait d'Adélaïde Rousseau-Scheffer"
+    },
+    {
+      "uuid": "2921225d-c69e-4559-8e28-5b5993366f76",
+      "title": "Mouchoir brodé"
+    },
+    {
+      "uuid": "77d8f655-466f-4225-a7d8-d4ba815258a3",
+      "title": "Décoration d'officier de la Légion d'honneur époque Restauration"
+    },
+    {
+      "uuid": "3685b5fd-c46a-4e74-a161-ede11394f653",
+      "title": "Portrait d'Adélaïde Ristori"
+    },
+    {
+      "uuid": "2a4639b5-5022-4615-b013-fc666f83d230",
+      "title": "Paysage"
+    },
+    {
+      "uuid": "4a349941-0189-4710-a590-b3cd910748fc",
+      "title": "Buste de mademoiselle Michel, épouse Mention (1794-1864)"
+    },
+    {
+      "uuid": "bf8c6522-d00c-4795-bcfa-021306f87fa0",
+      "title": "Portrait de Mélingue, en redingote"
+    },
+    {
+      "uuid": "bc1b8c9a-368e-45e3-be2d-dced75678347",
+      "title": "Broche ronde avec motif d'hirondelle"
+    },
+    {
+      "uuid": "12b471e7-bd61-4de6-97a9-7a9184e24a5f",
+      "title": "La Joconde"
+    },
+    {
+      "uuid": "686cfd06-3952-4d40-9a30-536234d3e708",
+      "title": "Portrait de Monsieur Martin"
+    },
+    {
+      "uuid": "5b11d530-835a-4ce1-839a-d5525d158974",
+      "title": "Etude de costume féminin"
+    },
+    {
+      "uuid": "c740a927-4b58-4af8-8457-e7e64f22de7f",
+      "title": "Etude de costume et de coiffe (Capri)"
+    },
+    {
+      "uuid": "8394fb82-5543-4320-9803-1c5496e0b7cb",
+      "title": "Pius cum ancon. expeditione in turcos acceleraret"
+    },
+    {
+      "uuid": "ca3b13e0-f6be-4b98-8c30-072972a8a0c1",
+      "title": "Feuille de métal en forme de cœur"
+    },
+    {
+      "uuid": "35a8b2ac-4d10-4984-add3-929fb7240966",
+      "title": "Poupée de Java"
+    },
+    {
+      "uuid": "f02fd471-e72a-4247-98d4-245580d593c7",
+      "title": "Carton à dessins \"Ary Scheffer\""
+    },
+    {
+      "uuid": "b2195c9d-fd88-4d00-9586-352554ead38b",
+      "title": "Fauteuil à haut dossier droit néo-Louis XIII"
+    },
+    {
+      "uuid": "f64d0296-ff1b-466d-a3ff-8e5ac2c532e0",
+      "title": "Soucoupe"
+    }
+  ],
+  "errors": []
+}

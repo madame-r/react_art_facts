@@ -1,0 +1,782 @@
+{
+  "museumCode": "12",
+  "museumName": "Maison de Victor Hugo",
+  "date": "2025-08-20T16:10:10.641Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "7fb814a9-a576-4aa3-ba47-c761fd63d4c9",
+      "title": "Vision - ode dixième"
+    },
+    {
+      "uuid": "c5a3ca2a-325a-4a62-a3ce-b422b4b80a1c",
+      "title": "Epitaphe"
+    },
+    {
+      "uuid": "645c05d0-6da9-465a-83a4-c40f277ea577",
+      "title": "Le Pas d'armes du roi Jean"
+    },
+    {
+      "uuid": "2c6b58ab-666f-4cd0-ae9e-831f5ad3881d",
+      "title": "Album Asplet folio 36, photographie du proscrit Rondeau"
+    },
+    {
+      "uuid": "94159e81-224d-4897-b08c-88ee316eef56",
+      "title": "Album Asplet folio 42, le proscrit F.Taféry avec dédicace à Philippe Asplet"
+    },
+    {
+      "uuid": "d2729997-eed4-4b8b-a610-c41a96741123",
+      "title": "Album Asplet folio 56, le proscrit hongrois Téléki"
+    },
+    {
+      "uuid": "c2bae7c0-1529-429b-a982-bb627900bbc6",
+      "title": "La Fiancée du timbalier"
+    },
+    {
+      "uuid": "a71b8a3e-17de-4b8f-8362-a48488f0d0a1",
+      "title": "Un Chant de fête de Néron"
+    },
+    {
+      "uuid": "a3303060-5f1f-4a0a-b199-1aca8e084c12",
+      "title": "La Légende de la nonne"
+    },
+    {
+      "uuid": "603eec4f-47fd-4ca7-9762-03551c0ee1ff",
+      "title": "Album Asplet folio 17, photographie d'un fils du proscrit Beauvais"
+    },
+    {
+      "uuid": "6eac8c55-8bff-43a3-9356-2824fcb2021d",
+      "title": "Album Asplet folio 31, le proscrit Charles Granger"
+    },
+    {
+      "uuid": "4bbcb2b5-b0bd-440f-a054-aee2d03a93aa",
+      "title": "Album Asplet folio 37, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "96ba2caa-7432-4522-98f5-45e3002e542d",
+      "title": "Album Asplet folio 42, photographie du proscrit F.Taféry"
+    },
+    {
+      "uuid": "22655677-eac9-4b62-a22a-8a9c50cdad60",
+      "title": "Album Asplet folio 56, photographie de Sandor Téléki"
+    },
+    {
+      "uuid": "3f424a35-29aa-4bbd-8d6e-fd07e91c9422",
+      "title": "\"Jersey-La Jetée 1853\""
+    },
+    {
+      "uuid": "cabce2e3-dacf-4df3-8d82-820f6a12612d",
+      "title": "La Ronde de Sabbat"
+    },
+    {
+      "uuid": "17d419a8-0efb-4cf5-b5d8-e97d84f165ea",
+      "title": "La Demoiselle"
+    },
+    {
+      "uuid": "3f5c3d03-1bfe-4285-a5e6-bc6bb14985ed",
+      "title": "Ensemble d'études pour les vignettes de titre du recueil \"Odes et Ballades\" de l'Edition Nationale"
+    },
+    {
+      "uuid": "1fb65677-7a2b-4b7a-bc4c-f45dc05eb34e",
+      "title": "Album Asplet folio 14, groupe de proscrits"
+    },
+    {
+      "uuid": "61e6eccf-6e00-4072-8e0a-0cfec77d81b6",
+      "title": "Album Asplet folio 19, un groupe de proscrits"
+    },
+    {
+      "uuid": "fd05aac0-7fe3-4dd1-8ecb-131bccc4b29c",
+      "title": "La famille Hugo à Jersey"
+    },
+    {
+      "uuid": "21551ea9-a71d-4fd8-9088-96824e91d5d4",
+      "title": "Album Asplet folio 31, photographie du proscrit Charles Granger"
+    },
+    {
+      "uuid": "5013048b-916c-4e16-988e-5d0d737271e0",
+      "title": "Album Asplet folio 37, photographie de François-Victor Hugo"
+    },
+    {
+      "uuid": "a53a6991-07ae-49a9-8b56-5a07411327bf",
+      "title": "Album Asplet folio 57, photographie d'un proscrit"
+    },
+    {
+      "uuid": "db4de8e9-bee1-4079-8a1e-9e1d750c0a52",
+      "title": "Buonaparte - ode onzième"
+    },
+    {
+      "uuid": "d922c3f8-d527-47b5-abdc-d05572d85954",
+      "title": "La Demoiselle"
+    },
+    {
+      "uuid": "f5827ad9-cf29-437a-9171-c7f2182bf5b6",
+      "title": "Album Asplet folio 20, proscrit anonyme"
+    },
+    {
+      "uuid": "4c82768e-78a9-4485-a50a-f41c851454d6",
+      "title": "Album Asplet folio 32, le proscrit Lejeune"
+    },
+    {
+      "uuid": "46b319ba-e341-40bb-bb3e-9e4120f34f7f",
+      "title": "Album Asplet folio 38, le proscrit Jégo avec dédicace à Philippe Asplet"
+    },
+    {
+      "uuid": "89a84bdb-c65c-4aac-9c8b-d58a72dcc321",
+      "title": "Le poète"
+    },
+    {
+      "uuid": "d24d91a9-16f7-41f4-b66d-cd64f41d5005",
+      "title": "A mon ami S. B."
+    },
+    {
+      "uuid": "be19adf2-1690-42ef-9b61-52a87cd8c6bb",
+      "title": "Album Asplet folio 14, photographie d'un groupe de proscrits"
+    },
+    {
+      "uuid": "8ab42179-9595-4e13-8424-fa982cd6de68",
+      "title": "Album Asplet folio 21, proscrits hongrois et italien"
+    },
+    {
+      "uuid": "fd4cdc90-9d78-49a4-b313-81c9cfa5165d",
+      "title": "Album Asplet folio 32, photographie du proscrit Lejeune"
+    },
+    {
+      "uuid": "69855762-98a0-4ca4-8af1-20d05888a3d2",
+      "title": "Album Asplet folio 38, photographie du citoyen proscrit Jégo"
+    },
+    {
+      "uuid": "6d9d8a36-22ea-47ba-a63a-c3a75fd88e67",
+      "title": "Album Asplet folio 48, le proscrit Dr Gornet"
+    },
+    {
+      "uuid": "4090adad-3801-43b9-9f98-f13bf1927670",
+      "title": "Album Asplet folio 58 verso, dédicace de Claude Durand à Philippe Asplet"
+    },
+    {
+      "uuid": "0e9773b2-d0fa-4352-bd2e-0de009c7fe74",
+      "title": "La Lyre et la harpe"
+    },
+    {
+      "uuid": "4d024548-d298-49bf-9e7d-28bded4b30b8",
+      "title": "Epitaphe"
+    },
+    {
+      "uuid": "67b9f59e-bf6d-49a5-b748-9c5d46309652",
+      "title": "Album Asplet folio 33, le proscrit le Dr Geneitet et sa fille"
+    },
+    {
+      "uuid": "46b2c892-2d19-4f8f-a220-8392301a55f7",
+      "title": "Album Asplet folio 39, le proscrit Roomilhac et dédicace à Philippe Asplet"
+    },
+    {
+      "uuid": "b763d025-a469-4557-85d4-be55c3c29ce4",
+      "title": "Album Asplet folio 48, photographie du proscrit le Dr Gornet"
+    },
+    {
+      "uuid": "0864fc89-3868-474b-8199-52008f50d72d",
+      "title": "Esmeralda passant la Seine pendant l'attaque de Notre-Dame de Paris"
+    },
+    {
+      "uuid": "2891dbf9-60e1-47cd-9df5-61fba86bf9f4",
+      "title": "La Vendée"
+    },
+    {
+      "uuid": "b1b95965-8834-4110-8b01-36af3c975305",
+      "title": "Moïse sur le Nil"
+    },
+    {
+      "uuid": "a9e5ea49-6ec6-439a-9712-b3096b9b4715",
+      "title": "A un passant"
+    },
+    {
+      "uuid": "396e5039-757b-4405-bfb2-e53fd0be6ed9",
+      "title": "Album Asplet folio 16, photographie de la famille \"Colfavru\""
+    },
+    {
+      "uuid": "f5ed7695-1044-441f-9dd0-91fb4713d981",
+      "title": "Album Asplet folio 39, photographie du proscrit Roomilhac"
+    },
+    {
+      "uuid": "b2a1c009-c75a-485c-82e2-a91065b66182",
+      "title": "Album Asplet folio 49, Auguste Vacquerie"
+    },
+    {
+      "uuid": "f72512fa-b511-4cee-8bac-70b40e0f8dc5",
+      "title": "La Ronde de Sabbat"
+    },
+    {
+      "uuid": "98ae5496-4afa-40df-98f0-917addbcd173",
+      "title": "Le Dévouement"
+    },
+    {
+      "uuid": "be04cb37-5420-42ab-be89-28ed616bd8d9",
+      "title": "Jehovah - ode dix huitième"
+    },
+    {
+      "uuid": "b8237bf8-9b7f-4bea-8b45-8b9bb07dcb83",
+      "title": "Album Asplet folio 16, photographie isolée de la famille \"Colfavru\""
+    },
+    {
+      "uuid": "ba093030-f8eb-4b1c-998e-0ee68fa5b16b",
+      "title": "Album Asplet folio 25, le proscrit Heurtebise"
+    },
+    {
+      "uuid": "a39d80cc-d200-4b6d-8210-cc960c13484f",
+      "title": "Album Asplet folio 40, un proscrit anonyme"
+    },
+    {
+      "uuid": "e6b37867-fc40-485f-8498-f70f7b9ec96b",
+      "title": "Album Asplet folio 49, autoportrait d'Auguste Vacquerie"
+    },
+    {
+      "uuid": "3c058560-22a7-4058-b7f6-6a10f3cdbaaa",
+      "title": "Carte de la Sicile, de la grande Grèce et des pays environnants, de Léopoldine"
+    },
+    {
+      "uuid": "2f483491-ab82-4945-babb-535b91714a64",
+      "title": "Les Vierges de Verdun - Ode troisème"
+    },
+    {
+      "uuid": "08bad9e0-1b57-429b-bd90-d75c3bdff2ba",
+      "title": "A l'Académie des Jeux Floraux"
+    },
+    {
+      "uuid": "2419ef12-1c64-4fa0-b4bb-95483cf3d7f3",
+      "title": "Le Sylphe"
+    },
+    {
+      "uuid": "0dfa600f-2fdb-47c9-991e-76b67a881f27",
+      "title": "Album Asplet folio 25, photographie du proscrit Heurtebise"
+    },
+    {
+      "uuid": "c1847c6a-c186-419b-8243-d412776e4d78",
+      "title": "Album Asplet folio 40, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "2bebb1bd-2c66-41b7-b3fa-f0a1d29a7f54",
+      "title": "Album Asplet folio 50, Victor Hugo et le Général Meszaros devant Marine Terrace"
+    },
+    {
+      "uuid": "beb9fd1e-09c4-4d8a-82d6-349ed0acc79e",
+      "title": "Album Asplet folio 52, le proscrit Pierre Leroux"
+    },
+    {
+      "uuid": "e420e19f-6f38-4e5b-8f63-7392da0c01ba",
+      "title": "Quiberon - Ode quatrième"
+    },
+    {
+      "uuid": "c1d33226-0f39-4006-8c60-654d404c01cd",
+      "title": "A l'Académie des Jeux Floraux"
+    },
+    {
+      "uuid": "b19afb0f-c2c7-4b64-a608-beb86018964c",
+      "title": "La Grand-mère"
+    },
+    {
+      "uuid": "cdb8c93b-c2f7-4c35-8062-aee71d2bc343",
+      "title": "Album Asplet folio 18, photographie du proscrit Pianciani (?)"
+    },
+    {
+      "uuid": "7bef7d84-899f-4b0d-9b8c-83f01151f790",
+      "title": "Album Asplet folio 26, le proscrit hongrois Téléki"
+    },
+    {
+      "uuid": "8bd7f1a5-7431-42b7-9ec5-aa0b1f2e62e4",
+      "title": "Album Asplet folio 24, photographie du proscrit Cauvet"
+    },
+    {
+      "uuid": "8a374172-5810-4a46-aeca-50552a3aafb6",
+      "title": "Album Asplet folio 35, proscrit anonyme"
+    },
+    {
+      "uuid": "ee5f2a50-ad94-48cb-8ff4-931bdc008724",
+      "title": "Album Asplet folio 41, signataires du Dîner d'adieu"
+    },
+    {
+      "uuid": "a8508922-2589-47f9-9974-ad9787c383ac",
+      "title": "Album Asplet folio 50, photographie de Victor Hugo et du Général hongrois Meszaros"
+    },
+    {
+      "uuid": "19edca25-32b1-445c-8dd1-cec40e937da8",
+      "title": "Album Asplet folio 54, le proscrit Xavier Durrieu"
+    },
+    {
+      "uuid": "ad264919-a08f-4fdc-928d-21f07b466f47",
+      "title": "Louis XVII"
+    },
+    {
+      "uuid": "5e5ad986-63c5-42ca-9d2e-7de74a8c2da3",
+      "title": "Le Génie"
+    },
+    {
+      "uuid": "af3112dd-a693-4010-8cb6-af4ed89d990b",
+      "title": "La Fiancée du timbalier"
+    },
+    {
+      "uuid": "e8397289-5d74-4b72-a5b7-1e08e996f36b",
+      "title": "Album Asplet folio 11, un proscrit anonyme"
+    },
+    {
+      "uuid": "e275650b-f150-46a0-9173-eb818409134d",
+      "title": "Album Asplet folio 19, les frères \"Goufey\""
+    },
+    {
+      "uuid": "529b4297-14db-4ab9-8982-21a4eb7687df",
+      "title": "Album Asplet folio 26, photographie du proscrit hongrois Sandor Téléki"
+    },
+    {
+      "uuid": "96859a34-f237-4cf6-b092-8651fc2162e1",
+      "title": "Album Asplet folio 24, photographie du proscrit Cauvet"
+    },
+    {
+      "uuid": "0c135259-6da6-4e91-b3ea-abb815d1b190",
+      "title": "Album Asplet folio 35, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "ab6a9557-fa57-4c37-97cc-5b236a18a147",
+      "title": "Album Asplet folio 51, Victor Hugo"
+    },
+    {
+      "uuid": "bfcaa42d-f5db-4ea2-8157-668ee84a5f00",
+      "title": "Album Asplet folio 54, photographie du proscrit Xavier Durrieu"
+    },
+    {
+      "uuid": "5b421373-e94e-4da5-a174-462b8a824756",
+      "title": "Le Rétablissement de la statue de Henri IV"
+    },
+    {
+      "uuid": "d9a8c56e-8f61-4ce4-94fd-e2c5b7ca3111",
+      "title": "La Fille  d'Otaïti"
+    },
+    {
+      "uuid": "43eaaaae-20f6-41d3-a51a-4675626ed117",
+      "title": "La Mêlée - Ballade septième"
+    },
+    {
+      "uuid": "7318fb0d-f068-4bcb-8ccb-a77e49b0992f",
+      "title": "Album Asplet folio 12, une famille de proscrits"
+    },
+    {
+      "uuid": "a2f14022-1e0d-4e9f-b0e9-60c34d75742d",
+      "title": "Album Asplet folio 20, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "cc40f786-d2d1-430b-9132-c0753c0ba707",
+      "title": "Album Asplet folio 27, \"Charles Hugo\""
+    },
+    {
+      "uuid": "f405fe8a-2110-41de-b02f-6d34cb856b8c",
+      "title": "Album Asplet folio 36, le proscrit A.Rondeau"
+    },
+    {
+      "uuid": "261c02a4-c8cb-4cea-b555-b5f5f31cb159",
+      "title": "Album Asplet folio 44, les proscrits Gornet et Vincent avec dédicaces à Philippe Asplet"
+    },
+    {
+      "uuid": "ad811412-ccaa-4c70-a403-8f9e279a9aa9",
+      "title": "Album Asplet folio 51, photographie de Victor Hugo"
+    },
+    {
+      "uuid": "1f9437d6-51f3-4871-95b1-f7be86ef90f6",
+      "title": "Album Asplet folio 54, le proscrit Clément Dulac avec inscription autographe"
+    },
+    {
+      "uuid": "23e50bab-2f8d-4cdd-8927-d4da5db5505d",
+      "title": "Plage à Jersey"
+    },
+    {
+      "uuid": "15701d02-cb58-46bd-8f4e-f2e7fac1ff29",
+      "title": "La Mort du duc de Berry - ode septième"
+    },
+    {
+      "uuid": "078f5b2b-7023-4132-8c8b-94a86b62d6ce",
+      "title": "L'Homme heureux - ode huitième"
+    },
+    {
+      "uuid": "e6b37867-fc40-485f-8498-f70f7b9ec96b",
+      "title": "Album Asplet folio 49, autoportrait d'Auguste Vacquerie"
+    },
+    {
+      "uuid": "3c058560-22a7-4058-b7f6-6a10f3cdbaaa",
+      "title": "Carte de la Sicile, de la grande Grèce et des pays environnants, de Léopoldine"
+    },
+    {
+      "uuid": "f72512fa-b511-4cee-8bac-70b40e0f8dc5",
+      "title": "La Ronde de Sabbat"
+    },
+    {
+      "uuid": "98ae5496-4afa-40df-98f0-917addbcd173",
+      "title": "Le Dévouement"
+    },
+    {
+      "uuid": "be04cb37-5420-42ab-be89-28ed616bd8d9",
+      "title": "Jehovah - ode dix huitième"
+    },
+    {
+      "uuid": "0dfa600f-2fdb-47c9-991e-76b67a881f27",
+      "title": "Album Asplet folio 25, photographie du proscrit Heurtebise"
+    },
+    {
+      "uuid": "c1847c6a-c186-419b-8243-d412776e4d78",
+      "title": "Album Asplet folio 40, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "2bebb1bd-2c66-41b7-b3fa-f0a1d29a7f54",
+      "title": "Album Asplet folio 50, Victor Hugo et le Général Meszaros devant Marine Terrace"
+    },
+    {
+      "uuid": "beb9fd1e-09c4-4d8a-82d6-349ed0acc79e",
+      "title": "Album Asplet folio 52, le proscrit Pierre Leroux"
+    },
+    {
+      "uuid": "2f483491-ab82-4945-babb-535b91714a64",
+      "title": "Les Vierges de Verdun - Ode troisème"
+    },
+    {
+      "uuid": "08bad9e0-1b57-429b-bd90-d75c3bdff2ba",
+      "title": "A l'Académie des Jeux Floraux"
+    },
+    {
+      "uuid": "2419ef12-1c64-4fa0-b4bb-95483cf3d7f3",
+      "title": "Le Sylphe"
+    },
+    {
+      "uuid": "cdb8c93b-c2f7-4c35-8062-aee71d2bc343",
+      "title": "Album Asplet folio 18, photographie du proscrit Pianciani (?)"
+    },
+    {
+      "uuid": "7bef7d84-899f-4b0d-9b8c-83f01151f790",
+      "title": "Album Asplet folio 26, le proscrit hongrois Téléki"
+    },
+    {
+      "uuid": "8bd7f1a5-7431-42b7-9ec5-aa0b1f2e62e4",
+      "title": "Album Asplet folio 24, photographie du proscrit Cauvet"
+    },
+    {
+      "uuid": "8a374172-5810-4a46-aeca-50552a3aafb6",
+      "title": "Album Asplet folio 35, proscrit anonyme"
+    },
+    {
+      "uuid": "ee5f2a50-ad94-48cb-8ff4-931bdc008724",
+      "title": "Album Asplet folio 41, signataires du Dîner d'adieu"
+    },
+    {
+      "uuid": "a8508922-2589-47f9-9974-ad9787c383ac",
+      "title": "Album Asplet folio 50, photographie de Victor Hugo et du Général hongrois Meszaros"
+    },
+    {
+      "uuid": "19edca25-32b1-445c-8dd1-cec40e937da8",
+      "title": "Album Asplet folio 54, le proscrit Xavier Durrieu"
+    },
+    {
+      "uuid": "e420e19f-6f38-4e5b-8f63-7392da0c01ba",
+      "title": "Quiberon - Ode quatrième"
+    },
+    {
+      "uuid": "c1d33226-0f39-4006-8c60-654d404c01cd",
+      "title": "A l'Académie des Jeux Floraux"
+    },
+    {
+      "uuid": "b19afb0f-c2c7-4b64-a608-beb86018964c",
+      "title": "La Grand-mère"
+    },
+    {
+      "uuid": "e8397289-5d74-4b72-a5b7-1e08e996f36b",
+      "title": "Album Asplet folio 11, un proscrit anonyme"
+    },
+    {
+      "uuid": "e275650b-f150-46a0-9173-eb818409134d",
+      "title": "Album Asplet folio 19, les frères \"Goufey\""
+    },
+    {
+      "uuid": "529b4297-14db-4ab9-8982-21a4eb7687df",
+      "title": "Album Asplet folio 26, photographie du proscrit hongrois Sandor Téléki"
+    },
+    {
+      "uuid": "96859a34-f237-4cf6-b092-8651fc2162e1",
+      "title": "Album Asplet folio 24, photographie du proscrit Cauvet"
+    },
+    {
+      "uuid": "0c135259-6da6-4e91-b3ea-abb815d1b190",
+      "title": "Album Asplet folio 35, photographie d'un proscrit anonyme"
+    },
+    {
+      "uuid": "ab6a9557-fa57-4c37-97cc-5b236a18a147",
+      "title": "Album Asplet folio 51, Victor Hugo"
+    },
+    {
+      "uuid": "bfcaa42d-f5db-4ea2-8157-668ee84a5f00",
+      "title": "Album Asplet folio 54, photographie du proscrit Xavier Durrieu"
+    },
+    {
+      "uuid": "ad264919-a08f-4fdc-928d-21f07b466f47",
+      "title": "Louis XVII"
+    },
+    {
+      "uuid": "5e5ad986-63c5-42ca-9d2e-7de74a8c2da3",
+      "title": "Le Génie"
+    },
+    {
+      "uuid": "af3112dd-a693-4010-8cb6-af4ed89d990b",
+      "title": "La Fiancée du timbalier"
+    },
+    {
+      "uuid": "63ea1c9f-c26d-4d76-8eda-c4d9ffca7ec6",
+      "title": "Le Burg, d'après une photographie d'Auguste Vacquerie"
+    },
+    {
+      "uuid": "515661a6-4a70-4364-a9a3-5861cf502b9a",
+      "title": "\"Auguste Vacquerie dans le rocher des proscrits (La Colette) à Jersey\""
+    },
+    {
+      "uuid": "af85a44a-976b-4d6c-ae1c-4eac9b5cbf39",
+      "title": "''Gamin ? ou gamine ?''"
+    },
+    {
+      "uuid": "661b64e5-8ad9-41be-9e26-b6ffb00db39a",
+      "title": "\"Académie française. Candidat classique malheureux.\""
+    },
+    {
+      "uuid": "905f6ff1-48b9-44bb-b39a-c09db4c960a5",
+      "title": "Femme assise de profil"
+    },
+    {
+      "uuid": "d708b635-e348-43d2-ba87-cbde2a3cf803",
+      "title": "\"Je trouve La Roncière atroce\""
+    },
+    {
+      "uuid": "e15aaaa7-14f3-4374-b9f5-f9eee553a8de",
+      "title": "\"Apollo\""
+    },
+    {
+      "uuid": "536a82f8-0458-4b39-8bee-1a30997fe2f0",
+      "title": "Tête de femme"
+    },
+    {
+      "uuid": "0e789935-0179-4d53-b99a-e1467cf0de3c",
+      "title": "Château au bord d'une rivière"
+    },
+    {
+      "uuid": "eb6a3fd2-cb2d-4a14-a44a-cef391a04746",
+      "title": "La Nuit"
+    },
+    {
+      "uuid": "674039fc-5e54-4c79-804a-8ad0b62f69ce",
+      "title": "Cheval au galop"
+    },
+    {
+      "uuid": "21556b69-945a-44b0-8aeb-0ccf50505b76",
+      "title": "\"Souvenir de Royer-Collard\""
+    },
+    {
+      "uuid": "4533bbb7-af0e-4f04-86ef-32b6a0b979af",
+      "title": "Femme de dos"
+    },
+    {
+      "uuid": "19243a0c-7319-4dd5-abbf-e97cbb5dea06",
+      "title": "Femme nue sous un manteau portant une plume à sa toque"
+    },
+    {
+      "uuid": "47044b10-2e2d-4736-9a4c-ae0441c63878",
+      "title": "\" Sub clara nuda lucerna \""
+    },
+    {
+      "uuid": "4f29edf8-1c3b-43e5-851b-8090e84f1807",
+      "title": "\"Arlon\""
+    },
+    {
+      "uuid": "80dfd917-4248-45bf-aa62-df9964faf89d",
+      "title": "Tête de femme"
+    },
+    {
+      "uuid": "fa49fe31-ca49-4cc1-8aa5-91ca8f06369b",
+      "title": "Ruines et potences"
+    },
+    {
+      "uuid": "aea57598-7949-4d95-8b01-54dc5abcd71c",
+      "title": "Forteresse"
+    },
+    {
+      "uuid": "0a81c422-310c-4588-8b12-5a471d97ad2d",
+      "title": "Paysage"
+    },
+    {
+      "uuid": "016a5c26-63ac-49fe-8c0d-6aeb88107980",
+      "title": "\"Or, le géant avait laissé son soulier sur la montagne\""
+    },
+    {
+      "uuid": "63a3a16d-857f-4e56-9bdb-9be5cab8dc16",
+      "title": "Chemin de ronde d'un château effondré"
+    },
+    {
+      "uuid": "33c992c2-be70-4f8d-920c-a38b4b33b8aa",
+      "title": "Personnage grotesque portant un animal sur son dos"
+    },
+    {
+      "uuid": "848a981e-e85b-460d-b20b-0cd4e08a2773",
+      "title": "Femme aux seins nus, un foulard autour du cou"
+    },
+    {
+      "uuid": "abdc907f-c71f-4cc6-b9e2-90a052df0efd",
+      "title": "Femme assise de face"
+    },
+    {
+      "uuid": "a0f9a5e1-36a7-4efc-b698-0a415d261d15",
+      "title": "Ville flamande"
+    },
+    {
+      "uuid": "b4dc1e97-fca7-400b-9406-4ea66a06c50d",
+      "title": "Leur vie sous terre - Quatrevingt-Treize, 3e partie, livre I, IV"
+    },
+    {
+      "uuid": "23405e8a-f476-4876-bce7-03682ce41cec",
+      "title": "Le sauvetage s'ébauche - Quatrevingt-Treize, 3e partie, livre II, XII"
+    },
+    {
+      "uuid": "0d03448a-d496-4819-95e5-6ba1d88f33ae",
+      "title": "Sauveur - Quatrevingt-Treize, 3e partie, livre IV, XII"
+    },
+    {
+      "uuid": "6ff33357-22b5-48a0-8179-4eb74592c442",
+      "title": "Les votes - Quatrevingt-Treize, 3e partie, livre VII, Chap III"
+    },
+    {
+      "uuid": "989369fe-965e-42a2-bd51-20534eef5239",
+      "title": "Leur vie en guerre - Quatrevingt-Treize, 3e partie, livre I, V"
+    },
+    {
+      "uuid": "510f508c-f1be-4345-82b6-b06dab2eddf2",
+      "title": "Ce que fait le marquis - Quatrevingt-treize, 3e partie, livre II, XIII"
+    },
+    {
+      "uuid": "7f3a15d4-072f-491d-b961-0e855661e2cc",
+      "title": "Bourreau - Quatrevingt-Treize, 3e partie, livre IV, XIII"
+    },
+    {
+      "uuid": "59c5297b-04f8-46a5-a9db-73fb32644727",
+      "title": "Après Cimourdain juge, Cimourdain maître - Quatrevingt-Treize, 3e partie, livre VII, IV"
+    },
+    {
+      "uuid": "15578b2f-5622-43e2-9cdc-0c0395bd8421",
+      "title": "L'âme de la terre passe dans l'homme - Quatrevingt-Treize, 3e partie, livre I, VI"
+    },
+    {
+      "uuid": "7c5fc3bd-a2d3-441c-ba52-71f654c86fe3",
+      "title": "Ce que fait l'Imânus - Quatrevingt-Treize, 3e partie, livre II, XIV"
+    },
+    {
+      "uuid": "f39e5340-9647-49c4-9dd7-df0121fac842",
+      "title": "L'Imânus aussi s'évade - Quatrevingt-Treize, 3e partie, livre 4, XIV"
+    },
+    {
+      "uuid": "35ed7f0e-f5b2-437a-aa8f-a78630f6bb3c",
+      "title": "Le cachot - Quatrevingt-Treize, 3e partie, livre VII, V"
+    },
+    {
+      "uuid": "6e3435aa-d11e-4296-8e9e-893095473665",
+      "title": "La Vendée a fini la Bretagne - Quatrevingt-Treize, 3e partie, livre I, VIII"
+    },
+    {
+      "uuid": "c68272ab-941d-49e1-bef2-ee148e9265d7",
+      "title": "Le massacre de Saint-Barthélémy - Quatrevingt-Treize, 3e partie, livre III (II)"
+    },
+    {
+      "uuid": "dc15c4d8-51dc-46bb-afd0-af6d71110b03",
+      "title": "Ne pas mettre dans la même poche une montre et une clé - Quatrevingt-Treize, 3e partie, livre IV, XV"
+    },
+    {
+      "uuid": "6c3361bf-6a3b-48b3-b3d9-58d457833cdc",
+      "title": "Cependant le soleil se lève - Quatrevingt-Treize, 3e partie, livre VII, VI"
+    },
+    {
+      "uuid": "0fc6c50f-e147-4bcd-9e29-3c3517241cec",
+      "title": "\"C'était une grisette ou bien une houri\""
+    },
+    {
+      "uuid": "f41ce46a-956c-4c30-9edf-2663e38c20d1",
+      "title": "La Tourgue - Quatrevingt-Treize, 3e partie, livre II"
+    },
+    {
+      "uuid": "121a07a1-ce63-497e-b293-33d7f5c956bf",
+      "title": "Le massacre de Saint-Barthelemy - Quatrevingt-Treize, 2e partie, livre III, I"
+    },
+    {
+      "uuid": "fd860ee4-309c-4489-b634-6170a39b08ac",
+      "title": "Gauvin pensif - Quatrevingt-Treize, 3e partie, livre VI, chap I"
+    },
+    {
+      "uuid": "8646f587-9fc6-47ec-8f9e-b12bb261741c",
+      "title": "Première tête de table - Quatrevingt-Treize"
+    },
+    {
+      "uuid": "5b8792e6-c7a6-4b64-bd20-3586f88ab995",
+      "title": "Epopée Hugolienne"
+    },
+    {
+      "uuid": "119f1abe-fddb-4e3d-bca1-e809303df7ea",
+      "title": "Plus quam civilia bella - Quatrevingt-Treize, 3e partie, livre II, I"
+    },
+    {
+      "uuid": "7feaf4bc-b76d-4d86-8723-05bcb66e6187",
+      "title": "La mort passe - Quatrevingt-Treize, 3e partie, livre IV, I"
+    },
+    {
+      "uuid": "54ec3d1a-40b9-4b7a-ab8a-e4c5e8b7bb8e",
+      "title": "Trouvés mais perdus - Quatrevingt-Treize, 3e partie, livre V, I"
+    },
+    {
+      "uuid": "aac621ef-92e8-42b5-803e-373ee84216db",
+      "title": "Deuxième tête de table - Quatrevingt-Treize"
+    },
+    {
+      "uuid": "048274cb-15df-4d61-8278-42028fcc9ce9",
+      "title": "Mme Abel Hugo dessinée par elle-même"
+    },
+    {
+      "uuid": "d8c6e0fc-7cb1-4699-87f0-5a6c9a67c597",
+      "title": "Minos, Eaque et Rhadamante, 2e partie, livre II, chapitre I"
+    },
+    {
+      "uuid": "1100d103-73df-4934-96f5-c6b5e092d909",
+      "title": "Dol - Quatrevingt-Treize, 3e partie, livre II, II"
+    },
+    {
+      "uuid": "d0117af6-40b6-4619-bb74-b5100980fbbe",
+      "title": "La mort parle - Quatrevingt-Treize , 3e partie, livre IV, II"
+    },
+    {
+      "uuid": "d263c3fe-b30a-49ef-8de0-a6f973dd45bb",
+      "title": "De la porte de pierre à la porte de fer - Quatrevingt-Treize, 3e partie, livre V, II"
+    },
+    {
+      "uuid": "fa694124-2211-4fee-bffe-5c9e6c6e9ddb",
+      "title": "Projet pour Cimourdain? - Quatrevingt-Treize"
+    },
+    {
+      "uuid": "29815902-be90-4bee-8e4c-4751756c89bd",
+      "title": "Magna Testantur voce per umbras - Quatrevingt-treize, 2e partie, livre II, II"
+    },
+    {
+      "uuid": "ea80aff1-f468-4bcf-ad25-6cc98d8afc65",
+      "title": "Petites années et grandes batailles - Quatrevingt-Treize, 3e partie, livre II, III"
+    },
+    {
+      "uuid": "1016a3c3-eb60-4023-bbc1-c5887128de6f",
+      "title": "Bourdonnement de paysans - Quatrevingt-Treize, 3e partie, livre IV, III"
+    },
+    {
+      "uuid": "d59a4b50-b3f2-421a-939a-b7eb792157c2",
+      "title": "Où l'on voit se réveiller les enfants qu'on a vus se rendormir - Quatrevingt-Treize, 3e partie, livre V, III"
+    },
+    {
+      "uuid": "98900830-b0a6-4636-9e13-cefe91eb26a2",
+      "title": "Cimourdain - etude pour Quatrevingt-Treize, 2e partie, livre I"
+    },
+    {
+      "uuid": "1ae1ff7c-112c-4eba-9e58-81d2982409ea",
+      "title": "C'est la seconde fois - Quatrevingt-Treize, 3e partie, livre II, IV"
+    }
+  ],
+  "errors": []
+}

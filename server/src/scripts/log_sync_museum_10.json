@@ -1,0 +1,786 @@
+{
+  "museumCode": "10",
+  "museumName": "Musée d’Art moderne",
+  "date": "2025-08-20T16:04:43.867Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "16b54316-79b9-4aff-a3c3-249d2ace99ed",
+      "title": "Femme aux yeux bleus"
+    },
+    {
+      "uuid": "560c1c90-34a2-4d7c-a227-9c4d5afae3d2",
+      "title": "La femme en rouge"
+    },
+    {
+      "uuid": "f8261416-252f-4777-a218-008f8d7111e4",
+      "title": "Le phare de Collioure"
+    },
+    {
+      "uuid": "7a6d4c89-9fc4-44f8-9fbc-2b9dd7f39157",
+      "title": "Portrait de Pierre Bonnard"
+    },
+    {
+      "uuid": "3fc46efc-46ed-48d5-ab29-2fdc52a61bff",
+      "title": "Le déjeuner"
+    },
+    {
+      "uuid": "7f4f6e52-d8b3-4a37-9dd4-5cb77d886a61",
+      "title": "Nu dans le bain"
+    },
+    {
+      "uuid": "e794e00f-e1f5-45e4-9962-330355c5d9b3",
+      "title": "Le jardin"
+    },
+    {
+      "uuid": "915a9653-9403-41a0-8b3b-f142bf86cc72",
+      "title": "Portrait de Maurice Denis"
+    },
+    {
+      "uuid": "164cb2ba-881c-4a11-b181-1b8d32d40edd",
+      "title": "Portrait de Kerr-Xavier Roussel"
+    },
+    {
+      "uuid": "258a1934-8ece-45ac-bcd4-ca7e3089d892",
+      "title": "Portrait d'Aristide Maillol"
+    },
+    {
+      "uuid": "26c38149-5e43-43e0-9b3d-298d31a0d83e",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "b9b24f00-45ee-420a-957f-a521ee50ecdc",
+      "title": "Le père IV"
+    },
+    {
+      "uuid": "c1e18cdb-022d-42df-8ee6-d2c5ac155964",
+      "title": "Zycie IV"
+    },
+    {
+      "uuid": "d7ec423c-5367-48ab-ad92-68f048f3d87b",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "b7638656-6edc-40bd-b092-793c7bd30283",
+      "title": "Empreintes de pinceau n°50 répétées à intervalles réguliers de 30 cm, Hommage à Marcel"
+    },
+    {
+      "uuid": "6841c03f-d2c2-4d13-8eac-7e0bed753208",
+      "title": "Luminaire"
+    },
+    {
+      "uuid": "0c18470a-c579-45ae-9e9f-d432b5c588e2",
+      "title": "Representational discourse"
+    },
+    {
+      "uuid": "d40ef6d2-c958-4b84-9d2a-7e3b5c2ac0f4",
+      "title": "La bouche de chaleur"
+    },
+    {
+      "uuid": "28853629-c58a-4ae8-90b7-ca08b49210c2",
+      "title": "Le patineur de l'Art Moderne"
+    },
+    {
+      "uuid": "e8540b2a-5d4d-4c59-8e4f-d7f8ad9aa724",
+      "title": "Sans titre"
+    },
+    {
+      "uuid": "0c0a38aa-0e50-4806-90bf-7df6fb5196c8",
+      "title": "Paris, mai 1968"
+    },
+    {
+      "uuid": "e13c33da-705e-4a2e-8369-cce370b5d82a",
+      "title": "Formes blanches et grises"
+    },
+    {
+      "uuid": "7aca2903-aee4-4eea-86cf-40ac8597c73a",
+      "title": "Salines"
+    },
+    {
+      "uuid": "90dbf7e6-c7da-4d3a-9e40-ffbc4b0c85cc",
+      "title": "Limons V, 8"
+    },
+    {
+      "uuid": "fc1d8c9f-263a-4f1e-91c9-72bcef134cd7",
+      "title": "Andrzej Wajda, metteur en scène"
+    },
+    {
+      "uuid": "cd094fa7-ab79-4f6b-8cf6-101c1baa2ccd",
+      "title": "Enterrement dans la campagne de Pékin"
+    },
+    {
+      "uuid": "b928afc0-2af8-4c19-878b-307fd9af1ea2",
+      "title": "Guatemala, Chichicastenango"
+    },
+    {
+      "uuid": "a42fce00-75fc-4ca0-a26f-8894d231782a",
+      "title": "Hélène reprisant dans la cuisine"
+    },
+    {
+      "uuid": "c66c1171-3aa9-42c4-a76b-195bc9bc1ecd",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "bd826a3e-d55b-4bdf-9dec-e9acc3d2b63c",
+      "title": "Caballo de madera"
+    },
+    {
+      "uuid": "4bc2ffec-d682-4242-bff9-58f38a06f991",
+      "title": "Retrato desagradable"
+    },
+    {
+      "uuid": "d9594541-cad9-4bf6-ae1f-44190dc56b91",
+      "title": "Office and Showroom"
+    },
+    {
+      "uuid": "96836f27-02f4-4402-a7e5-2c6b76c36499",
+      "title": "Shuiton, Taïwan"
+    },
+    {
+      "uuid": "94196090-a155-4c88-8719-6a82e4a6ba45",
+      "title": "Portrait de Pierre Soulages"
+    },
+    {
+      "uuid": "4f522de0-0d07-49a6-b39e-06853acd2124",
+      "title": "N.T. 48D(2)\tMOI/JE TE/VOIS"
+    },
+    {
+      "uuid": "1d8db993-a753-48ed-a753-7946010bb486",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "425b7f12-1251-46ca-a731-681907c3bb09",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "b012d818-ac4a-4b66-81c2-1e7821696c72",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "bada3e3e-9b82-4aaf-87d3-ee6b10c36234",
+      "title": "Barcelone, Marchand de fruits sur le trottoir d'une rue du Barrio-Chino"
+    },
+    {
+      "uuid": "5702efea-cf9a-4c02-b445-7df61b95ab42",
+      "title": "Irlande, Tralee"
+    },
+    {
+      "uuid": "c45d9ea5-b2b4-4c04-9b8e-c18940d8197d",
+      "title": "Epire, Grèce"
+    },
+    {
+      "uuid": "2b69a73b-4966-4aa1-a9fb-0737eb5e7624",
+      "title": "Cimetière de Douaumont, Verdun"
+    },
+    {
+      "uuid": "064a8bed-9e90-4244-b7a3-9cf10ec2fa06",
+      "title": "Henri Matisse à son domicile, Vence"
+    },
+    {
+      "uuid": "b06f9457-2ad5-43c0-be72-a6886034ca50",
+      "title": "Volare, intervention 2001"
+    },
+    {
+      "uuid": "0b60416d-6a6a-4ecf-a3a8-d289dd522e90",
+      "title": "Solutions"
+    },
+    {
+      "uuid": "445d4b2b-59e8-4a8a-ae87-2572bc00f41d",
+      "title": "Au studio : le metteur en scène"
+    },
+    {
+      "uuid": "b67105a9-0568-41ac-8323-dea8175aca42",
+      "title": "Série égyptienne 2"
+    },
+    {
+      "uuid": "2dec2dfb-0207-400d-a134-a78775aff988",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "cb596fc8-2e76-4234-be8d-51eb03888b36",
+      "title": "Le troisième angle"
+    },
+    {
+      "uuid": "193670f7-3488-4b81-836a-376c8b54adc0",
+      "title": "La cour d'Henri Colin"
+    },
+    {
+      "uuid": "55e4cc08-5c08-4905-8106-f5145a46fa1c",
+      "title": "The Journey of the Spirit after Death"
+    },
+    {
+      "uuid": "0201557e-c4a0-46b5-84a9-1bd56c79fa86",
+      "title": "The Journey of the Spirit after Death"
+    },
+    {
+      "uuid": "d8e409d9-c404-4e30-b899-5f5ac10eb17f",
+      "title": "The old man kills the Minotaur"
+    },
+    {
+      "uuid": "dcfd6e33-dcf1-422b-933d-68b18b319428",
+      "title": "Jacques le Mineur"
+    },
+    {
+      "uuid": "5bfc4ede-de24-48bc-8b00-4095c12f43be",
+      "title": "La Valise"
+    },
+    {
+      "uuid": "925217b7-13d7-44c2-8b60-bed2437aa9c5",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "d51a3aa2-2041-4768-99a7-f2f5aa2eea8b",
+      "title": "Liu Lan"
+    },
+    {
+      "uuid": "34e0b0ec-d206-4670-8f77-6b01119d539a",
+      "title": "Rembrandt"
+    },
+    {
+      "uuid": "1a99a448-679d-491f-8ed6-8b6d1ae00b02",
+      "title": "Rhino in fog"
+    },
+    {
+      "uuid": "2d100738-b906-417e-9c18-810448b66239",
+      "title": "L'atelier du sculpteur"
+    },
+    {
+      "uuid": "3bdc533b-8f1a-41fc-867b-c24644aa4e79",
+      "title": "Shérif"
+    },
+    {
+      "uuid": "0c468e52-02a6-46f5-922e-8bf1f406047c",
+      "title": "L'atelier du sculpteur"
+    },
+    {
+      "uuid": "4a3d721d-09e7-44c4-8c1e-9e3600e96316",
+      "title": "Dunlap, Tennessee"
+    },
+    {
+      "uuid": "3065734f-9a2d-49c1-94e1-03f4242bdfec",
+      "title": "Le Minotaure"
+    },
+    {
+      "uuid": "5dc2dea6-b167-4dba-b5bd-a32f5c1b6e34",
+      "title": "Les portraits de Vollard"
+    },
+    {
+      "uuid": "16d6b550-0658-421e-9b6c-99a57ee2e59c",
+      "title": "Le goûteur"
+    },
+    {
+      "uuid": "3b81152f-40ba-4d8b-9bcc-15741df622bf",
+      "title": "Mère, Père et Moi"
+    },
+    {
+      "uuid": "e74f62cb-ea0f-4acd-9d60-60099b199e47",
+      "title": "Amphibious (Login-logout)"
+    },
+    {
+      "uuid": "650d09f7-352e-40c7-8784-d3ccad43e69a",
+      "title": "Etienne-Martin"
+    },
+    {
+      "uuid": "5910c172-7577-4443-9943-962e12bc4dc5",
+      "title": "Museum Guards, Seattle"
+    },
+    {
+      "uuid": "265b9694-81ad-48b3-9037-2da760728baa",
+      "title": "A Stone from François Villon's House in Paris"
+    },
+    {
+      "uuid": "a0f0e897-56d6-45d4-b6cf-6998b19cfccf",
+      "title": "Goris-Tatev"
+    },
+    {
+      "uuid": "a7b2a70d-f3c9-431f-9ec8-94639c6ec192",
+      "title": "Blason d'un peintre"
+    },
+    {
+      "uuid": "55b1ffc5-84fc-4f2e-a15e-1d9c4a2eec80",
+      "title": "Locmess"
+    },
+    {
+      "uuid": "077aeddf-2204-43cf-9244-a2efebf12cd8",
+      "title": "Pipelette"
+    },
+    {
+      "uuid": "d041d857-0ebf-485c-b494-4f5e4e5fb1ca",
+      "title": "Pyrénées"
+    },
+    {
+      "uuid": "6439250e-3e87-43e0-a38f-1b2b41866d3b",
+      "title": "Ordeal by roses, 29"
+    },
+    {
+      "uuid": "3942827a-9ec5-4a70-bab9-51e60ad45593",
+      "title": "Tisza-Szalba"
+    },
+    {
+      "uuid": "d2715ed2-fc31-422f-a90d-7c6986c1bd98",
+      "title": "Gentlemen"
+    },
+    {
+      "uuid": "08d15b15-fc4e-40dd-b236-e51d1d20f0c9",
+      "title": "The Making of Big Business"
+    },
+    {
+      "uuid": "221e083d-b0df-491a-ac96-aa6b8094b232",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "6d7ca21f-b169-4e88-872f-cd4bc4cb9788",
+      "title": "5"
+    },
+    {
+      "uuid": "8198c8ee-da22-458c-9545-086ed9a67a5d",
+      "title": "Claes Oldenburg"
+    },
+    {
+      "uuid": "d0736fa2-8951-40cd-856e-739f7f1295d8",
+      "title": "Portugal"
+    },
+    {
+      "uuid": "0df00335-6cf0-4fd8-ba89-f5c8cf224a00",
+      "title": "Faux de Verzy"
+    },
+    {
+      "uuid": "acf1087c-0d99-4906-b38c-fc31ef9c0701",
+      "title": "Bess, Paris"
+    },
+    {
+      "uuid": "4baa3f72-8e5b-400b-9012-0615437c7b5f",
+      "title": "Barbara dans la vallée de la mort, Californie (USA)"
+    },
+    {
+      "uuid": "a1b9abef-0663-44bf-98be-68e1de3fa890",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "4bbe9ca4-b4cd-436b-843f-7ac061f18c33",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "0690a37d-c6be-4cb9-b93a-b1f9a1eea64b",
+      "title": "Les panneaux de Khiam n°3"
+    },
+    {
+      "uuid": "7da978db-bad1-483f-b884-ca5fa8ca3951",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "bf1b6aaa-764b-49fd-8c5f-a002c1091bfd",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "4d2d35e5-9987-443c-9395-7dc8f0cd8897",
+      "title": "The Triangle Book"
+    },
+    {
+      "uuid": "2135e7a1-602d-43d0-81f1-cecf72420a8c",
+      "title": "Weltfrage 2"
+    },
+    {
+      "uuid": "c5673534-3055-4228-a180-25cf52415fc0",
+      "title": "Vitrail de l'église de Noës"
+    },
+    {
+      "uuid": "668bd313-d91a-40c4-9088-206afb7e4305",
+      "title": "Nu étendu les bras levés (Florence)"
+    },
+    {
+      "uuid": "a0ace45e-5e9a-4218-ae75-38e5c98fbe18",
+      "title": "Etude pour verrerie"
+    },
+    {
+      "uuid": "a476ee51-a741-4bde-bbd4-413593d3f086",
+      "title": "Outil du verrier"
+    },
+    {
+      "uuid": "e539e68f-fb27-4787-95af-3cfae4dd1710",
+      "title": "Croquis pour modèles de coussins de l'atelier avec des capotes de soldats de 1914"
+    },
+    {
+      "uuid": "a10d2b80-aa1b-4d5a-b0cc-c82c513c300e",
+      "title": "Edouard Marinot, père de l'artiste"
+    },
+    {
+      "uuid": "a9739857-b115-49bb-bb8d-3dd0cffa7a31",
+      "title": "le Docteur Massoulard 13 septembre 1948"
+    },
+    {
+      "uuid": "3fc6f1bb-873c-4908-8ff8-76d2c9a888c4",
+      "title": "Woman and Dog Walked By"
+    },
+    {
+      "uuid": "9067b896-3e7c-4902-8226-a02e47a8dad9",
+      "title": "Photographies du carré 200 x 200"
+    },
+    {
+      "uuid": "983b1a91-b678-4da4-b928-67a2c1241113",
+      "title": "Picasso and Lee Miller in his sudio"
+    },
+    {
+      "uuid": "7884e885-3d3f-44d2-9c77-34348d5ebc61",
+      "title": "Le père XV"
+    },
+    {
+      "uuid": "fcccf2f7-61bc-4c65-ac86-014a376dcd0b",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "c176aeee-f476-46a3-ba37-9b4aa4ed6658",
+      "title": "Paravent"
+    },
+    {
+      "uuid": "4e989587-478e-4d10-90a7-5501a8bf3a56",
+      "title": "Tête"
+    },
+    {
+      "uuid": "b28055fd-4d7e-4c8e-9967-31541ee42355",
+      "title": "Luminaire"
+    },
+    {
+      "uuid": "51ed5ed6-54ce-4f69-87a7-3c038e1442bd",
+      "title": "La première maîtresse"
+    },
+    {
+      "uuid": "571e3ae3-7405-4b2e-a489-e773d32d7411",
+      "title": "Sans titre"
+    },
+    {
+      "uuid": "752388af-ab6c-4a3b-ac7a-e813241aedb3",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "9dc93b80-11e2-43ca-a44f-2e6e5b5f0706",
+      "title": "Formes"
+    },
+    {
+      "uuid": "c24fd67c-0275-4505-a617-a571aceb81d4",
+      "title": "L'inceste de Loth"
+    },
+    {
+      "uuid": "fca831fd-3153-4b5f-92c3-f985d869676a",
+      "title": "Soupière"
+    },
+    {
+      "uuid": "683858e7-09ca-413b-a2ae-099bfb775d30",
+      "title": "Leszek Kubicki, professeur de Droit Constitutionnel"
+    },
+    {
+      "uuid": "607e6ddd-a7f4-4424-9aed-9366431e8b56",
+      "title": "Mexique, lac de Patzcuaro"
+    },
+    {
+      "uuid": "44fb1095-d8b8-4ad6-97b0-a57ed9d01c0e",
+      "title": "N°30 1"
+    },
+    {
+      "uuid": "9b929478-707d-4b49-9b5a-eabfd464cd3f",
+      "title": "Danaïde"
+    },
+    {
+      "uuid": "1b1027b5-f698-4682-85b5-bc0c15da5a7d",
+      "title": "Florence au bain de soleil"
+    },
+    {
+      "uuid": "bb84debf-5398-408c-9b25-c57f1d7afe9b",
+      "title": "Autoportrait de face à la pipe"
+    },
+    {
+      "uuid": "d15d7f83-69f1-466a-b9ef-01fc73806507",
+      "title": "Calder White Cascades"
+    },
+    {
+      "uuid": "8024128d-8fbd-457a-afdc-26d403ce26af",
+      "title": "Léon Trotsky"
+    },
+    {
+      "uuid": "c93af75f-17c0-4c43-bed0-197f7cac2a84",
+      "title": "Georges Braque"
+    },
+    {
+      "uuid": "ab96a521-3b9d-4eab-a203-f242c20cef22",
+      "title": "Boy in flood Dream"
+    },
+    {
+      "uuid": "aee73eb3-c286-4c1d-95a4-db1fdc29dd61",
+      "title": "ovoïde"
+    },
+    {
+      "uuid": "360c981d-2391-4d37-ab9f-a8040d84d91f",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "a2e70f77-0083-4028-9d1b-524f23d2b1c1",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "5686d017-84fd-493a-9cd8-72a379bb9d74",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "83655d8b-ee40-4c84-afa9-3d43222278bd",
+      "title": "Marseille, le vieux port"
+    },
+    {
+      "uuid": "a0d38ff9-875e-49d6-bac2-731e2c7310fd",
+      "title": "Vente d'or dans les derniers jours du Kuomintang, Shangaï, Chine"
+    },
+    {
+      "uuid": "c6344fd0-c48e-436e-b285-301dd8a77a27",
+      "title": "Entr'acte à l'opéra, Glyndebourne, Angleterre"
+    },
+    {
+      "uuid": "ffc6c735-df10-4128-b9d0-28c3034d25d1",
+      "title": "Simiane, La Rotonde, France"
+    },
+    {
+      "uuid": "617dce6a-aada-4023-9699-e823ccb76754",
+      "title": "Alexandre Calder, Saché, France"
+    },
+    {
+      "uuid": "bb4c907e-6c9f-4306-a689-ec3a338ef7a5",
+      "title": "VIDERPARIS"
+    },
+    {
+      "uuid": "a79f3f9e-0043-4394-902b-d8511afa756d",
+      "title": "Squadra"
+    },
+    {
+      "uuid": "34de3ee8-5c54-457f-a165-311c972b4f04",
+      "title": "Famille Riario Sforza di Santo Paolo"
+    },
+    {
+      "uuid": "3f627ed6-6fb3-4992-80e0-07107772a794",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "03737ff7-8cad-4595-8ef2-5dc29e30cf09",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "f96d04c5-78e1-4796-a6f0-42d0f72a1210",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "11b79c75-55fe-4f7a-8f4b-06ee482306b9",
+      "title": "The Journey of the Spirit after Death"
+    },
+    {
+      "uuid": "4c0746c3-7b9b-488f-b4a6-655023980040",
+      "title": "The Journey of the Spirit after Death"
+    },
+    {
+      "uuid": "fe6d1617-be95-47bd-964f-8804fc7302e7",
+      "title": "The old man kills the Minotaur"
+    },
+    {
+      "uuid": "84b72746-3e49-4e34-ab95-a44c03cb5b09",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "fa9c0d20-01e2-4513-8907-39fe9b946ffe",
+      "title": "Le viol"
+    },
+    {
+      "uuid": "5519fa2a-8998-49c2-9653-86cdd1c0fa48",
+      "title": "Bonneville"
+    },
+    {
+      "uuid": "0b402ba2-1caf-468c-9008-1b05c32c5b7b",
+      "title": "L'atelier du sculpteur"
+    },
+    {
+      "uuid": "cca1477c-c10c-4548-971a-618a4485f45a",
+      "title": "Assemblée plénière à La Realidad (Chiapas)"
+    },
+    {
+      "uuid": "5d276b84-9676-4c33-b596-fd5d4f88438b",
+      "title": "L'atelier du sculpteur"
+    },
+    {
+      "uuid": "96d3a329-fb67-4ab9-9463-cf815bc0688d",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "2afb70c5-1a35-49e3-90ea-ffdd223585ba",
+      "title": "L'atelier du sculpteur"
+    },
+    {
+      "uuid": "00015999-1e5c-4ceb-92ed-a4f411f65c4d",
+      "title": "Le Minotaure aveugle"
+    },
+    {
+      "uuid": "d28704b3-008c-45e3-aaeb-25f62fd90674",
+      "title": "Presentation Sisters"
+    },
+    {
+      "uuid": "95888831-dbac-47ba-9e3d-6476aba18584",
+      "title": "Kunstkick"
+    },
+    {
+      "uuid": "794b3831-fe7b-49a2-ad31-d8dbac105037",
+      "title": "Peinture"
+    },
+    {
+      "uuid": "b9e3b9ca-a106-4ccb-9a0a-39d9c4cbc4c9",
+      "title": "A Fluxus Essay and an Audacious Announcement"
+    },
+    {
+      "uuid": "6393f35c-f730-4497-9653-4576d5b2975c",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "d1e294ac-9d80-424e-b29b-c9292617376e",
+      "title": "Rue Bonaparte"
+    },
+    {
+      "uuid": "ea8c236a-aa78-424a-a2ee-58553678c0ba",
+      "title": "Famille Gallazati-Scotti, Rome"
+    },
+    {
+      "uuid": "c44c1714-afba-4de1-b732-19ba58890ba7",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "e8159c4c-4481-45e4-99d2-645303c98f6d",
+      "title": "Les renseignements généraux"
+    },
+    {
+      "uuid": "95b1e3a0-b5ec-4918-a225-adb2ef3a6199",
+      "title": "Marie L"
+    },
+    {
+      "uuid": "504e5678-6fed-499d-82b9-c1a80d148490",
+      "title": "Horse"
+    },
+    {
+      "uuid": "daa9f5d3-1523-4b73-9ce8-3b7ab6be43e4",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "40de563f-5bab-433f-8e84-18dda4b6615b",
+      "title": "Paysage d'Alsace"
+    },
+    {
+      "uuid": "81556907-0ded-4dd5-80b7-fc681d128bff",
+      "title": "Mlle Plumeau"
+    },
+    {
+      "uuid": "3fb3fba3-1509-41db-9f69-360c85249d7c",
+      "title": "Beaubourg, Paris, 1963"
+    },
+    {
+      "uuid": "5c2a18f4-775a-41ed-a8ba-d87577aaf83a",
+      "title": "Kamaitachi, 28"
+    },
+    {
+      "uuid": "d5d1f71a-7a5e-4c15-992a-9c77c218c11c",
+      "title": "Ordeal by roses, 6"
+    },
+    {
+      "uuid": "9563fa1f-a5ae-4b81-b107-9089a4205c0e",
+      "title": "Forced March to the Front between Lonié and Mitulen, Poland"
+    },
+    {
+      "uuid": "4322aac5-1366-4d1c-9e58-8edf72bbf955",
+      "title": "1"
+    },
+    {
+      "uuid": "a76f0345-fd5c-412c-bc10-922f39321a6b",
+      "title": "Robert Duval"
+    },
+    {
+      "uuid": "e6bc2298-3858-4648-ac9d-271de1fc0cca",
+      "title": "Venise"
+    },
+    {
+      "uuid": "37c6ebef-a599-4d7a-bf47-191b982209e5",
+      "title": "Faux de Verzy"
+    },
+    {
+      "uuid": "391dcc79-80b7-4c51-9c03-a0671d4db5fa",
+      "title": "Faux de Verzy"
+    },
+    {
+      "uuid": "4350c251-aafa-44ab-ab06-485eb20e02ad",
+      "title": "Vallée de la mort, Californie (USA)"
+    },
+    {
+      "uuid": "e231b6ad-9657-4a24-aae2-6c41a3e3550e",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "14c73a3b-cb60-4727-a581-8b76a33eb6ab",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "6359c7e3-4206-40fa-af5a-677fb150b8cf",
+      "title": "I-be area"
+    },
+    {
+      "uuid": "5f0e32cb-89d2-4e43-b7d0-f42b4ed5124c",
+      "title": "Girafe"
+    },
+    {
+      "uuid": "b951cef5-625d-49e6-9818-7c467825d9a4",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "ac0a1a3e-a698-4d6b-b818-3cc043444082",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "85e0b60b-0380-48c7-99cc-77c5c332651d",
+      "title": "Légende"
+    },
+    {
+      "uuid": "a46de993-5986-4ebc-b830-5ab5f7189cad",
+      "title": "Gertrude"
+    },
+    {
+      "uuid": "1ab1e3e6-8d1f-439e-9409-f15cba0042a2",
+      "title": "Aussicht : Berlin"
+    },
+    {
+      "uuid": "7a7a00af-47b8-47a1-8edb-cab4116b4be3",
+      "title": "Blason d'un peintre"
+    },
+    {
+      "uuid": "8a569349-70af-4648-bdae-187a78a0945c",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "7cc902ff-fdfe-451f-ae8b-535aded0ba4f",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "b2e02491-8772-46a9-936b-57fdf89745bf",
+      "title": "La Seine"
+    },
+    {
+      "uuid": "4a4029c2-bdb2-4dfc-a439-c320d1e1c804",
+      "title": "(Sans titre)"
+    },
+    {
+      "uuid": "4e78f4f1-c228-476b-8d11-a62734e4ef28",
+      "title": "Composition (Etude)"
+    },
+    {
+      "uuid": "7c1d145e-bf4a-4308-aa8e-19a8700f62d6",
+      "title": "Pince et ciseau"
+    },
+    {
+      "uuid": "c14fb871-ddba-494b-bdf1-57ad28b7e322",
+      "title": "Etude de verrerie"
+    },
+    {
+      "uuid": "9468204c-cdc1-4aa8-98fe-7fd8ec4df9cf",
+      "title": "outil du verrier ( fer)"
+    }
+  ],
+  "errors": []
+}

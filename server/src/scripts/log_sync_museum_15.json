@@ -1,0 +1,794 @@
+{
+  "museumCode": "15",
+  "museumName": "Musée Zadkine",
+  "date": "2025-08-20T16:17:11.545Z",
+  "total": 0,
+  "limit": 100,
+  "successes": [
+    {
+      "uuid": "28c75aa8-641f-40a9-b96c-bc6fad1aa14c",
+      "title": "L'oiseau d'or"
+    },
+    {
+      "uuid": "4ed4bf93-ebf8-4cb7-9d0e-884e7315013a",
+      "title": "Léda"
+    },
+    {
+      "uuid": "bedeeb5a-de7f-4668-a4f6-341b2d086c5d",
+      "title": "Maternité"
+    },
+    {
+      "uuid": "585cd814-a62f-47f8-a874-0ea0153346ac",
+      "title": "Portrait de Zadkine"
+    },
+    {
+      "uuid": "df756f5c-5e89-4873-bbcb-7ffd8dac9800",
+      "title": "Portrait de Zadkine"
+    },
+    {
+      "uuid": "d5e61c5f-a7ad-4be9-b595-6ef14360c368",
+      "title": "Singe-panthère Yoruba"
+    },
+    {
+      "uuid": "43daf402-4fb6-4d16-b78b-4f98c02de0ad",
+      "title": "Bloc de granit gris"
+    },
+    {
+      "uuid": "eeb7629e-7eca-49b5-89be-c30ce855b99f",
+      "title": "Singe-mendiant ou M'Bekre"
+    },
+    {
+      "uuid": "76e9937b-5ecc-4cf6-9e1a-83369f6166bd",
+      "title": "Petit bois sculpté"
+    },
+    {
+      "uuid": "b13c038e-b30f-4c10-8692-676769adae00",
+      "title": "Personnage"
+    },
+    {
+      "uuid": "f78acd22-60cb-48f2-98d4-f8bb891fee76",
+      "title": "Bloc de granit ébauché"
+    },
+    {
+      "uuid": "a4a8fe41-c754-47d0-a9a7-7da51bd045ee",
+      "title": "Tête de Kouros (?)"
+    },
+    {
+      "uuid": "864f3db9-dc26-4702-a4ac-d5c24df27fc1",
+      "title": "[Femme agenouillée], [Deux visages et une femme debout]"
+    },
+    {
+      "uuid": "0068540d-b7f3-441e-bd3c-48419ac9122d",
+      "title": "Masque africain"
+    },
+    {
+      "uuid": "705ef2b4-1fa0-4e0a-a3e3-6d311aaf0250",
+      "title": "Masque africain"
+    },
+    {
+      "uuid": "0ee5597b-116e-4c40-bd0c-3490ed24c575",
+      "title": "L'Acrobate au maillot rouge"
+    },
+    {
+      "uuid": "93db6157-8a17-4cef-b55d-e506caed364d",
+      "title": "L'Oiseau Qui N'Existe Pas"
+    },
+    {
+      "uuid": "fd696370-d4d1-4b9d-b9a8-c8f1a2bbb987",
+      "title": "Singe baoulé"
+    },
+    {
+      "uuid": "7c5f8e0e-eaf8-4238-8b6d-08ed433861b2",
+      "title": "L'Oiseau Qui N'Existe Pas"
+    },
+    {
+      "uuid": "dead732e-27b6-40ab-bf49-39f958073630",
+      "title": "Portrait de Zadkine"
+    },
+    {
+      "uuid": "8b6a9ba9-b7a3-44fc-b7b8-06299a5bab1e",
+      "title": "Tête de femme"
+    },
+    {
+      "uuid": "041d54dc-40ed-49b8-9492-e6962835647c",
+      "title": "Femme et chien"
+    },
+    {
+      "uuid": "54165323-701e-4fe7-8feb-60099b7e96d5",
+      "title": "La belle servante"
+    },
+    {
+      "uuid": "1f92f1ad-2b76-451f-b124-93c52b4888cf",
+      "title": "Sans titre"
+    },
+    {
+      "uuid": "ce779299-4548-460a-86ad-a536e004f261",
+      "title": "Le Soir tombe, O sanglante mer"
+    },
+    {
+      "uuid": "8668b6d7-e232-4bc0-9d53-835d950973ff",
+      "title": "Le Joueur de luth"
+    },
+    {
+      "uuid": "30b052fa-d58b-4090-bd52-586fc6218763",
+      "title": "La Vestale"
+    },
+    {
+      "uuid": "5f3e11ea-0fee-42db-8ca9-52bbe629ef49",
+      "title": "La Flamme"
+    },
+    {
+      "uuid": "64f21d46-d15a-4289-acaa-c767d38bcbc6",
+      "title": "Souvenirs"
+    },
+    {
+      "uuid": "d0a21c0d-660c-403f-98e8-3416c5ca531c",
+      "title": "La Famille"
+    },
+    {
+      "uuid": "c3372bc0-8d77-4933-a077-bd600d9e807f",
+      "title": "La Révolution du plancher (Monument)"
+    },
+    {
+      "uuid": "cc65600f-f628-4ec6-bbcb-099035dc3c5a",
+      "title": "Trois personnages"
+    },
+    {
+      "uuid": "91401d90-9cb9-422e-8daa-6bfaeff62f9a",
+      "title": "L'Oiseleur"
+    },
+    {
+      "uuid": "e07816fb-e841-4d4a-8d2a-d51e9599da66",
+      "title": "Tête d'homme au doigt levé"
+    },
+    {
+      "uuid": "8cc8d8a2-f251-4ba3-a937-ad148c4a040a",
+      "title": "Personnage au trait continu"
+    },
+    {
+      "uuid": "63209ed3-124a-48cc-ac0f-e7f51ac32e27",
+      "title": "Ombre"
+    },
+    {
+      "uuid": "a88a9474-4157-44c0-b563-e83c5ccfe873",
+      "title": "Les yeux dans l'architecture"
+    },
+    {
+      "uuid": "27cf76a6-ca04-4e4a-ac60-fb5be431cb0d",
+      "title": "La Vestale"
+    },
+    {
+      "uuid": "1efbf37c-b0a2-4901-9ac9-126fb8765e12",
+      "title": "La Bonne nouvelle"
+    },
+    {
+      "uuid": "8e9a3953-ba72-4a6d-b78b-c8147978c3f7",
+      "title": "Garde-à-vous"
+    },
+    {
+      "uuid": "92777e72-1423-47d9-9edc-d2b08b35e61c",
+      "title": "Tête aux yeux de plomb"
+    },
+    {
+      "uuid": "7ef58a26-91fb-4cff-b6e6-c1838fa825e0",
+      "title": "Femme à l'éventail"
+    },
+    {
+      "uuid": "d1832c1c-8eaa-4665-8b79-357e3a4734cd",
+      "title": "Les trois soeurs ou Les trois grâces ou Les trois belles ou Les trois amies"
+    },
+    {
+      "uuid": "43ca9615-7a23-4975-82a7-bb8fb60cd4aa",
+      "title": "Arlequin"
+    },
+    {
+      "uuid": "4a16a0af-a5a0-4d34-8fbc-6bd545f29eb2",
+      "title": "Tête de jeune femme"
+    },
+    {
+      "uuid": "fd1c7643-06af-43fa-b47e-ff6b79a758f8",
+      "title": "Dormeuse ou Indolente"
+    },
+    {
+      "uuid": "a9693d4f-b06a-4c90-8554-d99398f7e91b",
+      "title": "Projet de monument à Guillaume Apollinaire"
+    },
+    {
+      "uuid": "c8280285-ce4a-498e-b98e-6916d0887ec7",
+      "title": "Diane"
+    },
+    {
+      "uuid": "cc0656bd-07e7-40d6-a374-73172eed1032",
+      "title": "Le fumeur de pipe"
+    },
+    {
+      "uuid": "8578156e-12ec-44b0-93bf-d219eccf02e0",
+      "title": "Torse de femme"
+    },
+    {
+      "uuid": "b9a44bb4-72ce-46e2-a41f-bcd20a7d4b9c",
+      "title": "Torse de la ville détruite"
+    },
+    {
+      "uuid": "a3f628da-9082-47c1-a608-1d645b9f8338",
+      "title": "Danseuse noire"
+    },
+    {
+      "uuid": "d90ecdf0-8cd6-48c5-b849-69d3354f3e47",
+      "title": "Le retour du fils prodigue"
+    },
+    {
+      "uuid": "ff835b68-b073-4331-8c7d-1b9beb24c91e",
+      "title": "Le messager"
+    },
+    {
+      "uuid": "08f0b7c0-9c21-4dbc-bd1e-b3d99c7d0a4e",
+      "title": "Tête de Prométhée"
+    },
+    {
+      "uuid": "f55f973e-039c-4321-bef6-a90c09f8a494",
+      "title": "Monument à Van Gogh, Auvers-sur-Oise"
+    },
+    {
+      "uuid": "5397f2f1-cc1d-4796-bf11-a7a5bc55cc11",
+      "title": "L'orateur"
+    },
+    {
+      "uuid": "ea41ad68-7aa5-42dd-ba69-0fd693b65a96",
+      "title": "La demeure"
+    },
+    {
+      "uuid": "da9d9b26-acde-488d-a4db-8deead6ed0f8",
+      "title": "Maquette pour la force atomique ou L'éclatement de l'atome"
+    },
+    {
+      "uuid": "e2c78864-9d57-4362-9db6-fdf3c129e513",
+      "title": "Projet pour une fontaine"
+    },
+    {
+      "uuid": "8f6d4d66-03d4-4eac-8137-f8b4c38afaf5",
+      "title": "Le combat"
+    },
+    {
+      "uuid": "a60e78b3-7d1b-4882-9054-5e8c897e7366",
+      "title": "Epanouissement floral"
+    },
+    {
+      "uuid": "c2238dac-114e-4dd7-942c-76101fe097b6",
+      "title": "Jeune fille"
+    },
+    {
+      "uuid": "8e04d38d-4b69-46ee-8a72-9ad1c2321e00",
+      "title": "L'étreinte"
+    },
+    {
+      "uuid": "fa26eae4-0151-424a-bb4b-011fcda54575",
+      "title": "Deux amies"
+    },
+    {
+      "uuid": "28f00db9-4d6b-477d-b2d2-b1b44f8456d3",
+      "title": "L'homme au miroir"
+    },
+    {
+      "uuid": "1a172f01-f68d-41e6-b745-d73f4ea1ef40",
+      "title": "L'architecte"
+    },
+    {
+      "uuid": "5dfe80ad-f5a7-4aaf-b8e6-fe0b93f08d05",
+      "title": "Maternité"
+    },
+    {
+      "uuid": "b7b11822-3c9b-4a26-8b76-41ed03fc4cf1",
+      "title": "Les guerriers"
+    },
+    {
+      "uuid": "a8b268d7-7e8c-4d6d-a6d0-6bed51d82c46",
+      "title": "Le messager ou Le donateur ou Projet pour un monument"
+    },
+    {
+      "uuid": "cb09a044-09d0-4285-b555-cfde3f2c194f",
+      "title": "Forêt humaine"
+    },
+    {
+      "uuid": "d78580d2-8363-4ecf-9746-481527588d3e",
+      "title": "L'amitié"
+    },
+    {
+      "uuid": "49633361-9e0a-46f2-8fb9-732f39637c53",
+      "title": "Premier rayon"
+    },
+    {
+      "uuid": "5b17f0e3-5a28-48cb-9799-2d88bad13fb9",
+      "title": "Saint Pierre"
+    },
+    {
+      "uuid": "0184fe4c-4c35-4264-bdc4-e2e57285feee",
+      "title": "Composition"
+    },
+    {
+      "uuid": "eafe8df2-fe72-48a1-9faf-ceb6c122bd40",
+      "title": "Jeu d'adresse"
+    },
+    {
+      "uuid": "81c28d2e-6ceb-419e-b3f3-8a05bc2a61da",
+      "title": "Saint Paul"
+    },
+    {
+      "uuid": "dc0386bc-73e7-4a02-a68a-a9cdf1ea18ec",
+      "title": "Femme"
+    },
+    {
+      "uuid": "dd5f281d-94d9-4b6d-808d-1ba1a1c82b3e",
+      "title": "Végétations d'automne"
+    },
+    {
+      "uuid": "79a9a770-2004-43aa-aa4a-aa01bf799365",
+      "title": "Auto-portrait"
+    },
+    {
+      "uuid": "966cbd5a-3b55-4cef-9363-3720589b29dd",
+      "title": "Jeu de grâces"
+    },
+    {
+      "uuid": "358c34eb-b24d-40ed-88a7-a6dfe10e8c30",
+      "title": "Femme agenouillée"
+    },
+    {
+      "uuid": "bec8758e-6d5f-4225-aa98-76a7d5547ce0",
+      "title": "Petite fleur"
+    },
+    {
+      "uuid": "50d13788-32ce-4fd4-b085-ce3f37f9f527",
+      "title": "Personnage penché"
+    },
+    {
+      "uuid": "9c52eff6-7316-42b8-a5e6-27a1894204f1",
+      "title": "Personnage assis"
+    },
+    {
+      "uuid": "4c684784-3365-424c-8902-26591da679b7",
+      "title": "Architecture des formes"
+    },
+    {
+      "uuid": "637924f8-65da-4ecf-b594-246bc28c94ff",
+      "title": "Toréador"
+    },
+    {
+      "uuid": "12fc21ed-966d-4d11-885b-09639d43c869",
+      "title": "Tête d'homme"
+    },
+    {
+      "uuid": "ff4efdf0-7981-4168-9654-b8778f1a7fc4",
+      "title": "Femme à la colombe (oiseau blanc)"
+    },
+    {
+      "uuid": "4f18165d-5a0a-4f2b-bf54-8a7b4216f66f",
+      "title": "L'Oiseau Qui N'Existe Pas"
+    },
+    {
+      "uuid": "f41fc477-aed7-48f3-919c-ae839fb27e3a",
+      "title": "Tête d'homme"
+    },
+    {
+      "uuid": "177ed0ec-5f2c-4dfd-871c-798d1eca7b67",
+      "title": "Le Musicien"
+    },
+    {
+      "uuid": "5fa13074-6173-4067-bbb6-ff63d1024c0d",
+      "title": "[Fra Angelico da Fiesole]"
+    },
+    {
+      "uuid": "4ad7ec1e-2a24-4cc5-ac0e-38afcd1a6c54",
+      "title": "Le Gesticulateur"
+    },
+    {
+      "uuid": "91a64ef1-0f2f-4454-b455-bdcba98334b7",
+      "title": "L'Enchanteur"
+    },
+    {
+      "uuid": "e0a98957-84b5-4d97-ba2c-544cbd175660",
+      "title": "Femme à la guitare"
+    },
+    {
+      "uuid": "59d8215e-9faa-4ccf-b159-9b550bf7717b",
+      "title": "Tête d'homme au doigt levé"
+    },
+    {
+      "uuid": "3472f89a-7cd6-4d9f-a22c-fe91f393e247",
+      "title": "Personnage au trait continu"
+    },
+    {
+      "uuid": "f7252a5d-f225-408a-a985-f6f4e224b1ea",
+      "title": "Ombre"
+    },
+    {
+      "uuid": "5a2d9d9c-23ae-4c7f-aeab-67e8450437e6",
+      "title": "Messager au trait continu"
+    },
+    {
+      "uuid": "06177520-ad65-4ba2-80e4-e6f246a59b4d",
+      "title": "Femme à la colombe, La Vestale"
+    },
+    {
+      "uuid": "04579db9-c214-4676-87ef-bc0d1d80acf1",
+      "title": "Les Brancardiers"
+    },
+    {
+      "uuid": "0262e04a-4d36-40ae-a051-97ba3b2da0ac",
+      "title": "Femme au violon"
+    },
+    {
+      "uuid": "5e4dfe49-51fa-4834-a669-7e9d67d5305b",
+      "title": "Femme à la cruche ou Porteuse d'eau"
+    },
+    {
+      "uuid": "413d8228-3191-4752-8b7f-0d069a547304",
+      "title": "L'oiseau d'or"
+    },
+    {
+      "uuid": "c5822756-2c8b-4ac7-b954-ef8c5fbe9bdd",
+      "title": "Trio musical ou Les musiciennes ou Le concerto"
+    },
+    {
+      "uuid": "2d9bd759-6618-4895-9de4-bc8dcd12d0ab",
+      "title": "Laocoon"
+    },
+    {
+      "uuid": "a50f8bba-4b23-43ff-ba41-ab71f813a884",
+      "title": "La violoncelliste ou Le violoncelliste ou Le compositeur"
+    },
+    {
+      "uuid": "ddda0d26-904d-44f1-bc3e-0a01c51989bc",
+      "title": "A Valentine"
+    },
+    {
+      "uuid": "f0c46ec3-4de3-404e-8036-e1a4ae0bd075",
+      "title": "Iphigénie"
+    },
+    {
+      "uuid": "210ccf31-36b4-4c1a-99d6-871bb8e9e103",
+      "title": "La prisonnière"
+    },
+    {
+      "uuid": "a545827a-640c-4f2f-a8c9-8b0339a5939d",
+      "title": "Tête de nègre ou L'homme de New York"
+    },
+    {
+      "uuid": "c0700067-ca86-4b64-a743-9c701b7bfa8f",
+      "title": "La ville détruite"
+    },
+    {
+      "uuid": "da203aa3-082e-4945-94ca-60d4ab783bbf",
+      "title": "Tête d'Orphée"
+    },
+    {
+      "uuid": "b5595433-1c9d-4fac-a3a0-d2766c89000b",
+      "title": "Le retour du fils prodigue"
+    },
+    {
+      "uuid": "2f1d9fe0-650c-400b-ac84-3c5c8911fa22",
+      "title": "Projet de monument pour une ville bombardée ou Incantation"
+    },
+    {
+      "uuid": "c172d1c6-ee61-449f-956d-c11b3f9dc932",
+      "title": "Nu debout"
+    },
+    {
+      "uuid": "afca9166-1880-4795-9cca-79949aa76cd3",
+      "title": "Projet du monument à Van Gogh, Auvers-sur-Oise"
+    },
+    {
+      "uuid": "ade7152f-c044-4007-9ddc-fd7e3853eea5",
+      "title": "L'orateur"
+    },
+    {
+      "uuid": "214c9b7e-5bef-4bdb-b6ab-b38138276855",
+      "title": "La demeure"
+    },
+    {
+      "uuid": "2b61a36b-8818-4de8-a531-967c954ad846",
+      "title": "Projet pour La force atomique ou L'éclatement de l'atome"
+    },
+    {
+      "uuid": "ed51bace-30e3-4eab-a3bf-22ecd0fadbcf",
+      "title": "Torse de femme"
+    },
+    {
+      "uuid": "6b2b778f-44fa-4e37-91f9-062af1214544",
+      "title": "Musicien au repos"
+    },
+    {
+      "uuid": "6a78d1c8-daa9-47b6-963a-b2a687a62f86",
+      "title": "Fleur des Indes"
+    },
+    {
+      "uuid": "85605b63-b6f8-438f-b9c4-61f5e0335126",
+      "title": "Jeune fille"
+    },
+    {
+      "uuid": "19b712d8-6b61-4b1a-a337-d2a3a9c1e467",
+      "title": "Personnage debout"
+    },
+    {
+      "uuid": "feda659f-3d79-4b3f-8c36-45546d9b4a84",
+      "title": "Harmonie en jaune"
+    },
+    {
+      "uuid": "03850107-1a0d-437d-95d1-4f375d9dc021",
+      "title": "Tête d'homme"
+    },
+    {
+      "uuid": "97c51880-b4f1-4135-b96e-56c0f0dfebc9",
+      "title": "Le lien intime des lignes"
+    },
+    {
+      "uuid": "9f2a70d0-a876-45df-aac9-71523cd97210",
+      "title": "Enlèvement d'Europe"
+    },
+    {
+      "uuid": "656f56ca-644e-486d-86ed-3c54f5275ce3",
+      "title": "Sans titre"
+    },
+    {
+      "uuid": "c5cc64da-0c99-4e21-8bee-330379efa5c6",
+      "title": "L'architecte"
+    },
+    {
+      "uuid": "5ab69bd2-9886-4fc5-b3e6-19cf6098033c",
+      "title": "La contrebasse"
+    },
+    {
+      "uuid": "9ff5ef57-1459-489c-81a4-eb69ef336f98",
+      "title": "Le combat"
+    },
+    {
+      "uuid": "187a30b2-eb2a-4782-9125-3e79d930ee46",
+      "title": "Les amants"
+    },
+    {
+      "uuid": "1e8c025c-149d-4d0e-b589-aae323b1b144",
+      "title": "Les soeurs"
+    },
+    {
+      "uuid": "90880a66-11e9-4f1b-99f9-d4df4f99ad24",
+      "title": "Les trois amis"
+    },
+    {
+      "uuid": "608b101c-9d45-4de1-b109-615830fd15a2",
+      "title": "L'oiseau captif"
+    },
+    {
+      "uuid": "f3747d01-750e-482d-a913-19d509a70acf",
+      "title": "L'homme épouvanté"
+    },
+    {
+      "uuid": "6e1eef7b-985d-4ae9-ae86-1f4d444bb2e2",
+      "title": "Apocalypse"
+    },
+    {
+      "uuid": "c4ccf597-88a4-4ae6-8330-edaef9916896",
+      "title": "Guerriers"
+    },
+    {
+      "uuid": "d5e39c0b-861a-483e-a494-6b83dd5019dc",
+      "title": "Deux femmes"
+    },
+    {
+      "uuid": "968746f9-9fde-49f6-bf39-ef86ada4fc2c",
+      "title": "Statue pour un jardin"
+    },
+    {
+      "uuid": "95e23051-db14-4e9e-ad90-d2ba966ea184",
+      "title": "Bois découvert par Zadkine lui ayant inspiré son Orphée"
+    },
+    {
+      "uuid": "2d96e522-ece5-44f2-93f4-575850b12d8c",
+      "title": "Les deux amis ou Les deux amies"
+    },
+    {
+      "uuid": "e841a667-07bc-48b8-a850-4cfd6e8bc497",
+      "title": "Caserne"
+    },
+    {
+      "uuid": "23b28df6-0e3b-45b9-91ae-b033d5f7c0f4",
+      "title": "La famille unie"
+    },
+    {
+      "uuid": "ba197dec-94c9-4611-b1c0-5bff652b6d3d",
+      "title": "Apocalypse"
+    },
+    {
+      "uuid": "0dd20a21-9b7a-406f-bde6-c0d4dc68e559",
+      "title": "Tête sur fond bleu"
+    },
+    {
+      "uuid": "767b160f-d776-4cff-8993-680f78086948",
+      "title": "Femme à l'enfant"
+    },
+    {
+      "uuid": "d5bde646-c5ac-4d2e-986d-e8ec0dd3f17e",
+      "title": "L'Oiseau Qui N'Existe Pas"
+    },
+    {
+      "uuid": "53db3a24-5321-478d-87aa-4a6aa794bf75",
+      "title": "Composition architecturale"
+    },
+    {
+      "uuid": "9723fb08-00f0-421e-a8ca-581d3c5537c1",
+      "title": "Sans Titre"
+    },
+    {
+      "uuid": "d2feadd5-0f23-4918-ad13-b8d823dbe6e2",
+      "title": "Le Gesticulateur"
+    },
+    {
+      "uuid": "66d32af0-142d-4396-bcb7-5c63614fe19d",
+      "title": "L'Enchanteur"
+    },
+    {
+      "uuid": "15821aed-87a9-49ce-9eb4-781656ad51e6",
+      "title": "Femme à la guitare"
+    },
+    {
+      "uuid": "b14260ac-d493-4116-a275-a9028ae38d9e",
+      "title": "Les Miroirs"
+    },
+    {
+      "uuid": "01bcefea-2f20-4c55-a3c2-a3a243705ecc",
+      "title": "Le Noir souriant"
+    },
+    {
+      "uuid": "2ab1a375-65c3-4ab9-a0dc-443ffbd72700",
+      "title": "Le Conquérant de demain (L'Orateur)"
+    },
+    {
+      "uuid": "a3c6101a-dee9-406c-ba28-95dcabd4d36b",
+      "title": "Acrobate"
+    },
+    {
+      "uuid": "e26e4bf2-042a-4d1a-bb6b-3394dfcee965",
+      "title": "La Famille"
+    },
+    {
+      "uuid": "dcba9831-ab75-4fa5-bc9f-1e4f9520803f",
+      "title": "Combat avec l'oiseau de Stymphale (c)"
+    },
+    {
+      "uuid": "0e98955c-e48d-4058-a73a-574dba6858ab",
+      "title": "Les Cavales de Diomède"
+    },
+    {
+      "uuid": "e4f20d85-bc34-416a-85ee-da10dc8ab2c2",
+      "title": "Le Combat antique"
+    },
+    {
+      "uuid": "cf754c0d-ef7b-4b8e-93eb-2abba682c680",
+      "title": "Messager"
+    },
+    {
+      "uuid": "f405b1a2-e1d2-423d-b99c-d9e45c85b544",
+      "title": "Les Deux amis"
+    },
+    {
+      "uuid": "777c7b43-547e-44db-a571-2e3899639c67",
+      "title": "Les Messagers du jour"
+    },
+    {
+      "uuid": "1fd2f230-c161-4df0-af69-ecca5c153b9f",
+      "title": "L'Homme reflet"
+    },
+    {
+      "uuid": "074afa77-1452-4c45-839b-972da865f3c4",
+      "title": "Le Joueur de luth"
+    },
+    {
+      "uuid": "5ee01eb5-b965-4858-bc11-f6c9839c451d",
+      "title": "L'Inconnu"
+    },
+    {
+      "uuid": "5fb56a37-c09e-4af8-99f1-5d8f6ec16874",
+      "title": "La Flamme"
+    },
+    {
+      "uuid": "9f5f6a93-1996-4494-9cd5-74a137c911ac",
+      "title": "Souvenirs"
+    },
+    {
+      "uuid": "4963507f-06aa-4f4b-b4a9-cf0697071bae",
+      "title": "La Mante religieuse"
+    },
+    {
+      "uuid": "01f7659a-c18e-4189-9482-fe5692282c42",
+      "title": "La Révolution du plancher (Monument)"
+    },
+    {
+      "uuid": "dc882415-f2b3-4c9d-944e-d5ff1078b383",
+      "title": "Trois personnages"
+    },
+    {
+      "uuid": "5911186c-9084-4006-808f-299378c2c1a5",
+      "title": "L'Oiseleur"
+    },
+    {
+      "uuid": "338a2baf-99fe-42e2-910f-03b2789491c5",
+      "title": "Tête d'homme au doigt levé"
+    },
+    {
+      "uuid": "872c3b61-80b9-4df6-9e26-309a87460b76",
+      "title": "Personnage au trait continu"
+    },
+    {
+      "uuid": "9d3eadaa-ae24-4f2a-b347-007cb48d898f",
+      "title": "Ombre"
+    },
+    {
+      "uuid": "7ade5cae-c3a5-4e56-8651-0f2a1580a6ba",
+      "title": "Messager au trait continu"
+    },
+    {
+      "uuid": "6bc73c9f-b52f-4e73-8297-71adf13718a3",
+      "title": "Femme à la colombe, La Vestale"
+    },
+    {
+      "uuid": "960c2ca0-cf38-439f-acf0-291d7442397f",
+      "title": "Ennemis amicaux"
+    },
+    {
+      "uuid": "70608377-cda8-4f8d-b08f-23827df5941b",
+      "title": "Le Repos"
+    },
+    {
+      "uuid": "92777e72-1423-47d9-9edc-d2b08b35e61c",
+      "title": "Tête aux yeux de plomb"
+    },
+    {
+      "uuid": "7ef58a26-91fb-4cff-b6e6-c1838fa825e0",
+      "title": "Femme à l'éventail"
+    },
+    {
+      "uuid": "d1832c1c-8eaa-4665-8b79-357e3a4734cd",
+      "title": "Les trois soeurs ou Les trois grâces ou Les trois belles ou Les trois amies"
+    },
+    {
+      "uuid": "43ca9615-7a23-4975-82a7-bb8fb60cd4aa",
+      "title": "Arlequin"
+    },
+    {
+      "uuid": "4a16a0af-a5a0-4d34-8fbc-6bd545f29eb2",
+      "title": "Tête de jeune femme"
+    },
+    {
+      "uuid": "fd1c7643-06af-43fa-b47e-ff6b79a758f8",
+      "title": "Dormeuse ou Indolente"
+    },
+    {
+      "uuid": "a9693d4f-b06a-4c90-8554-d99398f7e91b",
+      "title": "Projet de monument à Guillaume Apollinaire"
+    },
+    {
+      "uuid": "c8280285-ce4a-498e-b98e-6916d0887ec7",
+      "title": "Diane"
+    },
+    {
+      "uuid": "cc0656bd-07e7-40d6-a374-73172eed1032",
+      "title": "Le fumeur de pipe"
+    },
+    {
+      "uuid": "8578156e-12ec-44b0-93bf-d219eccf02e0",
+      "title": "Torse de femme"
+    },
+    {
+      "uuid": "b9a44bb4-72ce-46e2-a41f-bcd20a7d4b9c",
+      "title": "Torse de la ville détruite"
+    },
+    {
+      "uuid": "a3f628da-9082-47c1-a608-1d645b9f8338",
+      "title": "Danseuse noire"
+    },
+    {
+      "uuid": "d90ecdf0-8cd6-48c5-b849-69d3354f3e47",
+      "title": "Le retour du fils prodigue"
+    }
+  ],
+  "errors": []
+}
