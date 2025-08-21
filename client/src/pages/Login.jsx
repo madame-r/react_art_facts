@@ -15,10 +15,47 @@ export default function Login() {
   const [error, setError] = useState(null);
 
 
+  // VALIDATIONS FORMULAIRE
+  const [emailError, setEmailError] = useState("");
+  const [passwordError, setPasswordError] = useState("");
+
+  const validateForm = () => {
+    let valid = true;
+
+    setEmailError("");
+    setPasswordError("");
+
+    // Email
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!email) {
+      setEmailError("Email is required.");
+      valid = false;
+    } else if (!emailRegex.test(email)) {
+      setEmailError("Email is invalid.");
+      valid = false;
+    }
+
+    // Password
+    if (!password) {
+      setPasswordError("Password is required.");
+      valid = false;
+    } else if (password.length < 8) {
+      setPasswordError("Password must be at least 8 characters.");
+      valid = false;
+    }
+
+    return valid;
+  };
+
+
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
     setError(null);
+
+    if (!validateForm()) return; // Stop si formulaire invalide
+
 
     try {
       const success = await login(email, password);
@@ -53,6 +90,7 @@ export default function Login() {
             placeholder="Email"
             className={styles.loginInput}
           />
+          {emailError && <p className={styles.loginError}>{emailError}</p>}
         </div>
 
         <div>
@@ -64,10 +102,11 @@ export default function Login() {
             placeholder="Password"
             className={styles.loginInput}
           />
+          {passwordError && <p className={styles.loginError}>{passwordError}</p>}
         </div>
 
         <button type="submit" disabled={loading} className={styles.loginButton}>
-          {loading ? "Log In..." : "Log In"}
+          {loading ? "Logging In..." : "Log In"}
         </button>
 
         {error && <p className={styles.loginError}>{error}</p>}
