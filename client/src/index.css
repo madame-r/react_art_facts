@@ -42,7 +42,7 @@ video {
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
-
+    min-height: 100vh;
 }
 
 
@@ -53,7 +53,7 @@ video {
 
     #root {
         background-image: url(./assets/img/desktop_background.jpg);
-  
+        height: auto;
     }
 
 }

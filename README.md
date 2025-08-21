@@ -69,11 +69,11 @@ Museum records from Paris are publicly available, but exploring them through an 
 
 ## 📷 Screenshots
 
-**Authentication**
-![App Screenshot](./00_readme/screenshots_02.jpg)
+**Mobile**
+![App Screenshot](./00_readme/mobile.gif)
 
-**Dashboard**
-![App Screenshot](./00_readme/screenshots_03.jpg)
+**Desktop**
+![App Screenshot](./00_readme/desktop.gif)
 
 
 
