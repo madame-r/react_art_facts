@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, useCallback, useEffect } from "react";
+import { useAuth } from "./AuthContext";
 import {
   getArtworksCount,
   getTypesCount,
@@ -7,12 +8,14 @@ import {
   getMuseumsList,
 } from "../services/apiMuseumsStats";
 
-
 const MuseumsStatsContext = createContext(null);
-
 
 export function MuseumsStatsProvider({ children }) {
 
+  // Vérification de l'authentification
+  const { isAuthenticated, token } = useAuth(); 
+
+  // Chargement des statistiques
   const [artworksCount, setArtworksCount] = useState(null);
   const [typesCount, setTypesCount] = useState(null);
   const [byCentury, setByCentury] = useState(null);
@@ -20,14 +23,21 @@ export function MuseumsStatsProvider({ children }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
-
   // Chargement de la liste des musées
   const [selectedMuseumId, setSelectedMuseumId] = useState(null);
   const [museumsList, setMuseumsList] = useState([]);
 
+  // NOUVEAU : Charger les musées seulement quand l'utilisateur est authentifié
   useEffect(() => {
     async function loadMuseums() {
+
+      if (!isAuthenticated || !token) {
+        console.log("Unauthenticated user, no museums loading");
+        return;
+      }
+
       try {
+        console.log("Loading museums with valid token");
         const data = await getMuseumsList();
         setMuseumsList(data.data || []);
 
@@ -36,21 +46,19 @@ export function MuseumsStatsProvider({ children }) {
           setSelectedMuseumId(data.data[0].museumId);
         }
       } catch (err) {
-        console.error("Erreur lors du chargement des musées :", err);
-        setError(err.message || "Erreur lors du chargement des musées");
+        console.error("Error loading museums:", err);
+        setError(err.message || "Error loading museums");
       }
     }
 
     loadMuseums();
-  }, [selectedMuseumId]);
-
-
+  }, [isAuthenticated, token, selectedMuseumId]); 
 
   // Fonction générique pour charger toutes les stats
   const refreshAllStats = useCallback(
     async (museumId = selectedMuseumId) => {
+      if (!museumId || !isAuthenticated || !token) return;
 
-      if (!museumId) return; 
       setLoading(true);
       setError(null);
 
@@ -72,9 +80,8 @@ export function MuseumsStatsProvider({ children }) {
         setLoading(false);
       }
     },
-    [selectedMuseumId]
+    [selectedMuseumId, isAuthenticated, token]
   );
-
 
   // Fonction pour changer le musée et recharger les stats
   const selectMuseum = useCallback(
@@ -85,6 +92,22 @@ export function MuseumsStatsProvider({ children }) {
     [refreshAllStats]
   );
 
+  // Nettoyer les données quand l'utilisateur se déconnecte
+
+  useEffect(() => {
+
+    if (!isAuthenticated) {
+      console.log("Utilisateur déconnecté, nettoyage des données");
+      setArtworksCount(null);
+      setTypesCount(null);
+      setByCentury(null);
+      setTopArtists(null);
+      setSelectedMuseumId(null);
+      setMuseumsList([]);
+      setError(null);
+    }
+    
+  }, [isAuthenticated]);
 
   const value = {
     // États
@@ -108,7 +131,6 @@ export function MuseumsStatsProvider({ children }) {
     </MuseumsStatsContext.Provider>
   );
 }
-
 
 // Hook pour utiliser facilement le contexte
 export function useMuseumsStats() {

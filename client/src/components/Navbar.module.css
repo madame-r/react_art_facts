@@ -17,6 +17,11 @@
     font-size: 1.875rem;
 }
 
+.logoutIcon:hover {
+    cursor: pointer;
+    color: gray;
+}
+
 .logoutTxt {
     display: none;
 }
