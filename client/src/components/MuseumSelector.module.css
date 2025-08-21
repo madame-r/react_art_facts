@@ -1,30 +1,71 @@
 .museumSelector {
-    margin: 3.75rem 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  margin: 3.75rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .selectTitle {
-    font-size: 1.125rem;
-    margin-bottom: 1.25rem;
+  font-size: 1.125rem;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
 }
 
-.museumSelect {
-    height: 5vh;
-    font-size: 1.125rem;
-    padding: 0.625rem;
-    width: 90%;
+.dropdown {
+  position: relative;
+  width: 90%;
 }
 
+.dropdownButton {
+  width: 100%;
+  padding: 0.625rem;
+  font-size: 1.125rem;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
 
+.dropdownButton:disabled {
+  background-color: #444;
+  cursor: not-allowed;
+}
+
+.dropdownList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #ccc;
+  background-color: black;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.dropdownItem {
+  padding: 0.625rem;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+.dropdownItem:hover {
+  background-color: white;
+  color: black;
+}
 
 /* MEDIA QUERIES ******************************************************* */
 @media screen and (min-width: 1024px) {
-
-.museumSelect {
-    height: 8vh;
+  .dropdown {
     width: 50%;
-}
+  }
 
+  .dropdownButton {
+    height: 8vh;
+  }
 }

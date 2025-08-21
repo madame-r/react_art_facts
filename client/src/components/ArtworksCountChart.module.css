@@ -27,12 +27,13 @@
 @media screen and (min-width: 1024px) {
 
     .artworksCountChart {
-        background-color: rgb(238, 236, 236);
         border-radius: 20px;
         width: 90%;
         justify-self: center;
         padding: 20px;
         border-bottom: none;
+        background-color: black;
+        color: white;
     }
 
     .artworksNumber {

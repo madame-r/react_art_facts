@@ -1,4 +1,3 @@
-
 /* FONT FACE ******************************************************* */
 
 
@@ -34,4 +33,27 @@ input,
 video {
     width: 100%;
     vertical-align: bottom;
+}
+
+
+#root {
+    background-image: url(./assets/img/mobile_background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+
+/* MEDIA QUERIES ******************************************************* */
+
+
+@media screen and (min-width: 1024px) {
+
+    #root {
+        background-image: url(./assets/img/desktop_background.jpg);
+  
+    }
+
 }

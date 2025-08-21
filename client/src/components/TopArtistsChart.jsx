@@ -73,7 +73,7 @@ export default function TopArtistsChart({ museumId }) {
           {/* XAxis = nombre d'œuvres */}
           <XAxis type="number" label={{ value: "Artworks", position: "insideBottom", offset: -20 }} />
           <Tooltip />
-          <Bar dataKey="artworks" fill="#8884d8" />
+          <Bar dataKey="artworks" fill="#000000" />
         </BarChart>
       </ResponsiveContainer>
     </div>

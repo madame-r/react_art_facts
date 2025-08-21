@@ -11,7 +11,7 @@ import {
 
 import styles from "./ByCenturyChart.module.css";
 
-const COLORS = ["#8884d8", "#82ca9d", "#ffc658", "#ff8042", "#a4de6c"];
+const COLORS = ["#000000", "#82ca9d", "#ffc658", "#ff8042", "#a4de6c"];
 
 export default function ByCenturyChart() {
   const { byCentury, selectedMuseumId, loading, error } = useMuseumsStats();

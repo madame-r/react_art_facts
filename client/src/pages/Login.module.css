@@ -1,7 +1,7 @@
 .loginH1 {
     font-family: "Getai", sans-serif;
     text-align: center;
-    margin-top: 2rem;
+    padding-top: 2rem;
     font-size: 3.5rem;
 }
 
@@ -16,6 +16,8 @@
     font-size: 1.125rem;
     padding: 0.625rem;
     margin-top: 1.25rem;
+    background-color: transparent;
+    border: 1px solid black;
 }
 
 .loginButton {
@@ -25,12 +27,16 @@
     height: 7vh;
     border: none;
     font-size: 1.125rem;
+    background-color: black;
+    color: white;
 }
 
 .loginButton:hover {
     cursor: pointer;
-    background-color: black;
-    color: white;
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+
 }
 
 .loginError {
@@ -40,6 +46,8 @@
 }
 
 /* MEDIA QUERIES ******************************************************* */
+
+
 @media screen and (min-width: 1024px) {
 
     .loginForm {

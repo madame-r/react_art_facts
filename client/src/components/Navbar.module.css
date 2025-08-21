@@ -5,7 +5,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem;
-    margin-top: 1.25rem;
+    padding-top: 1.25rem;
 }
 
 .navLogo {
@@ -43,6 +43,7 @@
     .logoutTxt {
         display: block;
         width: 10vw;
+        font-weight: 700;
     }
 
 }

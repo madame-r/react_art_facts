@@ -22,7 +22,7 @@
 @media screen and (min-width: 1024px) {
 
     .typesCountChart {
-        background-color: rgb(238, 236, 236);
+        background-color: rgb(255, 255, 255,0.6);
         border-radius: 20px;
         width: 90%;
         justify-self: center;
